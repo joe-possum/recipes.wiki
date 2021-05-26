@@ -1,3 +1,3 @@
-*[[Breast]]
-*[[Thigh]]
-*[[Whole]]
+* [[Breast]]
+* [[Thigh]]
+* [[Whole]]
