@@ -1,11 +1,11 @@
-20 oz boneless skinless chicken thighs
-8 oz mushrooms
-2 red bell pepper
-2 tablespoons dry sherry
-15 oz jar Bertoli Creamy Basil Alfredo sauce
-12 oz H‑E‑B Broccoli Florets
-2/3 lb uncooked fettuccine
-2 tablespoons shredded fresh Parmesan cheese
+* 20 oz boneless skinless chicken thighs
+* 8 oz mushrooms
+* 2 red bell pepper
+* 2 tablespoons dry sherry
+* 15 oz jar Bertoli Creamy Basil Alfredo sauce
+* 12 oz H‑E‑B Broccoli Florets
+* 2/3 lb uncooked fettuccine
+* 2 tablespoons shredded fresh Parmesan cheese
 
 Slice chicken thighs and place in bottom of Instant Pot
 Slice mushrooms and layer over chicken
