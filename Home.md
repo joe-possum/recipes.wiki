@@ -1,2 +1,3 @@
 * [[Thai]]
 * [[Chicken]]
+* [[Instant Pot]]
