@@ -4,8 +4,9 @@
 * 1 Red bell pepper
 * 1 Green bell pepper
 * 1 Yellow bell pepper
-* 1.5 cups HEB Jasmine rice
-* 3 cups water
+
+* 1 cup HEB Jasmine rice
+* 2 cups water
 * 1 tbsp butter
 * 2 tsp salt
 
@@ -13,6 +14,6 @@ Pour sauce into bowl.  Slice chicken breast in to strips and place in sauce to m
 
 Place marinade and chicken in to Instant Pot, select Steam, set timer for 2 minutes.  Will take a while to reach pressure, and after cooking at pressure more time to lose pressure.
 
-Add 1 butter and salt to water and bring to boil.  Add rice.  Simmer for 15 minutes.
+Add butter and salt to water and bring to boil.  Add rice.  Simmer for 15 minutes.
 
 Chop onions and peppers.  Add to Instant Pot once pressure has dropped.  Simmer until rice is ready.
