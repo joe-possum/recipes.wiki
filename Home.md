@@ -2,3 +2,4 @@
 * [[Chicken]]
 * [[Instant Pot]]
 * [[Stuffed Poblano Peppers]]
+* [[Indian]]
