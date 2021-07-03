@@ -3,3 +3,4 @@
 * [[Instant Pot]]
 * [[Stuffed Poblano Peppers]]
 * [[Indian]]
+* [[Grill]]
