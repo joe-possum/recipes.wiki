@@ -1,0 +1,1 @@
+* [https://www.weber.com/US/en/blog/tips-techniques/how-to-grill-zucchini/weber-30353.html Grilled zucchini]
