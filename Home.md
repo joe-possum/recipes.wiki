@@ -4,3 +4,4 @@
 * [[Stuffed Poblano Peppers]]
 * [[Indian]]
 * [[Grill]]
+* [[Soup]]
