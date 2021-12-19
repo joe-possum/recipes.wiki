@@ -5,8 +5,8 @@
 * 1 Green bell pepper
 * 1 Yellow bell pepper
 
-* 1 cup HEB Jasmine rice
-* 2 cups water
+* 5/6 cup HEB Jasmine rice
+* 1-1/3 cups water
 * 1 tbsp butter
 * 2 tsp salt
 
