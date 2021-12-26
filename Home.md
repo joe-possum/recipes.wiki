@@ -8,3 +8,4 @@
 * [[Soup]]
 * [[Stuffing]]
 * [[Seasonal]]
+* [[Spices]]
