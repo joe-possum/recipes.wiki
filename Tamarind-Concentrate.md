@@ -1,0 +1,1 @@
+[https://bronniebakes.com/tamarind-paste-vs-tamarind-concentrate/ Tamarind Paste VS Tamarind Concentrate] appears to indicate an 8 to mixture of Tamarind Concentrate to water for paste equivalent.
