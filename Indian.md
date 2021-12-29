@@ -1,3 +1,3 @@
 * [[Naan]]
 * [[Grilled Chicken Tikka Kebabs]]
-* [[Vindaloo]]
+* [[Chicken Vindaloo]]
