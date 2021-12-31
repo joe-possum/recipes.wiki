@@ -1,3 +1,4 @@
+* [[Allspice]]
 * [[Coriander]]
 * [[Cumin]]
 * [[Fenugreek]]
