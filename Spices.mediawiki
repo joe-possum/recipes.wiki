@@ -16,3 +16,5 @@
 === Blends ===
 * [[Garam Masala]]
 * [[Mixed Spice]]
+* [[Lemon Pepper]]
+* [[Orange Pepper]]
