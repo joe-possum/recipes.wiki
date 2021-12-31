@@ -7,6 +7,7 @@
 * [[Kashmiri Chile Powder]]
 * [[Indian Red Chile Powder]]
 * [[Lime]]
+* [[Mixed Spice]]
 * [[Sage]]
 * [[Tamarind Concentrate]]
 * [[Thyme]]
