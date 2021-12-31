@@ -2,14 +2,16 @@
 * [[Coriander]]
 * [[Cumin]]
 * [[Fenugreek]]
-* [[Garam Masala]]
 * [[Garlic]]
 * [[Ginger]]
 * [[Kashmiri Chile Powder]]
 * [[Indian Red Chile Powder]]
 * [[Lime]]
-* [[Mixed Spice]]
 * [[Nutmeg]]
 * [[Sage]]
 * [[Tamarind Concentrate]]
 * [[Thyme]]
+
+=== Blends ===
+* [[Garam Masala]]
+* [[Mixed Spice]]
