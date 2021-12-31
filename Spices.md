@@ -1,6 +1,6 @@
 * [[Coriander]]
 * [[Cumin]]
-* [[Fenugreek Leaves]]
+* [[Fenugreek]]
 * [[Garam Masala]]
 * [[Garlic]]
 * [[Ginger]]
