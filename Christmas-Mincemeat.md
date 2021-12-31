@@ -1,8 +1,8 @@
-* 6 ounces (175 grams) raisins
-* 4 ounces (110 grams) dried currants
-* 4 ounces (110 grams) candied mixed peel, finely chopped
-* 6 ounces (175 grams) suet, shredded (beef or vegetarian)
-* 1/2 pound (225 grams) dark brown sugar
+* 6 oz raisins
+* 4 oz dried currants
+* 4 oz candied mixed peel, finely chopped
+* 6 oz suet, shredded (beef or vegetarian)
+* 8 oz dark brown sugar
 * 1/2 teaspoon freshly grated nutmeg
 * 2 teaspoons [[Mixed Spice|mixed spice]]
 * 1 lemon, grated zest and juice
@@ -19,3 +19,5 @@ Cover the bowl with foil and place in the warmed oven for 2 1/2 hours. Remove fr
 Once cooled stir the mincemeat again, add the brandy and stir one more time.
 
 Fill previously sterilized jars with the cold mincemeat and cover with the canning lid. The mincemeat will keep up to one year in a cool, dark place.
+
+Based on [https://www.thespruceeats.com/christmas-mincemeat-recipe-435069]
