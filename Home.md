@@ -1,10 +1,13 @@
 * [[Chicken]]
 * [[Seafood]]
-* [[Instant Pot]]
-* [[Regional]]
-* [[Stuffed Poblano Peppers]]
-* [[Grill]]
 * [[Soup]]
 * [[Stuffing]]
+* [[Stuffed Poblano Peppers]]
+
+* [[Regional]]
+
+* [[Instant Pot]]
+* [[Grill]]
+
 * [[Seasonal]]
 * [[Spices]]
