@@ -7,3 +7,5 @@
 * 1 tablespoon ground allspice
 
 * [[Christmas Mincemeat]]
+
+See also [https://www.thespruceeats.com/mixed-spice-in-british-food-435418 What Is Mixed Spice in British Food?]
