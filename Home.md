@@ -1,6 +1,6 @@
 * [[Thai]]
 * [[Chicken]]
-* [[Fish]]
+* [[Seafood]]
 * [[Instant Pot]]
 * [[Stuffed Poblano Peppers]]
 * [[Indian]]
