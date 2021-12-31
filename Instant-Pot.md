@@ -1,1 +1,3 @@
-Pan: 27.7 oz
+Weight of pan: 27.7 oz
+
+* [[Thai Coconut Curry]]
