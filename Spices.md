@@ -9,6 +9,7 @@
 * [[Indian Red Chile Powder]]
 * [[Lime]]
 * [[Mixed Spice]]
+* [[Nutmeg]]
 * [[Sage]]
 * [[Tamarind Concentrate]]
 * [[Thyme]]
