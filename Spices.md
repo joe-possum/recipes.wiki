@@ -6,7 +6,7 @@
 * [[Ginger]]
 * [[Kashmiri Chile Powder]]
 * [[Indian Red Chile Powder]]
-* [[Lime Juice]]
+* [[Lime]]
 * [[Sage]]
 * [[Tamarind Concentrate]]
 * [[Thyme]]
