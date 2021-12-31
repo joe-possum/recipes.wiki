@@ -4,7 +4,7 @@
 * 6 ounces (175 grams) suet, shredded (beef or vegetarian)
 * 1/2 pound (225 grams) dark brown sugar
 * 1/2 teaspoon freshly grated nutmeg
-* 2 teaspoons mixed spice
+* 2 teaspoons [[Mixed Spice|mixed spice]]
 * 1 lemon, grated zest and juice
 * 1 orange, grated zest and juice
 * 1 apple (Bramley or cooking apple), cored and finely chopped
