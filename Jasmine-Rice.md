@@ -1,6 +1,6 @@
 2 servings
 
-* 5/6 cup HEB Jasmine rice
+* 5/6 cup HEB Jasmine rice (1/2 + 1/3)
 * 1-1/3 cups water
 * 1 tbsp butter
 * 2 tsp salt
