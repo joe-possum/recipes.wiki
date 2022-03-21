@@ -14,7 +14,7 @@
 * 16 oz ricotta cheese
 * 16 oz mozzarella cheese
 * 4 oz shaved parmesan
-* 9x13in 
+* 9x13in baking pan
 
 ### Cooking
 
@@ -45,3 +45,5 @@ Divide sauce in half.  Mix ricotta into 1 half.
 * 1/3 parmesan
 
 Bake 45 minutes, covered with foil first 30 minutes
+
+[ref](https://www.thespruceeats.com/basic-lasagna-with-meaty-sauce-3057976)
