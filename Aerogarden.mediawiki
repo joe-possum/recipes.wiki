@@ -16,9 +16,9 @@
    \ /     \ /      \ /            \ /       \ /      \ /
 
 </pre>
-A: San Marzano tomato
-B: Sage (broadleaf)
-C: Lemon Balm
-D: Italian Oregano
-E: Rosemary
-F: Thai Basil
+* A: San Marzano tomato
+* B: Sage (broadleaf)
+* C: Lemon Balm
+* D: Italian Oregano
+* E: Rosemary
+* F: Thai Basil
