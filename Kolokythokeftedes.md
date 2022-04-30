@@ -3,7 +3,7 @@
 * 3/4 cup flour
 * 1/4 teaspoon fresh dill
 * 1/4 teaspoon fresh parsley
-*1/4 teaspoon fresh oregano
+* 1/4 teaspoon fresh oregano
 * 1/4 cup olive oil, enough for frying
 * Sea salt and pepper to taste
 
