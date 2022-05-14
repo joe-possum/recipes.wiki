@@ -1,5 +1,5 @@
 * 1/2 cup(s) kosher salt (4.5oz)
-* 1/4 cup(s) honey (1.5oz)
+* 1/4 cup(s) honey (3oz)
 * 1 1/2 Tbsp Turmeric 
 * 1/3 cup(s) apple cider vinegar (3oz) 
 * 4 bay leaves 
