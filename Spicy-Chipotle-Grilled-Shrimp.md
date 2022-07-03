@@ -1,4 +1,4 @@
-==Ingredients==
+##Ingredients
 
 * 3 cloves garlic, minced
 * 2 chipotle peppers in adobo sauce, chopped
@@ -12,7 +12,7 @@
 * ¼ teaspoon cayenne pepper
 * 2 pounds uncooked medium shrimp, peeled and deveined
 
-==Directions==
+##Directions
 
 Mix together the garlic, chipotle peppers, lemon juice, olive oil, paprika, cilantro, kosher salt, black pepper, red pepper flakes, and cayenne pepper in a bowl. Stir in the shrimp, and mix well to thoroughly coat. Marinate for 30 minutes in refrigerator.
 
