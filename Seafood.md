@@ -1,4 +1,7 @@
+## Catfish
 * [[Lemon Pepper Catfish]]
-* [[Orange Pepper Shrimp]]
+## Tuna
 * [[Marinated Tuna Steak]]
+## Shrimp
+* [[Orange Pepper Shrimp]]
 * [[Spicy Chipotle Grilled Shrimp]]
