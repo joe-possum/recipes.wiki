@@ -2,7 +2,7 @@
 
 * 3 cloves garlic, minced
 * 2 chipotle peppers in adobo sauce, chopped
-* 1 lemon, juiced
+* 1 lemon, juiced (4 tablespoon / 2 oz)
 * 1 tablespoon olive oil
 * 1 tablespoon paprika
 * 1 teaspoon chopped fresh cilantro (Optional)
