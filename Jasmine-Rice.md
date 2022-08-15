@@ -1,6 +1,6 @@
 2 servings
 
-* 5&frasl;6 cup HEB Jasmine rice (1&frasl;2 + 1&frasl;3) (5.9 oz)
+* &frac56; cup HEB Jasmine rice (&frac12; + &frac13;) (5.9 oz) (density: 0.88 oz/fl.oz)
 * 1 1&frasl;3 cups water (10 2&frasl;3 oz)
 * 1 tbsp butter
 * 2 tsp salt
