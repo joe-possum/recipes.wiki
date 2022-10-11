@@ -16,7 +16,7 @@
 * 1 tablespoon Worcestershire
 FOR SERVING: Chopped onion, spicy chili flakes, freshly chopped cilantro, lime wedges, crema or sour cream, Fritos or tortilla chips, whatever else you desire
 
-##Instructions
+## Instructions
 * Start your chili paste first by lightly toasting the dried peppers in a dry pan about a minute or 2 per side. This will help to release the oils.
 * Remove from heat and cool enough to handle. Remove the stems and pour out the seeds.
 * Soak the peppers in hot water for 20 minutes, or until they are nice and soft.
