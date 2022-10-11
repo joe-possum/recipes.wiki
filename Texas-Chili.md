@@ -28,3 +28,5 @@ Return the beef to the pot and stir in the reserved chili paste. Cook it for 2-3
 Stir in the beef broth (or beer), 2 cups of water, brown sugar, Worcestershire, and masa and bring to a quick boil. If you are using the optional additions (see my NOTES above), add them in now.
 Reduce the heat, cover and simmer for about 2 hours, or until the beef is very tender. It could take longer if you are using tougher cuts of beef (see NOTES above). Give it a stir once every 30 minutes or so. If it becomes too thick, add in a ¼ cup of water and stir. Thicken with more masa.
 Serve with your favorite fixins!
+
+[ref](https://www.chilipeppermadness.com/recipes/texas-chili/)
