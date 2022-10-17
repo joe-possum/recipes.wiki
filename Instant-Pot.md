@@ -6,4 +6,4 @@ Weight of pan: 27.7 oz
 ## Slow Cook
 * Low : 180&deg;F
 * Medium : 190&deg;F
-* High : 
+* High : 200&deg;F
