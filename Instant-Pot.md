@@ -4,6 +4,8 @@ Weight of pan: 27.7 oz
 * [[Chicken Vindaloo]]
 
 ## Slow Cook
-* Low : 180&deg;F
-* Medium : 190&deg;F
-* High : 200&deg;F
+| Adjust | Temperature |
+|--------|-------------|
+| Less | 180&deg;F |
+| Normal | 190&deg;F |
+| More | 200&deg;F |
