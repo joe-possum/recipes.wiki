@@ -1,5 +1,7 @@
 ## Catfish
 * [[Lemon Pepper Catfish]]
+## Red Snapper
+* [[Snapper Veracruz]]
 ## Tuna
 * [[Marinated Tuna Steak]]
 ## Shrimp
