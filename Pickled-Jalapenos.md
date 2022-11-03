@@ -17,3 +17,5 @@ Slice jalapeno peppers into rings and discard the stems. Stuff the jalapeno slic
 Give brine quick stir, then remove the brine from heat. Cool slightly. 
 
 Pour the brine into the jar over the jalapeno peppers. Secure with a lid and let come to room temperature. Refrigerate until ready to use.
+
+[ref](https://www.chilipeppermadness.com/recipes/pickled-jalapenos/)
