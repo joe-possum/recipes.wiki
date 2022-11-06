@@ -40,3 +40,9 @@
 * 1x 7 oz Sprouts
 ## Martini
 * 1x 10 oz Mezzetta
+
+# Coconut
+## Cream of Coconut
+* 2x 15 oz Coco Lopez
+## Lite Coconut Milk
+* 1x 13&frac12; oz A Taste of Thai
