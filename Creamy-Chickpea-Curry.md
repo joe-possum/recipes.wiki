@@ -4,7 +4,7 @@
 * 3 large cloves garlic, minced
 * 1 tablespoon Red or Yellow Curry Paste
 * 1-13&frac12; oz can Coconut Milk, divided
-* 2-15&frac21; oz cans chickpeas, drained
+* 2-15&frac12; oz cans chickpeas, drained
 * 2 tablespoons soy sauce
 * 1 medium tomato, chopped
 * 1 tablespoon brown sugar
