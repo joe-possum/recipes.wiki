@@ -13,3 +13,5 @@ Preheat oven to 400°F. Lightly butter a 2-quart baking dish. Roast potatoes on 
 Mash together potatoes, bourbon, 2 tablespoons butter, and 1 tablespoon sugar in a bowl. Season with salt. Transfer to prepared baking dish. Combine pecans, cinnamon, remaining 4 tablespoons butter, and 3 tablespoons sugar in a second bowl. Sprinkle over potatoes. 
 
 Bake until bubbly and warmed through, 30 to 35 minutes.
+
+[ref](https://www.countryliving.com/food-drinks/a37938138/bourbon-yams-recipe/)
