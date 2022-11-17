@@ -3,7 +3,7 @@
 * 1 c. dry white wine
 * 2 c. chicken stock
 * 4 tbsp. (1/2 stick) unsalted butter
-* 1/3 c. all-purpose flour
+* &frac13; c. all-purpose flour
 * 2 sprigs rosemary
 * Kosher salt and freshly ground pepper
 
