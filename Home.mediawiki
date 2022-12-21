@@ -1,17 +1,17 @@
 === Group ===
+* [[Chili]]
+* [[Drinks]]
 * [[Gravy]]
+* [[Grill]]
+* [[Pickles]]
 * [[Poultry]]
 * [[Rice]]
+* [[Salsa]]
 * [[Seafood]]
 * [[Side]]
 * [[Soup]]
 * [[Stuffing]]
-* [[Stuffed Poblano Peppers]]
-* [[Drinks]]
-* [[Grill]]
-* [[Chili]]
-* [[Salsa]]
-* [[Pickles]]
+* [[Vegetables]]
 
 === Regional ===
 * [[Balkan]]
