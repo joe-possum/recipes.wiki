@@ -2,7 +2,7 @@
 * [[Jean-Pierre's Cornbread Stuffing]] 45m @ 375&deg;F, 1&frac12;Qt
 * [[Roasted Carrots, Parsnips]] 35-40m @ 400&deg;F
 * [[Roasted Potatoes]] 45m @ 400&deg;F
-* [[Bourbon Yams]]
+* [[Bourbon Yams]] 30-35m @ 375&deg;F, 1&frac12Qt
 * [[Bacon Wrapped Lil' Smokies]]
 * [[Mushroom Gravy]] ~ 1h (8oz mushrooms, 16oz chicken stock)
 * [[Spiced Cranberry Sauce with Orange and Star Anise]]
