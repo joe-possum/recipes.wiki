@@ -1,0 +1,31 @@
+## Big picture
+* Oven: 375 F
+* 1.5 Qt pan
+
+## Ingredients
+
+* 1 lb Ground Turkey or Spicy Italian Sausage
+* 1 medium Onion finely diced
+* &frac34; cups Carrots small dice
+* &frac34; cups Celery small dice
+* &frac12; cup Baked Ham diced
+* &frac14; cup Sage freshly chopped
+* 1  tablespoons Garlic chopped
+* 1 cups Spinach chopped
+* About 12 oz Cornbread crumbled
+* &frac14; cup Walnuts chopped
+* &frac14; cup Dried Cherries
+* &frac14; cup Dried Cranberries
+* &frac14 cup Dried Apricot cut into small dice
+* 1 medium Granny Smith Apple cut into small dice
+* 3 oz Buttermilk
+
+## Procedure
+
+* In a sauté pan heat some olive oil and when hot add the turkey and cook until golden brown.  This process could take about 10 minutes.   Add garlic, and spinach cook for a couple minutes and remove and set aside.
+* In another pan heat more olive oil and when hot, add the onion and cook until golden brown.  Add the celery, carrot, ham, sage, and cover for about 10 minutes or until the vegetables are cooked.
+* In a large mixing bowl, add the corn bread, walnut, cherries, cranberries, apricot, and the granny smith.  Add the turkey, and all the vegetables and mix well.
+* Add the buttermilk for moisture and season with salt and pepper and hot sauce.
+* Transfer to a buttered lasagna dish and pack in to make sure your dish is full.  Bake for about 45 minutes or until golden brown on the sides and corners.
+
+Halved from [ref](https://chefjeanpierre.com/recipes/side-dishes/cornbread-stuffing/)
