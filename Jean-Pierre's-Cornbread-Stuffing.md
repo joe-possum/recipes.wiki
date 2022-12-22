@@ -1,5 +1,5 @@
 ## Big picture
-* Oven: 375 F
+* Oven: 45m @ 375 F
 * 1.5 Qt pan
 
 ## Ingredients
