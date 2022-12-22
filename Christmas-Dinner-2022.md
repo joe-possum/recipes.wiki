@@ -4,7 +4,7 @@
 * [[Roasted Potatoes]]
 * [[Bourbon Yams]]
 * [[Bacon Wrapped Lil' Smokies]]
-* [[Mushroom Gravy]] ~ 1h
+* [[Mushroom Gravy]] ~ 1h (8oz mushrooms, 16oz chicken stock)
 * [[Spiced Cranberry Sauce with Orange and Star Anise]]
 * [[Mince Pies]] ~ 15m @ 400&deg;F
 * [[Christmas Mincemeat]]
