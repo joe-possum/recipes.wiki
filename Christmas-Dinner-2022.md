@@ -1,5 +1,5 @@
 * [[Rosemary Citrus Cornish Hens]] 1h30m @ 350&deg;F + 15m @ 400&deg;F
-* [[Cornbread Bacon Stuffing]] 30m @ 350&deg;F covered + 15m @ 350&deg;F open
+* [[Jean-Pierre's Cornbread Stuffing]]
 * [[Roasted Carrots, Parsnips]] 35-40m @ 400&deg;F
 * [[Roasted Potatoes]]
 * [[Bourbon Yams]]
