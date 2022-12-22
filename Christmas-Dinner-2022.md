@@ -1,7 +1,7 @@
 * [[Rosemary Citrus Cornish Hens]] 1h30m @ 350&deg;F + 15m @ 400&deg;F
-* [[Jean-Pierre's Cornbread Stuffing]]
+* [[Jean-Pierre's Cornbread Stuffing]] 45m @ 375&deg;F, 1&frac12;Qt
 * [[Roasted Carrots, Parsnips]] 35-40m @ 400&deg;F
-* [[Roasted Potatoes]]
+* [[Roasted Potatoes]] 45m @ 400&deg;F
 * [[Bourbon Yams]]
 * [[Bacon Wrapped Lil' Smokies]]
 * [[Mushroom Gravy]] ~ 1h (8oz mushrooms, 16oz chicken stock)
