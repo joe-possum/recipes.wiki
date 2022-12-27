@@ -7,7 +7,8 @@ Pie crust dough (enough for two crusts) or homemade crust as follows:
 * 1 batch BEST Traditional Mincemeat
 * 2 tablespoons milk, for brushing
 * powdered sugar for sprinkling
-INSTRUCTIONS
+
+## Procedure
  
 Combine the flour, sugar, and salt in a large bowl.  Add the butter (or lard/tallow) and use a pastry blender or two knives to cut into the flour until you get pea-sized crumbs(alternatively use a food processor).  Stir in the water gradually (or pulse with a food processor) until the dough holds together when you pinch it between your fingers.  Wrap the dough with plastic wrap and chill for at least 30 minutes.  
 
