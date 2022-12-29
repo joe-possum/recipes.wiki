@@ -1,34 +1,34 @@
 ## Ingredients
-* 3 medium sized potatoes
-* 5 eggs
-* 1 onion
-* Extra virgin olive oil
-* Salt
+* 6 to 7 medium potatoes, peeled
+* 1 medium [yellow onion](https://www.thespruceeats.com/uses-for-different-onion-types-4008831), diced into 1/4-inch pieces
+* 1/2 tablespoon kosher salt, or to taste
+* 1 1/2 to 2 cups [Spanish olive oil](https://www.thespruceeats.com/tips-on-buying-spanish-olive-oil-3082920), for frying
+* 5 large eggs
 
 ## Method
 
-To make the Spanish omelette, peel the three potatoes and then cut them in half, then into even quarters. 
+Cut the [peeled potatoes](https://www.thespruceeats.com/keep-peeled-potatoes-from-turning-gray-1137427) in half lengthwise. With the flat side on the cutting surface, slice the potatoes into pieces approximately 1/8-inch thick. Place the potatoes and onions in a large bowl, sprinkle with salt, and mix together.
 
-Slice the potatoes so that they are approx. 1cm thick. If they are too thin, they will over cook and if they are too thick, they will undercook, so this part is very important!
+make a layer of potatoes
+In a large, heavy, nonstick frying pan, heat 1 1/2 cups of olive oil over medium-high heat. Carefully place the potato-onion mixture into the frying pan, spreading it evenly over the surface. The oil should almost cover the potatoes. Turn down the heat slightly so the potatoes do not burn—you want them to slowly fry until tender and creamy.
 
-Put a medium size deep fry pan on the stove at a low heat.  Add a generous serve of extra virgin olive oil and leave to warm up.
+cook the onions and potatoes
+Cook the mixture until the potatoes are cooked—if a slice of potato breaks easily when poked with a spatula, the potatoes are done. Remove the mixture from the heat and drain or remove with a slotted spoon. Let the potatoes cool off. To speed up the process, carefully spread them out on a baking sheet.
 
-Once the oil is nice and warm, add the slice potatoes in and leave to simmer for up to 5 minutes.
+allow ingredients to cool
+Crack the eggs into a large bowl and beat by hand with a whisk or fork. Pour on top of the cooled potato-onion mixture. Mix together with a large spoon. Let sit for about 5 minutes.
 
-Peel the onion and slice it into thin strips then add these to the pan also.
+add eggs
+In a 9- or 10-inch non-stick pan, heat over medium heat 1 to 2 tablespoons of the remaining olive oil. Add the egg mixture, spreading it out evenly. Allow the egg to cook around the edges. Carefully lift up one side of the omelet to check if the egg has slightly browned. The inside of the mixture should not be completely cooked and the egg will still be runny.
 
-Leave the potato and onion to cook through until they start to soften.
+cook in a pan
+When the mixture has browned on the bottom, remove the pan from the stove and place a large dinner plate bigger than your pan on top. Turn the pan alongside the plate so the tortilla sits on the plate.
 
-In a separate mixing bowl, whisk 5 eggs really well.
+plate and prep quiche
+Place the frying pan back on the stove and put just enough of the remaining oil to cover the bottom and sides of the pan. Let the pan warm for 30 seconds or so.
 
-Pour the egg mixture into the pan and carefully move the mixture around using a spatula so that the egg gets through.
+brown the top of the food
+Slide the omelet from the plate into the frying pan. Use the spatula to shape the sides of the omelet and allow to cook for 3 to 4 minutes. Turn the heat off and let the tortilla sit in the pan for 2 additional minutes. Slide the omelet onto a plate or cutting board and slice into 6 to 8 pieces, like a pie.
 
-Keep moving the mixture for the Spanish omelette  around sightly and ensure the edges are not stuck to the side of the pan by slightly sliding the spatula down and around he whole tortilla. 
-
-Leave it to cook for around 10 minutes.
-
-Get a large, flat dish and lay it down over the top of the fry pan. Holding the fry pan in one hand and placing your hand flat on top of the bottom of the dish, flip the pan so the Spanish omelette falls on to the dish and the pan is empty.
-
-Transfer the raw side if the Spanish omelette onto the pan and leave to cook for another 10 or so minutes (depending on your preference).
-
-[ref](https://www.youtube.com/watch?v=X_idvqxRD3E&t=0s)
+[ref](https://www.thespruceeats.com/spanish-omelet-tortilla-espanola-3083734)
+[video](https://www.youtube.com/watch?v=X_idvqxRD3E&t=0s)
