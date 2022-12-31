@@ -1,5 +1,6 @@
 === Group ===
 * [[Bread]]
+* [[Cake]]
 * [[Chili]]
 * [[Drinks]]
 * [[Gravy]]
