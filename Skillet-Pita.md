@@ -31,3 +31,5 @@ Heat skillet.
 Roll out balls and cook in skillet, approximately 2 minutes per side.
 
 [ref](https://themediterraneaneats.com/homemade-pita-bread/)
+
+12/31/22: Texture is very similar to naan.
