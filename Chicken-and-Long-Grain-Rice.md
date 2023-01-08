@@ -3,7 +3,7 @@
 * 1 tablespoon vegetable oil
 * 1 tablespoon margarine
 * 1 lb chicken breast, boneless and skinless, cut into cubes
-* &frac12; cup onion, finely chopped
+* 1 onion, finely chopped
 * 1 (10&frac34; ounce) can condensed cream of mushroom soup, undiluted
 * 1 cup water
 * &frac34; cup long grain rice
