@@ -15,3 +15,6 @@ Place ingredients in Instant Pot.  Run Soup/Broth program for 240 minutes.
 Remove solids.
 
 Cool.  Skim off congealed fat.  Strain.
+
+## Used In
+* [[Mushroom Gravy]]
