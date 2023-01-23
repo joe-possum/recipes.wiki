@@ -19,3 +19,7 @@ Beat eggs and add sugar in large saucepan.  Slowly blend in milk while beating t
 Mix in heavy cream and vanilla.
 
 Serve with nutmeg.
+
+[ref](https://www.allrecipes.com/recipe/17989/luscious-eggnog/)
+
+Log: 1/22/23
