@@ -1,5 +1,6 @@
 * [[Brussels Sprouts]]
 * [[Carrots]]
 * [[Mushrooms]]
+* [[Onion Pie]]
 * [[Potatoes]]
 * [[Spinach]]
