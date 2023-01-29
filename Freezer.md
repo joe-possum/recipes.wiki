@@ -1,19 +1,19 @@
-=== Corn
+### Corn
 * HEB Super Sweet White Corn 16oz
-=== Okra
+### Okra
 * HEB Okra 16 oz
-=== Snap Peas
+### Snap Peas
 * HEB 2x Sugar Snap Peas
 * HEB Sugar Snap Stir Fry
-=== Mixed
+### Mixed
 * HEB Riced Veggie Original Cauli
-=== Chicken
+### Chicken
 * Tyson Buffalo Chicken Strips
-=== Turkey
+### Turkey
 * HEB Ground Turkey 93% Lean 16 oz
 * HEB Hatch Pepper Turkey Burgers 32 oz partial
 * HEB Fully Cooked Turkey Burgers
-=== Seafood
+### Seafood
 * Striped Pangasuis 32 oz
 * 2x HEB Wild Gulf Shrimp 16 oz
 * 2x Ahi Tuna Steaks
