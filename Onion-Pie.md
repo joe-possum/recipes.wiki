@@ -10,3 +10,5 @@
 In a large skillet, saute onions in oil until soft but not browned; drain well. In a large bowl, whisk eggs. Stir in the bread crumbs, cheese, parsley and onions.
 
 Place in a greased 10-in. pie plate. Bake at 350° until a knife inserted in the center comes out clean, 35-40 minutes.
+
+[ref](https://www.tasteofhome.com/recipes/onion-pie/)
