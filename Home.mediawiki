@@ -3,6 +3,7 @@
 * [[Cake]]
 * [[Chili]]
 * [[Drinks]]
+* [[Eggs]]
 * [[Fruit]]
 * [[Gravy]]
 * [[Grill]]
