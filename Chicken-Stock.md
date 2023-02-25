@@ -17,4 +17,5 @@ Remove solids.
 Cool.  Skim off congealed fat.  Strain.
 
 ## Used In
+* [[Boulangère Potatoes]]
 * [[Mushroom Gravy]]
