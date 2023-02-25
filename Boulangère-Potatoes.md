@@ -27,3 +27,5 @@ Fill dish with broth to just cover.
 Dot butter over surface.
 
 Cook for 60 minutes covered with foil.  Remove the foil and cook for a further 15-20 minutes until the potatoes are tender and the top is golden and crisp.
+
+[ref](https://www.sprinklesandsprouts.com/boulangere-potatoes/)
