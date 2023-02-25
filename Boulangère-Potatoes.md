@@ -1,0 +1,29 @@
+## Meta
+* Oven: 75 min @ 350&deg;F
+* Dish: 2 Qt
+
+## Ingredients
+* 1 lb onion
+* 2&frac12; lb potatoes
+* 2 tablespoon rosemary
+* 2 teaspoon salt
+* 1 teaspoon black pepper
+* 2 cups chicken stock
+* 2 tablespoon butter
+
+## Procedure
+Finely slice onion
+
+Butter 2 Qt baking pan
+
+Crush rosemary, salt and pepper
+
+Slice potatoes to &frac18; inch slices
+
+Arrange a layer of potatoes in your prepared baking dish, then top with onions, some of the chopped rosemary, salt, and pepper. Repeat the layers finishing with a top layer of potatoes and rosemary.
+
+Fill dish with broth to just cover.
+
+Dot butter over surface.
+
+Cook for 60 minutes covered with foil.  Remove the foil and cook for a further 15-20 minutes until the potatoes are tender and the top is golden and crisp.
