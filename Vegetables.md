@@ -3,5 +3,6 @@
 * [[Mushrooms]]
 * [[Onion and Cheddar Biscuits]]
 * [[Onion Pie]]
+* [[Onion]]
 * [[Potatoes]]
 * [[Spinach]]
