@@ -1,16 +1,16 @@
 ## Ingredients
 * 3/4 lb fettuccini pasta
 * 1 lb large raw shrimp, peeled and deveined (21-25 ct)
-* 1 Tbsp [olive oil](https://amzn.to/2REjCtT)
-* 1/2 [onion](https://natashaskitchen.com/how-to-chop-an-onion-a-video-tutorial/), (medium), finely chopped
+* 1 Tbsp olive oil
+* 1/2 onion, (medium), finely chopped
 * 2 Tbsp unsalted butter
 * 1 garlic clove, minced
 * 1/3 cup white wine, I used Chardonnay
 * 2 cups whipping cream
 * 1/3 cup shredded parmesan cheese
-* 1/2 tsp [Sea salt](https://amzn.to/2XxIjOi), or to taste
+* 1/2 tsp salt, or to taste
 * 1/4 tsp black pepper, or to taste
-* 1/4 tsp [paprika](https://amzn.to/2JW3BfX), or to taste
+* 1/4 tsp paprika, or to taste
 * 1 Tbsp Parsley, finely chopped, to garnish
 
 ## Procedure
