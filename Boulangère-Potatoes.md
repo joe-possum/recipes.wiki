@@ -22,7 +22,7 @@ Slice potatoes to &frac18; inch slices
 
 Arrange a layer of potatoes in your prepared baking dish, then top with onions, some of the chopped rosemary, salt, and pepper. Repeat the layers finishing with a top layer of potatoes and rosemary.
 
-Fill dish with broth to just cover.
+Add broth.
 
 Dot butter over surface.
 
@@ -33,3 +33,5 @@ Cook for 60 minutes.
 Remove the foil and cook for a further 15-20 minutes until the potatoes are tender and the top is golden and crisp.
 
 [ref](https://www.sprinklesandsprouts.com/boulangere-potatoes/)
+
+2023/02/25 --- Filled with stock to cover, this was too much.  Try with 2 cups.
