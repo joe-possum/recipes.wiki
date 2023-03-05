@@ -1,5 +1,6 @@
 * [[Chicken Vindaloo]]
 * [[Daal]]
 * [[Grilled Chicken Tikka Kebabs]]
+* [[Ghurma Aloo]]
 * [[Meen Kari - Madras Hot Fish Curry]]
 * [[Naan]]
