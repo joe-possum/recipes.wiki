@@ -1,4 +1,5 @@
 * [[Boulangère Potatoes]]
+* [[Ghurma Aloo]]
 * [[Roasted Potatoes]]
 * [[Spanish Omelette]]
 * [[Spinach and Potatoes Andalucia]]
