@@ -19,7 +19,7 @@
 Frozen pizza
 
 ## <a name=5>Sunday, March 5</a>
-Pasta
+[[Ghurma Aloo]]
 
 ## <a name=6>Monday, March 6</a>
 Gumbo
