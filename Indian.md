@@ -4,4 +4,4 @@
 * [[Ghurma Aloo]]
 * [[Meen Kari - Madras Hot Fish Curry]]
 * [[Naan]]
-* [[Tandoor Chicken Drumsticks]]
+* [[Tandoori Chicken Drumsticks]]
