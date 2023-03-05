@@ -16,7 +16,7 @@
 ## Procedure
 Use a paper towel to pat dry the chicken drumsticks completely before adding seasoning. Score each drumstick with a knife to make 2-3 shallow cuts, about ¼-inch deep. This helps the chicken soak in all the flavors.
 
-In a small [mixing bowl](https://amzn.to/32fG9Vs), combine salt, pepper, garlic powder, ginger root powder, turmeric, cumin, garam masala, and paprika. Mix well with a spoon until evenly distributed. Rub the seasoning all over the chicken to coat evenly including in between the cuts.
+In a small mixing bowl, combine salt, pepper, garlic powder, ginger root powder, turmeric, cumin, garam masala, and paprika. Mix well with a spoon until evenly distributed. Rub the seasoning all over the chicken to coat evenly including in between the cuts.
 
 Place chicken drumsticks into a zip-loc bag. Add in all the wet ingredients including oil, lemon juice, and yogurt and stir well to combine. Press the air out of the bag and seal tightly. Press the marinade around the chicken drumsticks to coat. Place bag in the refrigerator and marinate for at least 1 hour, up to overnight.
 
