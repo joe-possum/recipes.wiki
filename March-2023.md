@@ -16,10 +16,14 @@
 [[16 Bean Soup]]
 
 ## <a name=4>Saturday, March 4</a>
-Gumbo
+Frozen pizza
 
 ## <a name=5>Sunday, March 5</a>
+Pasta
+
 ## <a name=6>Monday, March 6</a>
+Gumbo
+
 ## <a name=7>Tuesday, March 7</a>
 ## <a name=8>Wednesday, March 8</a>
 ## <a name=9>Thursday, March 9</a>
