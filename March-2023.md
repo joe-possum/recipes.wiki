@@ -19,7 +19,7 @@
 Frozen pizza
 
 ## <a name=5>Sunday, March 5</a>
-[[Ghurma Aloo]]
+[[Ghurma Aloo]] and [[Tandoori Chicken Drumsticks]]
 
 ## <a name=6>Monday, March 6</a>
 Gumbo
