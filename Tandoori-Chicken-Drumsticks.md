@@ -23,3 +23,5 @@ Place chicken drumsticks into a zip-loc bag. Add in all the wet ingredients incl
 Preheat the grill to high heat.  Place the chicken drumsticks on the grill and cook over medium heat for 3-4 minutes on each side until nicely charred and the internal temperature for the chicken reaches 165 F. Flip occasionally to avoid overcooking.
 
 Let the drumsticks rest for 5 minutes. Drizzle with extra lemon juice and garnish with cilantro.
+
+[ref](https://www.aheadofthyme.com/tandoori-chicken-drumsticks/)
