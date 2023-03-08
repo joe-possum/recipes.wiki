@@ -22,10 +22,14 @@ Frozen pizza
 [[Ghurma Aloo]] and [[Tandoori Chicken Drumsticks]]
 
 ## <a name=6>Monday, March 6</a>
-Gumbo
+[[Shrimp and Okra Gumbo]]
 
 ## <a name=7>Tuesday, March 7</a>
+[[Shrimp and Okra Gumbo]] left overs
+
 ## <a name=8>Wednesday, March 8</a>
+[[Chicken Alfredo]]
+
 ## <a name=9>Thursday, March 9</a>
 ## <a name=10>Friday, March 10</a>
 ## <a name=11>Saturday, March 11</a>
