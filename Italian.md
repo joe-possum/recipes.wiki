@@ -1,1 +1,2 @@
+* [[Chicken Alfredo]]
 * [[Lasagna]]
