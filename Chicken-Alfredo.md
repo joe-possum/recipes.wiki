@@ -1,10 +1,10 @@
-* 20 oz boneless skinless chicken thighs
+* 16 oz boneless skinless chicken thighs
 * 8 oz mushrooms
 * 2 red bell pepper
 * 2 tablespoons dry sherry
-* 15 oz jar Bertoli Creamy Basil Alfredo sauce
-* 12 oz H‑E‑B Broccoli Florets
-* 2/3 lb uncooked fettuccine
+* 15 oz jar [Bertoli Creamy Basil Alfredo](https://www.heb.com/product-detail/bertolli-creamy-basil-alfredo-sauce-15-oz/2048575) sauce
+* 12 oz [H‑E‑B Broccoli Florets](https://www.heb.com/product-detail/h-e-b-broccoli-florets-12-oz/1742409)
+* &frac13; lb uncooked [fettuccine](https://www.heb.com/product-detail/h-e-b-organics-fettuccine/1739766)
 * 2 tablespoons shredded fresh Parmesan cheese
 
 Slice chicken thighs and place in bottom of Instant Pot.
@@ -21,3 +21,5 @@ Boil fettuccine to readiness.
 Drain fettuccine and stir into Instant Pot.
 
 Serve with shredded Parmesan.
+
+3/8/2023
