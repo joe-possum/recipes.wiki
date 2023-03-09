@@ -1,1 +1,1 @@
-* [[[Chicken Alfredo]]
+* [[Chicken Alfredo]]
