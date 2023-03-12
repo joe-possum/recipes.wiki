@@ -21,7 +21,7 @@
 
 ### Other 
 * [[Seasonal]]
-* [https://www.thespruceeats.com/types-of-red-chiles-2342639 Spruce Eats: 12 Common Dried Chile Peppers]
+* [Spruce Eats: 12 Common Dried Chile Peppers](https://www.thespruceeats.com/types-of-red-chiles-2342639)
 * [[Spices]]
 * [[Cans]]
 * [[Freezer]]
