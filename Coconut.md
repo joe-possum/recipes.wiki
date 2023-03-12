@@ -5,3 +5,5 @@ Coconut Milk:
 * &frac34; water
 
 [ref](https://thecoconutmama.com/coconut-milk-vs-coconut-cream/)
+
+* [[Coconut Milk from scratch]]
