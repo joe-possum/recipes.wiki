@@ -13,9 +13,9 @@
 * Dried Parsley for Garnish
 
 Gravy:
-* 1/2 stick of butter
-* 2 cups of veggie broth
-* 1 cup heavy whipping cream
+* 4 Tbsp stick of butter
+* 16 oz of veggie broth
+* 8 oz heavy whipping cream
 * 1 Tbsp Dijon Mustard
 * 1/2 tsp black pepper
 * 1 tsp dried dill
