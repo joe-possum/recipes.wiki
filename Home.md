@@ -22,6 +22,7 @@
 * [[Seasonal]]
 * [Spruce Eats: 12 Common Dried Chile Peppers](https://www.thespruceeats.com/types-of-red-chiles-2342639)
 * [[Spices]]
+* [[Coconut]]
 * [[Cans]]
 * [[Freezer]]
 * [[Aerogarden]]
