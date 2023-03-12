@@ -16,3 +16,5 @@ Add the remaining 2 cups of water (or 1 cup, for creamier milk), blend until smo
 Place your cheesecloth or nut milk bag in a strainer, and place the strainer over a mixing bowl.
 
 Pour the coconut milk in your bowl covered with a nut milk bag or cheesecloth. Strain well using your hands to squeeze the coconut milk. Discard the pulp or save it to make coconut flour or add to granola recipes or baked goods.
+
+[ref](https://www.glowingblush.com/how-to-make-coconut-milk/)
