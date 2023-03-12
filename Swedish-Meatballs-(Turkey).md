@@ -1,0 +1,61 @@
+## Ingredients
+### Meatballs:
+* 1 Pound of Ground Turkey
+* 2 Eggs
+* 2 Tbsp Garlic Mince
+* 2 Tbsp whole milk
+* 1/4 Panko Bread Crumbs
+* 1/2 tsp of salt
+* 1 tsp black pepper
+* 1/2 tsp all spice
+* 1 tsp Worcestershire Sauce
+* 1 small white onion, finely diced
+* Dried Parsley for Garnish
+
+Gravy:
+* 1/2 stick of butter
+* 2 cups of veggie broth
+* 1 cup heavy whipping cream
+* 1 Tbsp Dijon Mustard
+* 1/2 tsp black pepper
+* 1 tsp dried dill
+* pinch of flour and water, mixed to a paste
+
+Mashed Potatoes:
+* 4-5 Yukon Gold potatoes leads to about 3 servings or so
+* 2 Tbsp Sour Cream
+* 1 tsp garlic powder
+* 1/2 tsp black pepper
+* 1 tsp cumin
+* 1 tsp Dried Dill
+
+## Procedure
+
+Peel potatoes.  Chop into &frac14;-&frac38; in quartered slices.  Boil 10 minutes.
+
+Dice onion finely.
+
+Mix ground turkey, eggs, garlic and milk until uniformly mixed.
+
+Add Panko breakdcrumbs, salt, black pepper, allspice and Worscestershire sauce.
+
+Add onion.
+
+Form meatballs.  Refrigerate for 15 minutes.
+
+Mash potatoes.  Add sour cream, milk, garlic powder, salt, cumin, black pepper and dill.
+
+Fry meatballs in batches.  Drain.
+
+Add butter to skillet, melt.  Add broth.  Add dijon and whisk.  
+
+Lower heat.  Add heavy cream.
+
+Mix flour with water to create paste.  Add to sauce.
+
+Season with black pepper and dill.
+
+Add meatballs to sauce, cover with sauce and ensure 165 internal temperature.
+
+Serve mashed potato on place.  Form crater.  Place meatballs in crater.  Cover with sauce.  Garnish with parsley.
+ 
