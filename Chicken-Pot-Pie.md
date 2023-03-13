@@ -12,12 +12,16 @@
 * ¼ teaspoon Ground Nutmeg
 * 2 tablespoons Parsley chopped
 
+Total: approximately 48 oz
+
 ### For the Sauce:
 * 6 ounces Sweet Butter
 * 3/4 cup All Purpose Flour
 * 1 large Onion cut into small dice
 * 6 cups Chicken Stock, add more of needed
 * 1 cup Heavy Whipping Cream
+
+Total: approximately 56 oz
 
 ### Prepare the Dish:
 # 1 sheet Puff Pastry Dough
