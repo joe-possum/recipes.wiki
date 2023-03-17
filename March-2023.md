@@ -42,10 +42,20 @@ Frozen pizza
 [[Swedish Meatballs (Turkey)]] and [[Creamed Spinach and Mushrooms]]
 
 ## <a name=17>Friday, March 17</a>
+[[Swedish Meatballs (Turkey)]] and [[Creamed Spinach and Mushrooms]] leftover.
+
 ## <a name=18>Saturday, March 18</a>
+[[Ghurma Aloo]] and [[Tandoori Chicken Drumsticks]]
+
 ## <a name=19>Sunday, March 19</a>
+[[Thai Coconut Curry]]
+
 ## <a name=20>Monday, March 20</a>
+[[Thai Coconut Curry]]
+
 ## <a name=21>Tuesday, March 21</a>
+[[Chicken Pot Pie]]
+
 ## <a name=22>Wednesday, March 22</a>
 ## <a name=23>Thursday, March 23</a>
 ## <a name=24>Friday, March 24</a>
