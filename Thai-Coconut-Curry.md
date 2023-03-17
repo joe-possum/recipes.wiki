@@ -1,15 +1,31 @@
 Combine with [[Jasmine Rice]].
 
+## Ingredients
+
 * 1.5 lb chicken breast
-* 16 oz Yai's Thai Red Thai Coconut Curry
+
+### Marinade
+* 3 tablespoons Thai red curry paste
+* 3 cloves garlic, finely minced
+* 1 tablespoon fresh ginger
+* 2 teaspoons ground coriander
+* 1 teaspoon kosher salt, or to taste
+* 1/2 teaspoon freshly ground black pepper, or to taste
+* 1 tablespoon lime juice
+
+### Body
+* one 13-ounce can coconut milk
+* about 3 cups fresh spinach leaves
+* 1 to 1 1/2 cups shredded carrots
 * 1 onion
 * 1 Red bell pepper
 * 1 Green bell pepper
 * 1 Yellow bell pepper
 
-Pour sauce into bowl.  Slice chicken breast in to strips and place in sauce to marinate.
+## Procedure
+Combine marinade ingredients.  Slice chicken breast in to strips and marinate overnight.
 
-Place marinade and chicken in to Instant Pot, select Steam, set timer for 2 minutes.  Will take a while to reach pressure, and after cooking at pressure more time to lose pressure.
+Place marinade, chicken, coconut milk and spinach in to Instant Pot, select Steam, set timer for 2 minutes.  Will take a while to reach pressure, and after cooking at pressure more time to loose pressure.
 
 Start rice.
 
