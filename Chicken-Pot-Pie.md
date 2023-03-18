@@ -24,8 +24,8 @@ Total: approximately 48 oz
 Total: approximately 56 oz
 
 ### Prepare the Dish:
-# 1 sheet Puff Pastry Dough
-# 2 Egg Yolks, mixed with 1 tablespoon of Milk
+* 1 sheet Puff Pastry Dough
+* 2 Egg Yolks, mixed with 1 tablespoon of Milk
 
 ## Procedure
 ### Make the Pie:
