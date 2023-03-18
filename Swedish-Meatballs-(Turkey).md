@@ -60,3 +60,5 @@ Add meatballs to sauce, cover with sauce and ensure 165 internal temperature.
 Serve mashed potato on place.  Form crater.  Place meatballs in crater.  Cover with sauce.  Garnish with parsley.
  
 [ref](https://www.youtube.com/watch?v=9ITW_MrrdsQ)
+
+3/16/2023 --- Meat mixture was too wet.  Too much milk?  Had to add bread crumbs.  [Emeril Lagasse](https://www.foodnetwork.com/recipes/emeril-lagasse/swedish-meatballs-3644770) version uses more bread crumbs and soaks them in milk / cream before mixing with meat.
