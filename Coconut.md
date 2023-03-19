@@ -11,4 +11,6 @@ Coconut Milk:
 ### Coconut Analysis
 * 1 Coconut yield 12.88 oz flesh
 * 12.52 after shredding
-
+* 2 cups milk per blend / extraction (2x)
+** First more cream
+** Second more opaque (more ground solids)
