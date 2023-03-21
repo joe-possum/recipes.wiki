@@ -25,3 +25,5 @@ Meanwhile, roughly chop the spinach (wash and pat dry first if not using bagged 
 After 20 to 25 minutes and the potatoes are fully cooked through, just pierce with a toothpick to ensure they are done, add in the spinach, place the lid back on the pan and cook until the spinach is wilted, about 1 to 2 minutes, then remove from the heat
 
 Gently mix everything together, then transfer into a large shallow bowl and sprinkle with finely chopped parsley, enjoy!
+
+[ref: Spain on a Fork](https://spainonafork.com/spanish-spinach-and-potatoes-recipe/)
