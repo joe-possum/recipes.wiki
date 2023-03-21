@@ -1,4 +1,4 @@
-Ingredients
+## Ingredients
 * 16 oz chicken thighs. You can also use chicken breast, or a combination of boneless chicken.
 * 1 tablespoon olive oil
 * 1 medium onion
