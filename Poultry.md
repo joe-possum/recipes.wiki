@@ -7,7 +7,6 @@
 ### Breast
 * [[Chicken and Long Grain Rice]]
 * [[Chicken Pot Pie]]
-* [[Chicken Saag]]
 * [[Grilled Chicken Tikka Kebabs]]
 * [[Thai Coconut Curry]]
 * [[Thai Green Curry Chicken]]
@@ -16,6 +15,7 @@
 ### Thigh
 * [[Sesame Chicken with Cashews]]
 * [[Chicken Alfredo]]
+* [[Chicken Saag]]
 * [[Chicken Vindaloo]]
 
 ### Drumstick / Wing
