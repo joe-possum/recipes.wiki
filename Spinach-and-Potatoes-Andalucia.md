@@ -1,6 +1,6 @@
 ## Ingredients
 * 2 tbsp extra virgin olive oil 30 ml
-* 12 baby red potatoes
+* 12 [baby red potatoes](https://www.heb.com/product-detail/season-s-select-fresh-baby-red-potatoes-1-5-lbs/4104501)
 * 1 onion
 * 8 cloves garlic
 * 1 1/4 tsp sweet smoked Spanish paprika 3 grams
