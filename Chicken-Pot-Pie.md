@@ -1,13 +1,13 @@
 ## Ingredients
 ### For the Pie:
-* ½ pounds Bacon sliced
-* 1 ½ lbs. boneless and skinless Chicken Breast cut into bite size
+* 6 oz Bacon sliced
+* 1 lb boneless and skinless Chicken Breast cut into bite size
 * 6 ounces Mushrooms sliced
 * 1 tablespoons Fresh Sage chopped, ½ if dried
 * 1 tablespoons Fresh Thyme chopped, ½ if dried
 * ½ teaspoon Cayenne
 * 1 cup Peas defrosted
-* 1 ½ cup Carrot Pieces parboiled 90%
+* 9 oz Carrot Pieces parboiled 90%
 * 2 tablespoons Garlic chopped
 * ¼ teaspoon Ground Nutmeg
 * 2 tablespoons Parsley chopped
@@ -15,13 +15,13 @@
 Total: approximately 48 oz
 
 ### For the Sauce:
-* 6 ounces Sweet Butter
-* 3/4 cup All Purpose Flour
+* 4 oz Sweet Butter
+* ½ cup All Purpose Flour
 * 1 large Onion cut into small dice
-* 6 cups Chicken Stock, add more of needed
-* 1 cup Heavy Whipping Cream
+* 28 oz Chicken Stock, add more of needed
+* 6 oz cup Heavy Whipping Cream
 
-Total: approximately 56 oz
+Total: approximately 40 oz
 
 ### Prepare the Dish:
 * 1 sheet Puff Pastry Dough
