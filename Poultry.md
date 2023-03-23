@@ -1,6 +1,3 @@
-## Metadata
-* Oven 400&deg;F
-
 ## Ingredients
 ### Whole
 * [[Rosemary Citrus Cornish Hens]]
