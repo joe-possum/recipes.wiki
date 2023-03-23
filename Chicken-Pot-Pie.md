@@ -1,3 +1,6 @@
+## Metadata
+* Oven 400&deg;F
+
 ## Ingredients
 ### For the Pie:
 * 6 oz Bacon sliced
@@ -45,3 +48,5 @@ Place the dough like the Chef did in the video! Brush the top with egg wash
 Bake until the dough is golden brown (about 30 minutes)
 
 [ref](https://chefjeanpierre.com/recipes/chicken-pot-pie-recipe/)
+
+3/22/2023 --- Pots tend to overflow in oven.
