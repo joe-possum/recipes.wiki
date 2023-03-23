@@ -1,3 +1,7 @@
+## Metadata
+* Oven 400&deg;F
+
+## Ingredients
 ### Whole
 * [[Rosemary Citrus Cornish Hens]]
 * [[Brine for 6 lb chicken]]
