@@ -62,6 +62,8 @@ Frozen pizza
 ## <a name=25>Saturday, March 25</a>
 ## <a name=26>Sunday, March 26</a>
 ## <a name=27>Monday, March 27</a>
+[[Spanish Omelette]]
+
 ## <a name=28>Tuesday, March 28</a>
 ## <a name=29>Wednesday, March 29</a>
 ## <a name=30>Thursday, March 30</a>
