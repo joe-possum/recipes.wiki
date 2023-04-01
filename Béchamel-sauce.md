@@ -14,7 +14,7 @@ In a heavy-bottomed saucepan, warm the milk over medium heat, stirring occasiona
 
 Meanwhile, in a separate heavy-bottomed saucepan, melt the butter over medium heat.
 
-With a wooden spoon, stir the flour into the melted butter a little bit at a time, until it is fully incorporated into the butter, giving you a pale yellow-colored paste [called a roux](https://www.thespruceeats.com/how-to-make-roux-995452). Heat the roux for another minute or so to cook off the taste of raw flour. As with the milk, you don't want the roux to be too hot. It should be moderately warm but not cold, either.
+With a wooden spoon, stir the flour into the melted butter a little bit at a time, until it is fully incorporated into the butter, giving you a pale yellow-colored roux. Heat the roux for another minute or so to cook off the taste of raw flour. As with the milk, you don't want the roux to be too hot. It should be moderately warm but not cold, either.
 
 Using a wire whisk, very slowly add the warm milk to the roux, whisking vigorously to make sure it's free of lumps.
 
