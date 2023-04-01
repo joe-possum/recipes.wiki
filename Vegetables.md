@@ -1,6 +1,7 @@
 * [[Broccoli]]
 * [[Brussels Sprouts]]
 * [[Carrots]]
+* [[Cauliflower]]
 * [[Mushrooms]]
 * [[Onion]]
 * [[Potatoes]]
