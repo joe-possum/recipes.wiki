@@ -5,7 +5,7 @@
 * [[Chicken Saag]]
 ### Potato
 * [[Ghurma Aloo]]
-* [[Aloo Saag]]
+* [[Saag Aloo]]
 ### Fish
 * [[Meen Kari - Madras Hot Fish Curry]]
 ### Bread and Daal
