@@ -1,7 +1,13 @@
+### Chicken
 * [[Chicken Vindaloo]]
-* [[Daal]]
 * [[Grilled Chicken Tikka Kebabs]]
-* [[Ghurma Aloo]]
-* [[Meen Kari - Madras Hot Fish Curry]]
-* [[Naan]]
 * [[Tandoori Chicken Drumsticks]]
+* [[Chicken Saag]]
+### Potato
+* [[Ghurma Aloo]]
+* [[Saag Aloo]]
+### Fish
+* [[Meen Kari - Madras Hot Fish Curry]]
+### Bread and Daal
+* [[Naan]]
+* [[Daal]]
