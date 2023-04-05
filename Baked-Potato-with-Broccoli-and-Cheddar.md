@@ -24,4 +24,5 @@ Saute bacon.
 Prepare roux with butter and flour.  Add milk and allow to thicken.  Add the cheese and stir until melted and the sauce is smooth, 1 to 2 minutes. 
 
 Cut the potatoes open and season with some salt and black pepper. Top with the broccoli and bacon and pour over the cheese sauce.
+[ref: Food Network, Instant Pot Baked Potatoes with Broccoli and Cheddar](https://www.foodnetwork.com/recipes/food-network-kitchen/instant-pot-baked-potatoes-with-broccoli-and-cheddar-5450019)
 
