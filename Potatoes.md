@@ -1,4 +1,5 @@
 * [[Roasted Potatoes]]
+* [[Baked Potato with Broccoli and Cheddar]]
 ### French
 * [[Boulangère Potatoes]]
 ### Indian
