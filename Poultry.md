@@ -9,6 +9,7 @@
 * [[Chicken and Long Grain Rice]]
 * [[Chicken Pot Pie]]
 * [[Grilled Chicken Tikka Kebabs]]
+* [[Mac and Cheddar Cheese with Chicken and Broccoli]]
 * [[Thai Coconut Curry]]
 * [[Thai Green Curry Chicken]]
 * [[Tuscan Chicken]]
