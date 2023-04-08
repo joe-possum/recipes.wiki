@@ -1,0 +1,3 @@
+273. Jus
+Foncez une casserole avec de fines bardes de lard, rouelles d'oignons et carottes, thym et laurier; mettez dessus 1 jarret de veau coupé en morceaux et quelques morceaux de bœuf; couvrez la casserole et laissez suer à petit feu. Sautez de temps en temps les viandes; lorsque le fond commence à s'attacher, mouillez de 1 verre de vin blanc, couvrez et laissez réduire à fond, mouillez ensuite avec 1/2 bouteille de vin blanc et 2 à 3 l d'eau.
+Faites bouillir, écumez et laissez cuire 5 à 6 heures à petit feu. Passez avant de vous en servir.
