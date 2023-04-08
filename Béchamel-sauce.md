@@ -29,3 +29,10 @@ Season the sauce very lightly with salt and white pepper. Add a pinch of nutmeg.
 Keep the béchamel covered until you're ready to use it.
 
 [ref: Spruce Eats, Béchamel Sauce](https://www.thespruceeats.com/bechamel-sauce-recipe-996082)
+
+### J.-B Roubel
+Mettez dns une casserole gros comme un oeuf de beurre et deux cuillerée à soupe de farine; passe quelques minutes sur le feu en tournant avec une cuiller, sans laisser roussir.
+
+Délayez ce mélange avec 75 cl de lait bouillant, pour obtenir une sauce un peu épaisse et sans grumeaux.
+
+D' autre part, faites revenir au beurre, dans un petit poêlon, un peu de jambon maigre et cru coupé en dés, 1 oignon et 1 carotte coupés de même; ajoutez cette garniture (ou mirepoix) à la sauce préparée, ainsi qu'un bouquet garni, du sel, du poivre en grains, un peu de muscade et laissez cuirre à petit feu 30 à 40 minutes environ; passez ensuite cette sauce au chinois.
