@@ -31,7 +31,7 @@ Keep the béchamel covered until you're ready to use it.
 [ref: Spruce Eats, Béchamel Sauce](https://www.thespruceeats.com/bechamel-sauce-recipe-996082)
 
 ### J.-B Roubel
-Mettez dns une casserole gros comme un oeuf de beurre et deux cuillerée à soupe de farine; passe quelques minutes sur le feu en tournant avec une cuiller, sans laisser roussir.
+Mettez dans une casserole gros comme un oeuf de beurre et deux cuillerée à soupe de farine; passe quelques minutes sur le feu en tournant avec une cuiller, sans laisser roussir.
 
 Délayez ce mélange avec 75 cl de lait bouillant, pour obtenir une sauce un peu épaisse et sans grumeaux.
 
