@@ -16,6 +16,7 @@
 ## <a name=6>Thursday, April 6</a>
 ## <a name=7>Friday, April 7</a>
 ## <a name=8>Saturday, April 8</a>
+[[Tandoori Chicken Drumsticks]] and [[Ghurma Aloo]]
 ## <a name=9>Sunday, April 9</a>
 ## <a name=10>Monday, April 10</a>
 ## <a name=11>Tuesday, April 11</a>
