@@ -34,4 +34,4 @@ Now add the potatoes and cook for a further 10 minutes until you have the consis
 
 Garnish with chopped coriander and serve with roti, naan or rice
 
-[ref: [The Authentic PunjaBee, Aloo Gobi](https://www.authenticpunjabee.com/)
+[ref: The Authentic PunjaBee, Aloo Gobi](https://www.authenticpunjabee.com/)
