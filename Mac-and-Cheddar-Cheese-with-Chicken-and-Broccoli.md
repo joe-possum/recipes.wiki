@@ -12,7 +12,7 @@
 * 4 oz heavy cream
 * 8 oz chicken stock
 * 3 oz grated cheddar 
-2 teaspoons dry mustard
+* 2 teaspoons dry mustard
 * 1 teaspoon kosher salt
 * ¼ teaspoon black pepper
 * ⅛ teaspoon freshly grated nutmeg
