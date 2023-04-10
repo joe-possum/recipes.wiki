@@ -3,6 +3,7 @@
 ### French
 * [[Boulangère Potatoes]]
 ### Indian
+* [[Aloo Gobi]]
 * [[Ghurma Aloo]]
 * [[Saag Aloo]]
 ### Spanish
