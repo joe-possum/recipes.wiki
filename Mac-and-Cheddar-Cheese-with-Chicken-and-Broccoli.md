@@ -4,14 +4,14 @@
 * 1 onion
 ### Pasta
 * 10 &frac23; oz macaroni
-* 2 cups broccoli florets
+* 6 oz broccoli florets
 ### Sauce
-* 2 oz butter
-* 2 oz flour
+* 1 oz butter
+* 1 oz flour
 * 16 oz milk
 * 4 oz heavy cream
 * 8 oz chicken stock
-* 6 oz grated cheddar 
+* 3 oz grated cheddar 
 2 teaspoons dry mustard
 * 1 teaspoon kosher salt
 * ¼ teaspoon black pepper
@@ -41,7 +41,7 @@ Remove from heat, mix in cheese.
 ### Pasta
 To boiling pasta water, add pasta and salt to season the cooking water. Cook 5 minutes, then add broccoli and cook 3 minutes more or until pasta is cooked to al dente and florets are just tender.
 
-Drain and add to sauce.  Add chicken.  Transfer to 3-quart greased baking dish.
+Drain and add to sauce.  Add chicken.  Transfer to 3-quart greased baking dish.  Sprinkle with additional cheese.
 
 Bake 30 minutes at 350&deg;F.
 
