@@ -9,9 +9,9 @@
 
 |||||
 |---|---|---|---|
-| [[Balkan]] | [[English]] | [[French]] | [[Greek]]  |
-| [[Indian]] | [[Italian]] | [[Middle East]] | [[Spanish]] |
-| [[Swedish]] | [[Thai]] |
+| [[Balkan]] | [[Cajun]] | [[English]] | [[French]] |
+| [[Greek]]  | [[Indian]] | [[Italian]] | [[Middle East]] |
+| [[Spanish]] | [[Swedish]] | [[Thai]] |
 
 ### Method 
 |||||
