@@ -24,3 +24,5 @@ Reduce the heat to low and add the eggs, 1 teaspoon salt and a few grinds of bla
 Bake until the eggs are set, 13 to 15 minutes.
 
 Let stand for 5 minutes, then slice into 6 pieces. Serve with hot sauce. Refrigerate in an airtight container for up to 1 week. 
+
+[ref: Food Network, Whole30 Veggie-Packed Breakfast](https://www.foodnetwork.com/recipes/food-network-kitchen/whole30-veggie-packed-breakfast-frittata-3908443)
