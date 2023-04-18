@@ -1,14 +1,14 @@
 ## Ingredients
-* &frac12 tablespoon Kashmiri chili powder
-* &frac12 tablespoon smoked paprika
-* &frac12 teaspoon cumin
-* &frac12 teaspoon oregano (dried)
-* &frac12 teaspoon garlic powder
+* &frac12; tablespoon Kashmiri chili powder
+* &frac12; tablespoon smoked paprika
+* &frac12; teaspoon cumin
+* &frac12; teaspoon oregano (dried)
+* &frac12; teaspoon garlic powder
 * 1 teaspoon brown sugar
-* &frac12 teaspoon salt
-* &frac14 teaspoon pepper
+* &frac12; teaspoon salt
+* &frac14; teaspoon pepper
 * 16 oz shrimp (uncooked, peeled)
-* &frac12 tablespoon olive oil
+* &frac12; tablespoon olive oil
 * 2 cloves garlic (minced)
 ### Optional garnish
 * cilantro (fresh, chopped)
