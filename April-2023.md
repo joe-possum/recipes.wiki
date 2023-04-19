@@ -27,6 +27,8 @@
 ## <a name=16>Sunday, April 16</a>
 ## <a name=17>Monday, April 17</a>
 ## <a name=18>Tuesday, April 18</a>
+[[Chicken Vindaloo]]
+
 ## <a name=19>Wednesday, April 19</a>
 ## <a name=20>Thursday, April 20</a>
 ## <a name=21>Friday, April 21</a>
