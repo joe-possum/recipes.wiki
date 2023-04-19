@@ -26,6 +26,8 @@
 ## <a name=15>Saturday, April 15</a>
 ## <a name=16>Sunday, April 16</a>
 ## <a name=17>Monday, April 17</a>
+[[Blackened Shrimp]] with [coucous](https://www.heb.com/product-detail/h-e-b-frozen-mediterranean-pearl-couscous/4096517)
+
 ## <a name=18>Tuesday, April 18</a>
 [[Chicken Vindaloo]]
 
