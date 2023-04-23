@@ -4,5 +4,6 @@
 * [[Cauliflower]]
 * [[Mushrooms]]
 * [[Onion]]
+* [[Peas]]
 * [[Potatoes]]
 * [[Spinach]]
