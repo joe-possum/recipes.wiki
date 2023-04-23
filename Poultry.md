@@ -7,6 +7,7 @@
 
 ### Breast
 * [[Chicken and Long Grain Rice]]
+* [[Chicken Ginger Noodle Soup]]
 * [[Chicken Pot Pie]]
 * [[Grilled Chicken Tikka Kebabs]]
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
