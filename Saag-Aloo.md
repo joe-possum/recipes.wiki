@@ -18,7 +18,7 @@
 ### Procedure
 Coarsely chop or slice onions, mince ginger and garlic. Wash, peel and chop potato in ½-inch cubes. Wash the baby spinach, if not pre-washed. 
 
-Turn on the Instant Pot on Saute (high). When it displays 'hot', add oil and cumin seeds. When cumin seeds begin to sizzle, add onions and saute for 2 minutes.
+Turn on the Instant Pot on Saute (high). When it displays 'hot', add oil and cumin seeds. When cumin seeds begin to sizzle, add onions and serrano pepper and saute for 2 minutes.
 
 Add minced ginger and garlic, and saute an additional minute. The garlic should start to smell fragrant.
 
