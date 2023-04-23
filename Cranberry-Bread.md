@@ -1,7 +1,7 @@
 ## Ingredients
 
-* 1&frac12; c. bread flour
-* &frac12; c. cornstarch
+* 1&frac12; c. [bread flour](Flour#Bread)
+* &frac12; c. [cornstarch](Flour#Cornstarch)
 * 1 tsp. kosher salt
 * 1 tsp. baking soda
 * &frac12; tsp. ground cloves
@@ -12,8 +12,8 @@
 * 1 tsp. pure vanilla extract
 * Zest of &frac12; an orange
 * &frac34; c. buttermilk
-* 1 c. cranberries
-* &frac12; c. roughly chopped walnuts
+* 1 c. [cranberries](Cranberries)
+* &frac12; c. roughly chopped [walnuts](Nuts#Walnuts)
 
 ## Procedure
 
