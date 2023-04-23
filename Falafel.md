@@ -1,10 +1,10 @@
 ## Ingredients
-* 2 cups dried chickpeas (Do NOT use canned or cooked chickpeas)
+* 2 cups dried [chickpeas](Beans#Garbanzo) (Do NOT use canned or cooked chickpeas)
 * ½ tsp baking soda
 * 1 cup fresh parsley leaves, stems removed
 * ¾ cup fresh cilantro leaves, stems removed
 * ½ cup fresh dill, stems removed
-* 1 small onion, quartered
+* 1 small [onion](Onion), quartered
 * 7-8 garlic cloves, peeled
 * Salt to taste
 * 1 tbsp ground black pepper
