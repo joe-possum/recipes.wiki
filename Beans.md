@@ -1,6 +1,7 @@
 ## Garbanzo
 * [HEB](https://www.heb.com/search/?q=Garbanzo)
 ### Recipes
+* [[Falafel]]
 * [[Thai Creamy Chickpea Curry]]
 ## Mixed
 * [HEB 16 Bean Soup Mix](https://www.heb.com/search/?q=16%20bean%20soup)
