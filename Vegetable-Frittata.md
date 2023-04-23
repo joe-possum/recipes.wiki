@@ -6,7 +6,7 @@
 * 1 small red bell pepper, diced
 * 1 small [red onion](Onion#Red), thinly sliced
 * 4 oz packed baby [spinach](Spinach)
-* 1 oz sun-dried tomatoes (not packed in oil), chopped
+* 1 oz [sun-dried tomatoes](Tomatoes#Sun-Dried) (not packed in oil), chopped
 * 1 clove garlic, sliced
 * Kosher salt and freshly ground black pepper
 
