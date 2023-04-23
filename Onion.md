@@ -6,3 +6,8 @@
 * [HEB](https://www.heb.com/product-detail/h-e-b-texas-roots-fresh-red-onions/2051110)
 ### Recipes
 * [[Vegetable Frittata]]
+
+## Scallion
+* [HEB](https://www.heb.com/search/?q=scallions)
+### Recipes
+* [[Carrot Ginger Soup with Roasted Vegetables]]
