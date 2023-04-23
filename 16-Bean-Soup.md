@@ -1,8 +1,8 @@
 ## Ingredients
-* 16 oz 16 Bean Soup mix
-* 1 onion
-* 1 carrot
-* 2 Stalks celery
+* 16 oz [16 Bean Soup](Beans#Mixed) mix
+* 1 [onion](Onion)
+* 1 [carrot](Carrots)
+* 2 Stalks [celery](Celery)
 * 2 bay leaves
 * 48 oz chicken stock
 * 1x [Old El Paso Taco Seasoning](https://www.heb.com/product-detail/old-el-paso-original-taco-seasoning-mix-1-oz/1046882)
