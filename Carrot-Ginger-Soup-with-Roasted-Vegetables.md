@@ -6,7 +6,7 @@
 * Kosher salt and freshly ground pepper
 * 1 14-ounce can light coconut milk
 * 1 15-ounce can cannellini beans, undrained
-* 1/2 acorn [squash](Squash#Acorn), seeded and chopped into 3/4-inch pieces
+* 1/2 [acorn squash](Squash#Acorn), seeded and chopped into 3/4-inch pieces
 * 3 cups roughly chopped [broccoli](Broccoli) florets and tender stems (about 1 head)
 ## Procedure
 Preheat the oven to 450 degrees F. Heat 1 tablespoon olive oil in a large wide pot or Dutch oven over medium-high heat. Add the scallion whites, ginger and garlic and cook, stirring occasionally, until softened, about 2 minutes. Stir in the carrots and season generously with salt and pepper. Add the coconut milk, beans with their liquid and 3 cups water. Cover and bring to a boil over high heat. Uncover and cook, stirring occasionally, until the carrots are very tender, 18 to 20 minutes.
