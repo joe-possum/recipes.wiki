@@ -15,3 +15,5 @@ Thinly slice the carrots into ribbons using a mandolin.
 Soak in ice water until the ribbons firm up and curl, about 15 minutes. Drain and pat dry. 
 
 Whisk together the cilantro, olive oil, honey, 1/2 teaspoon salt and the lime juice in a medium bowl. Add the carrots along with the feta cheese, almonds and dates, and toss until evenly combined.
+
+[ref: Food Network, Carrot, Date and Feta Salad](https://www.foodnetwork.com/recipes/food-network-kitchen/carrot-date-and-feta-salad-recipe-2109574)
