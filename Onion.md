@@ -2,4 +2,7 @@
 * [[Onion and Cheddar Biscuits]]
 * [[Onion Pie]]
 
-### Red
+## Red
+* [HEB](https://www.heb.com/product-detail/h-e-b-texas-roots-fresh-red-onions/2051110)
+### Recipes
+* [[Vegetable Frittata]]
