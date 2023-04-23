@@ -6,7 +6,7 @@
 * 1-13&frac12; oz can Coconut Milk, divided
 * 2-15&frac12; oz cans [garbanzo](Beans#Garbanzo), drained
 * 2 tablespoons soy sauce
-* 1 medium [tomato](Tomatoes), chopped
+* 1 medium [tomato](Tomatoes#Fresh), chopped
 * 1 tablespoon brown sugar
 * 1 tablespoon fresh lime juice
 * 2 tablespoons chopped cilantro
