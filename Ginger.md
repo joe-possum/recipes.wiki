@@ -6,3 +6,4 @@
 * [[Grilled Chicken Tikka Kebabs]]
 * [[Sesame Chicken with Cashews]]
 * [[Thai Coconut Curry]]
+* [[Thai Green Curry Chicken]]
