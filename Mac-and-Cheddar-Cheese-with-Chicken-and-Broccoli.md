@@ -1,17 +1,17 @@
 ## Ingredients
 ### Chicken
-* 16 oz chicken breast
-* 1 onion
+* 16 oz [chicken breast](Poultry#Breast)
+* 1 [onion](Onion)
 ### Pasta
-* 10 &frac23; oz macaroni
-* 6 oz broccoli florets
+* 10 &frac23; oz [macaroni](Pasta#Macaroni)
+* 6 oz [broccoli](Broccoli) florets
 ### Sauce
-* 1 oz butter
-* 1 oz flour
-* 16 oz milk
-* 4 oz heavy cream
-* 8 oz chicken stock
-* 3 oz grated cheddar 
+* 1 oz [butter](Dairy#Butter)
+* 1 oz [flour](Flour)
+* 16 oz [milk](Dairy#Milk)
+* 4 oz [heavy cream](Heavy%20 Cream)
+* 8 oz [chicken stock](Poultry#Chicken%20Stock)
+* 3 oz grated [cheddar](Cheese#Cheddar) 
 * 2 teaspoons dry mustard
 * 1 teaspoon kosher salt
 * ¼ teaspoon black pepper
