@@ -2,11 +2,11 @@
 
 * chicken remains
 * 8 cups water
-* 1 large onion, quartered
-* 3 stalks celery
-* 3 carrots, cut into 2 inch pieces
+* 1 large [onion](Onion), quartered
+* 3 stalks [celery](Celery)
+* 3 [carrots](Carrots), cut into 2 inch pieces
 * 1 bay leaf
-* 1 teaspoon grated fresh ginger
+* 1 teaspoon grated fresh [ginger](Ginger)
 
 ## Procedure
 
