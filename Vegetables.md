@@ -2,6 +2,7 @@
 * [[Brussels Sprouts]]
 * [[Carrots]]
 * [[Cauliflower]]
+* [[Corn]]
 * [[Mushrooms]]
 * [[Onion]]
 * [[Peas]]
