@@ -14,3 +14,5 @@ Preheat the oven to 450 degrees F. Heat 1 tablespoon olive oil in a large wide p
 Meanwhile, toss the squash, broccoli and bread with the remaining 2 tablespoons olive oil and 1/4 teaspoon each salt and pepper on a rimmed baking sheet. Roast, stirring, until the vegetables are tender and browned and the bread is toasted, about 15 minutes.
 
 Puree the soup with an immersion blender (or transfer to a regular blender in batches and puree); season with salt and pepper. Divide the soup among bowls. Drizzle with olive oil and top with the vegetable-crouton mixture and scallion greens. Serve with bread.
+
+[ref: Food Network, Carrot-Ginger Soup with Roasted Vegetables](https://www.foodnetwork.com/recipes/food-network-kitchen/carrot-ginger-soup-with-roasted-vegetables-3854732)
