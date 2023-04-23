@@ -1,5 +1,5 @@
 ## Ingredients
-* 3 medium carrots
+* 3 medium [carrots](Carrots)
 * 2 tablespoons roughly chopped fresh cilantro
 * 1 1/2 tablespoons extra-virgin olive oil
 * 2 teaspoons honey
