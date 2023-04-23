@@ -9,7 +9,7 @@
 * 1 tablespoons Fresh Sage chopped, ½ if dried
 * 1 tablespoons Fresh Thyme chopped, ½ if dried
 * ½ teaspoon Cayenne
-* 1 cup Peas defrosted
+* 1 cup [peas](Peas#Frozen) defrosted
 * 9 oz [carrot](Carrot) Pieces parboiled 90%
 * 2 tablespoons Garlic chopped
 * ¼ teaspoon Ground Nutmeg
