@@ -6,5 +6,6 @@
 * [[Mushrooms]]
 * [[Onion]]
 * [[Peas]]
+* [[Peppers]]
 * [[Potatoes]]
 * [[Spinach]]
