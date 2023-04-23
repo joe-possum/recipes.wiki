@@ -1,13 +1,13 @@
 ## Meta
 15 minutes @ 375&deg;F
 ## Ingredients
+* 10 large [eggs](Eggs), beaten
 * 1 small green bell pepper, diced
 * 1 small red bell pepper, diced
-* 1 small red onion, thinly sliced
-* 2 cups packed baby spinach
-* 4 tbsp sun-dried tomatoes (not packed in oil), chopped
+* 1 small red [onion](Onion), thinly sliced
+* 4 oz packed baby [spinach](Spinach)
+* 1 oz sun-dried tomatoes (not packed in oil), chopped
 * 1 clove garlic, sliced
-* 10 large eggs, beaten
 * Kosher salt and freshly ground black pepper
 
 ## Procedure
