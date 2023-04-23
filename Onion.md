@@ -1,3 +1,4 @@
+* [[16 Bean Soup]]
 * [[Boulangère Potatoes]]
 * [[Onion and Cheddar Biscuits]]
 * [[Onion Pie]]
