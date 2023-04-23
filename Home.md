@@ -2,8 +2,8 @@
 
 | [[Eggs]] | [[Fruit]] | [[Poultry]] | [[Rice]] | [[Seafood]] |  [[Vegetables]] |
 |---|---|---|---|---|---|
-| [[Bread and Biscuits]] | [[Cake]] | [[Chili]] | [[Drinks]] | [[Gravy]] | [[Pickles]] 
-| [[Salad]] | [[Salsa]] | [[Sides]] | [[Soup]] | [[Stuffing]] |
+| [[Bread and Biscuits]] | [[Cake]] | [[Chili]] | [[Drinks]] | [[Gravy]] | [[Nuts]] |
+| [[Pickles]] | [[Salad]] | [[Salsa]] | [[Sides]] | [[Soup]] | [[Stuffing]] |
 
  ### Regional
 
