@@ -4,7 +4,7 @@
 * 10 large [eggs](Eggs), beaten
 * 1 small green bell pepper, diced
 * 1 small red bell pepper, diced
-* 1 small red [onion](Onion), thinly sliced
+* 1 small [red onion](Onion#Red), thinly sliced
 * 4 oz packed baby [spinach](Spinach)
 * 1 oz sun-dried tomatoes (not packed in oil), chopped
 * 1 clove garlic, sliced
