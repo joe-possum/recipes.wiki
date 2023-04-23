@@ -2,3 +2,4 @@
 * [[Creamed Spinach and Mushrooms]]
 * [[Saag Aloo]]
 * [[Spinach and Potatoes Andalucia]]
+* [[Thai Coconut Curry]]
