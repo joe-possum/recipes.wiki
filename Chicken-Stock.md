@@ -16,6 +16,7 @@ Remove solids.
 
 Cool.  Skim off congealed fat.  Strain.
 
-## Used In
+### Recipes
 * [[Boulangère Potatoes]]
+* [[Mac and Cheddar Cheese with Chicken and Broccoli]]
 * [[Mushroom Gravy]]
