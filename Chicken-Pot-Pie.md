@@ -4,13 +4,13 @@
 ## Ingredients
 ### For the Pie:
 * 6 oz Bacon sliced
-* 1 lb boneless and skinless Chicken Breast cut into bite size
-* 6 ounces Mushrooms sliced
+* 1 lb boneless and skinless [chicken breast](Poultry#Breast) cut into bite size
+* 6 ounces [mushrooms](Mushrooms) sliced
 * 1 tablespoons Fresh Sage chopped, ½ if dried
 * 1 tablespoons Fresh Thyme chopped, ½ if dried
 * ½ teaspoon Cayenne
 * 1 cup Peas defrosted
-* 9 oz Carrot Pieces parboiled 90%
+* 9 oz [carrot](Carrot) Pieces parboiled 90%
 * 2 tablespoons Garlic chopped
 * ¼ teaspoon Ground Nutmeg
 * 2 tablespoons Parsley chopped
