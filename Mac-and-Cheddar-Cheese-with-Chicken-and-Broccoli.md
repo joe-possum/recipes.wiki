@@ -9,8 +9,8 @@
 * 1 oz [butter](Dairy#Butter)
 * 1 oz [flour](Flour)
 * 16 oz [milk](Dairy#Milk)
-* 4 oz [heavy cream](Heavy%20 Cream)
-* 8 oz [chicken stock](Poultry#Chicken%20Stock)
+* 4 oz [heavy cream](Dairy#Heavy%20Cream)
+* 8 oz [chicken stock](Poultry#Whole)
 * 3 oz grated [cheddar](Cheese#Cheddar) 
 * 2 teaspoons dry mustard
 * 1 teaspoon kosher salt
