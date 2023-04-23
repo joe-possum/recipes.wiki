@@ -1,5 +1,6 @@
 * [[16 Bean Soup]]
 * [[Boulangère Potatoes]]
+* [[Falafel]]
 * [[Onion and Cheddar Biscuits]]
 * [[Onion Pie]]
 * [[Thai Coconut Curry]]
