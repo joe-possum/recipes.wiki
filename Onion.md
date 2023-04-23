@@ -12,3 +12,4 @@
 * [HEB](https://www.heb.com/search/?q=scallions)
 ### Recipes
 * [[Carrot Ginger Soup with Roasted Vegetables]]
+* [[Thai Green Curry Chicken]]
