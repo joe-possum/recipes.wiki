@@ -1,6 +1,6 @@
 ## Ingredients
 ### Custard base
-* 3 eggs, lightly beaten
+* 3 [eggs](Eggs), lightly beaten
 * &frac13; cup white sugar
 * salt to taste
 * 20 oz milk
