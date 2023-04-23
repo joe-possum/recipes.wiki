@@ -3,10 +3,10 @@
 * 3 [eggs](Eggs), lightly beaten
 * &frac13; cup white sugar
 * salt to taste
-* 20 oz milk
+* 20 oz [milk](Dairy#Milk)
 ### Character
 * 1 teaspoon vanilla extract
-* 1 cup heavy cream
+* 1 cup [heavy cream](Dairy#Heavy%20Cream)
 * &frac12; teaspoon vanilla extract
 * 4 oz rum
 * pinch ground nutmeg
