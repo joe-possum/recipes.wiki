@@ -1,12 +1,12 @@
 ## Ingredients
 * 1 tablespoon dark soy sauce
 * 1 tablespoon all-purpose flour
-* 1 pound skinless, boneless chicken breast halves - cut into 1 inch cubes
+* 1 pound skinless, boneless [chicken breast](Poultry#Breast) - cut into 1 inch cubes
 * 2 tablespoons cooking oil
 * 2 tablespoons green curry paste
-* 2 green onions with tops, chopped
+* 2 [scallions](Onion#Scallion) with tops, chopped
 * 3 cloves garlic, peeled and chopped
-* 1 teaspoon fresh ginger, peeled and finely chopped
+* 1 teaspoon fresh [ginger](Ginger), peeled and finely chopped
 * 2 cups coconut milk
 * 2 tablespoons white sugar
 * 1 tablespoon fish sauce
