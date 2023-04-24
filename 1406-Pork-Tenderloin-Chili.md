@@ -2,7 +2,7 @@
 * 1 tsp cumin seeds
 * 2 yellow [onions](Onion) sliced
 * 24 oz [pork tenderloin](Pork#Tenderloin) cut to 1&frac12; inch chunks
-* 28 oz can diced [tomato](Tomatoes#Canned Diced)
+* 28 oz can diced [tomato](Tomatoes#Canned%20Diced)
 * 12 oz [jalepeño peppers](Peppers#Jalepeño)
 * 4 oz [seranno peppers](Peppers#Seranno)
 * 12 oz can Tupp's Backyard Bock
