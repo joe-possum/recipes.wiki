@@ -1,7 +1,7 @@
 ## Ingredients
 * 1 tsp cumin seeds
 * 2 yellow [onions](Onion) sliced
-* 24 oz [pork tenderloin](Pork#Tenderloin) cut to 1&frac12; chunks
+* 24 oz [pork tenderloin](Pork#Tenderloin) cut to 1&frac12;" chunks
 * 28 oz can diced [tomato](Tomatoes#Canned Diced)
 * 12 oz [jalepeño peppers](Peppers#Jalepeño)
 * 4 oz [seranno peppers](Peppers#Seranno)
