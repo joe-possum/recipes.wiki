@@ -3,6 +3,7 @@
 ### Recipes
 * [[Carrot Ginger Soup with Roasted Vegetables]]
 * [[Chicken Vindaloo]]
+* [[Chicken Ginger Noodle Soup]]
 * [[Grilled Chicken Tikka Kebabs]]
 * [[Sesame Chicken with Cashews]]
 * [[Thai Coconut Curry]]
