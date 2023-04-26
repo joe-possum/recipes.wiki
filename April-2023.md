@@ -38,7 +38,9 @@
 ## <a name=23>Sunday, April 23</a>
 [[Carrot, Date and Feta Salad]]
 ## <a name=24>Monday, April 24</a>
+[[1406 Pork Tenderloin Chili]]
 ## <a name=25>Tuesday, April 25</a>
+[[Carrot Ginger Soup with Roasted Vegetables]]
 ## <a name=26>Wednesday, April 26</a>
 ## <a name=27>Thursday, April 27</a>
 ## <a name=28>Friday, April 28</a>
