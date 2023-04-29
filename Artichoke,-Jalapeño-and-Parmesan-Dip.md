@@ -3,7 +3,7 @@
 * 1 cup finely grated fresh [Parmesan](Cheese#Parmesan) cheese
 * 3 -4 [pickled jalapeño peppers](Pickled%20Jalapenos), finely chopped
 * 6 oz marinated [artichoke hearts](Artichoke#Marinated%20Artichoke%20Hearts), drain,reserve marinade
-* 1 -2 teaspoon jalapeno sauce
+* 1 -2 teaspoon [jalapeno sauce](https://www.chilipeppermadness.com/recipes/creamy-jalapeno-sauce/)
 * salt
 * freshly ground black pepper
 
