@@ -19,3 +19,6 @@ Give brine quick stir, then remove the brine from heat. Cool slightly.
 Pour the brine into the jar over the jalapeño peppers. Secure with a lid and let come to room temperature. Refrigerate until ready to use.
 
 [ref](https://www.chilipeppermadness.com/recipes/pickled-jalapenos/)
+
+### Recipes
+* [[Artichoke, Jalapeño and Parmesan Dip]]
