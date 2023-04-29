@@ -1,7 +1,7 @@
 ## Ingredients
 * 8 oz [Neufchatel](Cheese#Neufchatel) cheese
 * 1 cup finely grated fresh [Parmesan](Cheese#Parmesan) cheese
-* 3 -4 pickled jalapeno peppers, finely chopped
+* 3 -4 [pickled jalapeño peppers](Pickled%20Jalapenos), finely chopped
 * 6 oz marinated [artichoke hearts](Artichoke#Marinated%20Artichoke%20Hearts), drain,reserve marinade
 * 1 -2 teaspoon jalapeno sauce
 * salt
