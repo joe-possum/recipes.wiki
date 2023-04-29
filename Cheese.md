@@ -7,6 +7,6 @@
 * [[Artichoke, Jalapeño and Parmesan Dip]]
 
 ## Parmesan
-* [[HEB]](https://www.heb.com/product-detail/h-e-b-grated-parmesan-cheese-6-oz/1541758) (grated)
+* [HEB](https://www.heb.com/product-detail/h-e-b-grated-parmesan-cheese-6-oz/1541758) (grated)
 ### Recipes
 * [[Artichoke, Jalapeño and Parmesan Dip]]
