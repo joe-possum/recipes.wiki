@@ -1,2 +1,2 @@
-* [[Pickled Jalapenos]]
+* [[Pickled Jalapeños]]
 * [[Pickled Red Onions]]
