@@ -34,3 +34,5 @@ Close the lid and cook for 4 minutes on Pressure cook or manual at high pressure
 Add the cooked potatoes back in the pureed spinach curry and stir. Serve hot with cumin rice or naan. Enjoy!
 
 [ref: Spice Cravings, Saag Aloo](https://spicecravings.com/saag-aloo)
+
+* Regional: [[Indian]]
