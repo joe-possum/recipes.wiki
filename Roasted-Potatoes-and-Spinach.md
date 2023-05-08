@@ -1,9 +1,9 @@
 ## Ingredients
-* 1 pound small red-skinned potatoes, quartered
+* 1 pound small red-skinned [potatoes](Potatoes#Red), quartered
 * 4 tablespoons unsalted butter, melted
 * 1 tablespoon grainy mustard
 * Kosher salt and freshly ground black pepper
-* One 5-ounce container baby spinach
+* One 5-ounce container baby [spinach](Spinach)
 * 2 cloves garlic, finely chopped
 
 ## Procedure
