@@ -1,6 +1,6 @@
 ### Group
 
-| [[Eggs]] | [[Fruit]] | [[Poultry]] | [[Rice]] | [[Seafood]] |  [[Vegetables]] |
+| [[Eggs]] | [[Fruit]] | [[Poultry]] | [[Rice]] & [[Pasta]] | [[Seafood]] |  [[Vegetables]] |
 |---|---|---|---|---|---|
 | [[Bread and Biscuits]] | [[Cake]] | [[Chili]] | [[Drinks]] | [[Gravy]] | [[Nuts]] |
 | [[Pickles]] and [[Dips]] | [[Salad]] | [[Salsa]] | [[Sides]] | [[Soup]] | [[Stuffing]] |
