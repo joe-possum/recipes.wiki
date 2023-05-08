@@ -2,5 +2,6 @@
 * [[Creamed Spinach and Mushrooms]]
 * [[Roasted Potatoes and Spinach]]
 * [[Saag Aloo]]
+* [[Spinach Frittata]]
 * [[Spinach and Potatoes Andalucia]]
 * [[Thai Coconut Curry]]
