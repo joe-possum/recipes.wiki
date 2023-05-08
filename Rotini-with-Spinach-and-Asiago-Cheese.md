@@ -1,11 +1,11 @@
 ## Ingredients
-* 1 pound fusilli pasta
+* 1 pound [rotini](Pasta#Rotini) pasta
 * 1/4 cup olive oil
 * 1 garlic clove, minced
-* 1 (9-ounce) bag fresh spinach, roughly chopped
-* 8 ounces (1/2 pint) cherry tomatoes, halved
-* 1 cup (about 3 1/2-ounces) grated Asiago
-* 1/2 cup grated Parmesan
+* 1 (9-ounce) bag fresh [spinach](Spinach), roughly chopped
+* 8 ounces (1/2 pint) cherry [tomatoes](Tomatoes#Cherry), halved
+* 1 cup (about 3 1/2-ounces) grated [Asiago](Cheese#Asiago)
+* 1/2 cup grated [Parmesan](Cheese#Parmesan)
 * 1 teaspoon salt
 * 3/4 teaspoon freshly ground black pepper
 
