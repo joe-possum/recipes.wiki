@@ -1,12 +1,12 @@
 ## Ingredients
-2 tablespoons lemon juice
-1 teaspoon fine sea salt, plus more to taste
-6 large artichokes
-4 cups [chicken broth](https://www.thespruceeats.com/homemade-chicken-broth-2215805)
-1 tablespoon unsalted butter
-2 cloves garlic, chopped
-1/2 cup heavy cream
-Freshly ground black pepper, to taste
+* 2 tablespoons lemon juice
+* 1 teaspoon fine sea salt, plus more to taste
+* 6 large artichokes
+* 4 cups chicken broth
+* 1 tablespoon unsalted butter
+* 2 cloves garlic, chopped
+* 1/2 cup heavy cream
+* Freshly ground black pepper, to taste
 
 ## Procedure
 In a large pot with a tight-fitting lid bring about 1 inch water, lemon juice, and teaspoon salt to a boil.
