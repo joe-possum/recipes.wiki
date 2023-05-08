@@ -1,10 +1,10 @@
 ## Ingredients
-* 16 oz (farfalle)[Pasta#Farfalle] pasta
+* 16 oz [farfalle](Pasta#Farfalle) pasta
 * 4 cloves garlic, minced
-* 2 tablespoons good quality [olive oil](https://www.thespruceeats.com/best-olive-oil-4690453)
+* 2 tablespoons good quality olive oil
 * 1 red pepper, diced
 * 1 cup oil-packed sun-dried tomatoes, drained
-* 1 cup [artichoke hearts](https://www.thespruceeats.com/how-to-trim-fresh-artichoke-hearts-2216953), drained well and coarsely chopped
+* 1 cup [artichoke hearts](Artichoke#Hearts), drained well and coarsely chopped
 * &frac12; cup black olives, sliced
 * &frac12; cup basil, chopped fresh
 
@@ -16,3 +16,5 @@ Sauté the minced garlic in olive oil over medium heat until fragrant, about 30 
 Add the sun-dried tomatoes, artichoke hearts, olives, and basil and allow to cook until heated through, stirring frequently, for about 2 to 3 more minutes. Do not overcook, as you'll lose the good fresh flavor from the basil.
 
 Toss with the cooked pasta and serve.
+
+* [Ref: [Spruce Eats, Artichoke and Sun-Dried Tomato Pasta](https://www.thespruceeats.com/artichoke-sun-dried-tomato-pasta-recipe-3377041)
