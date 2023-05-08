@@ -4,7 +4,7 @@
 * 2 tablespoons good quality olive oil
 * 1 red pepper, diced
 * 1 cup oil-packed sun-dried tomatoes, drained
-* 1 cup [artichoke hearts](Artichoke#Hearts), drained well and coarsely chopped
+* 1 cup [artichoke hearts](Artichoke#Marinated Artichoke Hearts), drained well and coarsely chopped
 * &frac12; cup black olives, sliced
 * &frac12; cup basil, chopped fresh
 
