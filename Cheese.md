@@ -10,3 +10,8 @@
 * [HEB](https://www.heb.com/product-detail/h-e-b-grated-parmesan-cheese-6-oz/1541758) (grated)
 ### Recipes
 * [[Artichoke, Jalapeño and Parmesan Dip]]
+
+## Swiss
+* [HEB](https://www.heb.com/search/?q=Swiss%20Cheese)
+### Recipes
+* [[Spinach Frittata]]
