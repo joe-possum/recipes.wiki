@@ -3,5 +3,6 @@
 * [[Roasted Potatoes and Spinach]]
 * [[Saag Aloo]]
 * [[Spinach Frittata]]
+* [[Spinach and Garlic Lentils]]
 * [[Spinach and Potatoes Andalucia]]
 * [[Thai Coconut Curry]]
