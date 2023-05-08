@@ -1,5 +1,6 @@
 * [[Chicken Saag]]
 * [[Creamed Spinach and Mushrooms]]
+* [[Roasted Potatoes and Spinach]]
 * [[Saag Aloo]]
 * [[Spinach and Potatoes Andalucia]]
 * [[Thai Coconut Curry]]
