@@ -27,3 +27,5 @@ To test the seasoning, heat the oil in a small skillet, and cook about 2 teaspoo
 Preheat smoker to 175 °F.  Recommended: applewood or cherry.
 
 Smoke the sausage for about 3 1/2 to 4 hours or until the internal temperature reaches 165 °F.
+
+[Ref Kitchen Dreaming, Homemade Linguica Portuguese Mild Sausage](https://kitchendreaming.com/homemade-linguica-portuguese-sausage/) 
