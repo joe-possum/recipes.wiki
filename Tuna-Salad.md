@@ -1,5 +1,5 @@
 ## Ingredients
-* Two 6-ounce cans white meat tuna packed in water, drained
+* 12 oz white meat tuna packed in water, drained
 * 2 tablespoons minced celery
 * 2 tablespoons minced red onion, soaked in cold water for 5 minutes and drained
 * 1 teaspoon minced flat-leaf parsley
