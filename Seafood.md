@@ -4,6 +4,7 @@
 * [[Snapper Veracruz]]
 ## Tuna
 * [[Marinated Tuna Steak]]
+* [[Tuna Salad]]
 ## Shrimp
 * [[Blackened Shrimp]]
 * [[Creamy Shrimp Pasta]]
