@@ -2,7 +2,7 @@
 * 6 oz soy sauce
 * 1.5 oz olive oil
 * 1/2 oz lemon juice
-* 2 tablespoons parsley
+* 2 tablespoons [fresh parsley](Parsley#Fresh)
 * 1 clove garlic
 * 1/2 tablespoon fresh oregano
 * 1/2 tablespoon ground pepper
