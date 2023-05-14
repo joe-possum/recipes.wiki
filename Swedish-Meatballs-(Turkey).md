@@ -22,7 +22,7 @@ Gravy:
 * pinch of flour and water, mixed to a paste
 
 Mashed Potatoes:
-* 4-5 Yukon Gold potatoes leads to about 3 servings or so
+* 4-5 [Yukon Gold](Potato#Yukon%20Gold) potatoes leads to about 3 servings or so
 * 2 Tbsp Sour Cream
 * 1 tsp garlic powder
 * 1/2 tsp black pepper
