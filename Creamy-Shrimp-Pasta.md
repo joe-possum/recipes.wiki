@@ -11,7 +11,7 @@
 * &frac12; tsp salt, or to taste
 * &frac14; tsp black pepper, or to taste
 * &frac14; tsp paprika, or to taste
-* 1 Tbsp Parsley, finely chopped, to garnish
+* 1 Tbsp [fresh parsley](Parsley#Fresh), finely chopped, to garnish
 
 ## Procedure
 Boil pasta. While pasta is cooking, prepare the shrimp and sauce. 
