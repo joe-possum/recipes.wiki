@@ -13,7 +13,7 @@
 * 9 oz [carrot](Carrot) Pieces parboiled 90%
 * 2 tablespoons Garlic chopped
 * ¼ teaspoon Ground Nutmeg
-* 2 tablespoons Parsley chopped
+* 2 tablespoons [fresh parsley](Parsley#Fresh) chopped
 
 Total: approximately 48 oz
 
