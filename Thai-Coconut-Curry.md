@@ -14,7 +14,7 @@ Combine with [[Jasmine Rice]].
 * 1 tablespoon lime juice
 
 ### Body
-* one 13-ounce can coconut milk
+* one 13-ounce can [coconut milk](Coconut)
 * about 3 cups fresh [spinach](Spinach) leaves
 * 1 to 1 1/2 cups shredded [carrots](Carrots)
 * 1 [onion](Onion)
