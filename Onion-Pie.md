@@ -6,7 +6,7 @@
 * 6 large [eggs](Eggs)
 * 1 cup soft bread crumbs
 * 1/2 cup grated Parmesan cheese
-* 1/2 cup minced fresh parsley
+* 1/2 cup minced [fresh parsley](Parsley#Fresh)
 
 ## Procedure
 In a large skillet, saute onions in oil until soft but not browned; drain well. In a large bowl, whisk eggs. Stir in the bread crumbs, cheese, parsley and onions.
