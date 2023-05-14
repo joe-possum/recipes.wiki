@@ -4,7 +4,7 @@
 * ¾ cup tahini paste
 * ½ cup freshly squeezed lime juice (or lemon juice, if you prefer)
 * ¼ cup cold water, more if needed
-* 1 cup fresh chopped [fresh parsley](Parsley#Fresh) leaves, stems removed
+* 1 cup fresh chopped [parsley](Parsley#Fresh) leaves, stems removed
 
 ## Procedure
 Using a mortar and pestle, crush the garlic cloves with the salt into a paste (or mince the garlic and season with salt.)
