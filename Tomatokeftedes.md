@@ -18,4 +18,4 @@ Add the four mixture to the tomato mixture, whilst stirring with a spoon, until 
 In a pan add enough olive oil to cover the bottom of the pan, and heat the oil into medium-high heat. Dip a tablespoon in some water and spoon out some of the mixture into the hot oil. Repeat this procedure until the surface off the pan is comfortably filled. You should dip the spoon i
 n the water every time, so that the dough doesn’t stick on it. Fry the tomatokeftedes for about 2-3 minutes on each side, until nicely colored. Place them on paper towel, to absorb the extra olive oil.
 
-Enjoy this very best Greek island recipe with some crusted bread, yogurt and a sip of ouzo!
+[Ref MyGreekDish.com, TOMATOKEFTEDES (FRIED SANTORINI TOMATO BALLS / TOMATO FRITTERS)](https://www.mygreekdish.com/recipe/tomatokeftedes-fried-tomato-balls/)
