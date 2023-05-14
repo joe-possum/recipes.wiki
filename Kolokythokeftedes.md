@@ -1,12 +1,14 @@
+## Ingredients
 * 2 cups grated zucchini, 3-5 depending on size drained in colander for minimum of 3hrs, overnight is best.*
 * 1/3 cup feta
 * 3/4 cup flour
 * 1/4 teaspoon fresh dill
-* 1/4 teaspoon fresh parsley
+* 1/4 teaspoon [fresh parsley](Parsley#Fresh)
 * 1/4 teaspoon fresh oregano
 * 1/4 cup olive oil, enough for frying
 * Sea salt and pepper to taste
 
+## Procedure
 Combine all ingredients (except oil and flour) in a large bowl and mix well.
 
 In large pan add olive oil and put on medium heat.
