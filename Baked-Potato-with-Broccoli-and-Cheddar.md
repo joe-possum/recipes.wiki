@@ -1,7 +1,7 @@
 ## Meta
 * Preheat oven 450&deg;F
 ## Ingredients
-* 2 medium russet potatoes (about 3 pounds 12 ounces)
+* 2 medium [russet potatoes](Potatoes#Russet) (about 3 pounds 12 ounces)
 * 1 tablespoon olive oil
 * Kosher salt and freshly ground black pepper
 * &frac12; head broccoli (about 8 oz), cut into small florets
