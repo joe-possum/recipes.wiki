@@ -1,6 +1,12 @@
 * [[Roasted Potatoes]]
 * [[Roasted Potatoes and Spinach]]
 * [[Baked Potato with Broccoli and Cheddar]]
+
+## Yukon Gold
+* [HEB](heb.com)
+### Recipes
+* [[Rustic Potato Leek Soup]]
+
 ### French
 * [[Boulangère Potatoes]]
 ### Indian
