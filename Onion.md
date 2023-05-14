@@ -24,6 +24,6 @@
 * [[Thai Green Curry Chicken]]
 
 ## White
-* [HEB](heb.com)
+* [HEB](https://heb.com)
 ### Recipes
 * [[Rustic Potato Leek Soup]]
