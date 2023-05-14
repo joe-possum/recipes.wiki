@@ -14,7 +14,7 @@
 
 Gravy:
 * 4 Tbsp stick of butter
-* 16 oz of [vegetable stock](Vegetable Stock)
+* 16 oz of [vegetable stock](Vegetable%20Stock)
 * 8 oz heavy whipping cream
 * 1 Tbsp Dijon Mustard
 * 1/2 tsp black pepper
