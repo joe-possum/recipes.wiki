@@ -24,6 +24,6 @@
 * [[Thai Green Curry Chicken]]
 
 ## White
-* [HEB](https://heb.com)
+* [HEB](https://www.heb.com/product-detail/h-e-b-texas-roots-fresh-white-onions/1286065)
 ### Recipes
 * [[Rustic Potato Leek Soup]]
