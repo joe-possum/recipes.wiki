@@ -7,6 +7,7 @@
 * [HEB](https://www.heb.com/product-detail/season-s-select-fresh-baby-gold-potatoes-1-5-lb-bag/1530771) 24 oz baby
 ### Recipes
 * [[Rustic Potato Leek Soup]]
+* [[Swedish Meatballs (Turkey)]]
 
 ### French
 * [[Boulangère Potatoes]]
@@ -17,5 +18,3 @@
 ### Spanish
 * [[Spanish Omelette]]
 * [[Spinach and Potatoes Andalucia]]
-### Swedish
-* [[Swedish Meatballs (Turkey)]]
