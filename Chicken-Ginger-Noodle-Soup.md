@@ -7,7 +7,7 @@
 * 2 medium [carrots](Carrots), sliced
 * 2 cans (8 ounces each) sliced water chestnuts, drained
 * 3 to 4 tablespoons minced fresh [ginger](Ginger)
-* 2 tablespoons minced fresh parsley
+* 2 tablespoons minced [fresh parsley](Parsley#Fresh)
 * 2 teaspoons chili powder
 * 4 cups chicken stock
 * 1 can (11.8 ounces) coconut water
