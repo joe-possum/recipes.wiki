@@ -1,5 +1,5 @@
 ## Dried
-* [HEB]()
+* [HEB](https://www.heb.com/product-detail/h-e-b-select-ingredients-parsley-flakes-0-3-oz/4384571)
 
 ## Recipes
 * [[Swedish Meatballs (Turkey)]]
