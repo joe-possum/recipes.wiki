@@ -4,6 +4,7 @@
 * [[Cauliflower]]
 * [[Celery]]
 * [[Corn]]
+* [[Leeks]]
 * [[Mushrooms]]
 * [[Onion]]
 * [[Peas]]
