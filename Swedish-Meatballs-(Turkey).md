@@ -1,16 +1,16 @@
 ## Ingredients
 ### Meatballs:
-* 1 Pound of Ground Turkey
-* 2 Eggs
+* 1 lb Ground Turkey
+* 2 eggs
 * 2 Tbsp Garlic Mince
 * 2 Tbsp whole milk
-* 1/4 Panko Bread Crumbs
-* 1/2 tsp of salt
+* &frac14; cup Panko Bread Crumbs
+* &frac12; tsp of salt
 * 1 tsp black pepper
-* 1/2 tsp all spice
+* &frac12; tsp all spice
 * 1 tsp Worcestershire Sauce
 * 1 small white onion, finely diced
-* Dried Parsley for Garnish
+* [fresh parsley](Parsley#Dried) for Garnish
 
 Gravy:
 * 4 Tbsp stick of butter
