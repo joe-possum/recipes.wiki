@@ -1,15 +1,15 @@
 ## Ingredients
 * 2 tbsp extra virgin olive oil 30 ml
-* 12 [baby red potatoes](https://www.heb.com/product-detail/season-s-select-fresh-baby-red-potatoes-1-5-lbs/4104501)
-* 1 onion
+* 12 [baby red potatoes](Potatoes#Red)
+* 1 [yellow onion](Onion#Yellow)
 * 8 cloves garlic
 * 1 1/4 tsp sweet smoked Spanish paprika 3 grams
 * 3/4 tsp ground cumin 1.50 grams
 * 2 tomatoes
-* 5 oz fresh spinach 150 grams
+* 5 oz [fresh spinach](Spinach) 150 grams
 * pinch sea salt
 * dash black pepper
-* handful fresh parsley
+* handful [fresh parsley](Parsley#Fresh)
 
 ## Instructions
 Wash and pat dry the potatoes, then cut them in half to end up with bite-sized pieces, roughly chop the onion, thinly slice the garlic and finely grate the tomatoes
