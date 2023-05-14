@@ -25,7 +25,7 @@
 * 1 teaspoon Cajun or creole seasoning
 * 1 teaspoon hot pepper sauce
 * ½ teaspoon dried thyme
-* 2 tablespoons fresh parsley, chopped
+* 2 tablespoons [fresh parsley](Parsley#Fresh), chopped
 * 1 pound shrimp, peeled and deveined
 * 3 scallions, thinly sliced, for garnish
 
