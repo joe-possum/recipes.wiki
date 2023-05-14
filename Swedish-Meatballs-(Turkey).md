@@ -10,11 +10,11 @@
 * &frac12; tsp all spice
 * 1 tsp Worcestershire Sauce
 * 1 small white onion, finely diced
-* [fresh parsley](Parsley#Dried) for Garnish
+* [dried parsley](Parsley#Dried) for Garnish
 
 Gravy:
 * 4 Tbsp stick of butter
-* 16 oz of veggie broth
+* 16 oz of [[vegetable stock]]
 * 8 oz heavy whipping cream
 * 1 Tbsp Dijon Mustard
 * 1/2 tsp black pepper
