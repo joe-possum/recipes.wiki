@@ -1,6 +1,11 @@
 * [[Roasted Potatoes]]
-* [[Roasted Potatoes and Spinach]]
 * [[Baked Potato with Broccoli and Cheddar]]
+
+## Red
+* [HEB](https://www.heb.com/product-detail/season-s-select-fresh-red-potatoes-5-lb-bag/591303) 5 lb
+* [HEB](https://www.heb.com/product-detail/season-s-select-fresh-baby-red-potatoes-1-5-lbs/4104501) 24 oz baby
+### Recipes
+* [[Roasted Potatoes and Spinach]]
 
 ## Yukon Gold
 * [HEB](https://www.heb.com/product-detail/fresh-gold-potatoes-5-lb-bag/591301) 5 lb
