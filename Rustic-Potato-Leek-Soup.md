@@ -1,6 +1,6 @@
 ## Ingredients
 * 2 tablespoons olive oil (or butter)
-* 1 medium [white onion](Onions#White), peeled and diced
+* 1 medium [white onion](Onion#White), peeled and diced
 * 3 [leeks](Leeks), sliced into 1/2-inch half moons (white and light green parts only)
 * 1 rib [celery](Celery), thinly sliced
 * 5 cloves garlic, minced
