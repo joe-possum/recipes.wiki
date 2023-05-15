@@ -5,7 +5,7 @@
 * 1 rib [celery](Celery), thinly sliced
 * 5 cloves garlic, minced
 * 1/2 cup dry white wine
-* 1 1/4 pounds [Yukon Gold potatoes](Potatoes#Yukon%20Gold), cut into bite-sized chunks
+* 1 1/4 pounds [Yukon Gold potatoes](Potatoes#yukon-gold), cut into bite-sized chunks
 * 6 cups [vegetable stock](Vegetable%20Stock)
 * 4 sprigs [fresh thyme](Thyme#Fresh)
 * 2 bay leaves
