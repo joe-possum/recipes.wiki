@@ -1,3 +1,8 @@
+## Asiago
+
+### Recipes
+* [[Rotini with Spinach and Asiago Cheese]]
+
 ## Cheddar
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]] (grated)
 
