@@ -5,7 +5,7 @@
 * 1 Tbsp black peppercorns 
 * 2 bay leaves 
 * 1 small lime, peel only 
-* 1 large red onion, very thinly sliced (a mandolin works best)
+* 1 large [red onion](Onion#Red), very thinly sliced (a mandolin works best)
 
 ## Instructions
 
