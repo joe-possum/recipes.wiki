@@ -8,15 +8,15 @@ Combine with [[Jasmine Rice]].
 * 3 tablespoons Thai red curry paste
 * 3 cloves garlic, finely minced
 * 1 tablespoon fresh [ginger](Ginger)
-* 2 teaspoons ground coriander
+* 2 teaspoons [ground coriander](Coriander)
 * 1 teaspoon kosher salt, or to taste
 * 1/2 teaspoon freshly ground black pepper, or to taste
 * 1 tablespoon lime juice
 
 ### Body
 * one 13-ounce can [coconut milk](Coconut)
-* about 3 cups fresh [spinach](Spinach) leaves
-* 1 to 1 1/2 cups shredded [carrots](Carrots)
+* 4 oz fresh [spinach](Spinach) leaves
+* 3 shredded [carrots](Carrots)
 * 1 [onion](Onion)
 * 1 red [bell pepper](Peppers#Bell)
 * 1 green bell pepper
