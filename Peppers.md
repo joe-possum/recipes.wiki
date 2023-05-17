@@ -3,7 +3,9 @@
 ### Recipes
 * [[Thai Coconut Curry]]
 * [[Vegetable Frittata]]
-## Jalepeño
+## Jalapeño
 * [[1406 Pork Tenderloin Chili]]
-## Seranno
+* [[Chicken Saag]]
+## Serrano
 * [[1406 Pork Tenderloin Chili]]
+* [[Chicken Saag]]
