@@ -1,5 +1,5 @@
-* [[Chicken Saag]]
-* [[Creamed Spinach and Mushrooms]]
+* [[Chicken Saag]]16 oz
+* [[Creamed Spinach and Mushrooms]] 18 oz
 * [[Roasted Potatoes and Spinach]]
 * [[Saag Aloo]] 12 oz
 * [[Spinach Frittata]] 6 oz
