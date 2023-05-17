@@ -25,8 +25,12 @@ Combine with [[Jasmine Rice]].
 ## Procedure
 Combine marinade ingredients.  Slice chicken breast in to strips and marinate overnight.
 
-Place marinade, chicken, coconut milk and spinach in to Instant Pot, select Steam, set timer for 2 minutes.  Will take a while to reach pressure, and after cooking at pressure more time to loose pressure.
+Add oil to Instant Pot, set to Sauté.  Sauté onion until translucent.
+
+Add marinated chicken, sauté to cook garlic and ginger.
+
+Add spinach and coconut milk.  Select Steam, set timer for 2 minutes.  Will take a while to reach pressure, and after cooking at pressure more time to loose pressure.
 
 Start rice.
 
-Chop onions and peppers.  Add to Instant Pot once pressure has dropped.  Simmer until rice is ready.
+Add peppers and carrot.  Simmer until rice is ready.
