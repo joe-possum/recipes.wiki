@@ -2,6 +2,7 @@
 * [HEB](https://www.heb.com/search/?q=ginger)
 ### Recipes
 * [[Carrot Ginger Soup with Roasted Vegetables]]
+* [[Chicken Saag]]
 * [[Chicken Vindaloo]]
 * [[Chicken Ginger Noodle Soup]]
 * [[Grilled Chicken Tikka Kebabs]]
