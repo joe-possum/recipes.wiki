@@ -1,18 +1,18 @@
 ## Ingredients
-* 16 oz chicken thighs. You can also use chicken breast, or a combination of boneless chicken.
+* 16 oz [chicken thighs](Chicken#Thigh). You can also use chicken breast, or a combination of boneless chicken.
 * 1 tablespoon olive oil
-* 1 medium onion
-* 1 jalapeno pepper
-* 1 serrano pepper (optional, for more heat)
-* 4 cloves garlic
-* 1 teaspoon fresh ginger.
-* 16 oz fresh spinach, chopped.
-* 1 tablespoon garam masala
-* 1 teaspoon cayenne pepper
-* 1 teaspoon turmeric
-* 1/2 teaspoon cumin
-* 1/2 teaspoon cardamom
-* 1/2 teaspoon coriander
+* 1 medium [onion](Onion)
+* 1 [jalapeño pepper](Peppers#Jalapeño)
+* 1 [serrano pepper](Peppers#Serrano) (optional, for more heat)
+* 4 cloves [garlic](Garlic)
+* 1 teaspoon [fresh ginger](Ginger).
+* 16 oz [fresh spinach](Spinach), chopped.
+* 1 tablespoon [Garam Masala]
+* 1 teaspoon [cayenne pepper](Cayenne)
+* 1 teaspoon [turmeric](Turmeric)
+* 1/2 teaspoon [cumin](Cumin)
+* 1/2 teaspoon [cardamom](Cardamom)
+* 1/2 teaspoon [coriander](Coriander)
 * salt and pepper to taste.
 * 1/2 cup milk (or use heavy cream)
 * 1/2 cup plain yogurt
