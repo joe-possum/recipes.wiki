@@ -5,7 +5,7 @@
 * 2 teaspoons honey
 * Kosher salt
 * Juice of 1 lime
-* 1/4 cup crumbled feta cheese
+* 1/4 cup crumbled [feta cheese](Cheese#Feta)
 * 2 tablespoons chopped toasted [almonds](Nuts#almonds)
 * 2 tablespoons finely chopped dates
 
