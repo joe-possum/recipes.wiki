@@ -1,9 +1,9 @@
-* 1 1/2 cup of tomatoes (3–4 tomatoes), finely chopped
-* 100g feta cheese, smashed (3.5 ounces)
-* 1/2 of a cup red onion (1 large onion), grated
+* 1 1/2 cup of [tomatoes](Tomatoes) (3–4 tomatoes), finely chopped
+* 100g [feta cheese](Cheese#Feta), smashed (3.5 ounces)
+* 1/2 of a cup [red onion](Onion#Red) (1 large onion), grated
 * 1 tbsp [fresh parsley](Parsley#Fresh), finely chopped
 * 1 tbsps fresh spearmint, finely chopped
-* 1 tsp dried oregano
+* 1 tsp dried [oregano](Oregano)
 * 1/2 cup flour
 * 1 tsp baking powder
 * salt and freshly ground paper
