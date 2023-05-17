@@ -35,4 +35,6 @@ Start rice.
 
 Add peppers and carrot.  Simmer until rice is ready.
 
-![thai_chicken_curry-1](https://github.com/joe-possum/recipes/assets/46472944/d30e9e6a-1df1-44a0-9e28-2403a40322a1) ![image](https://github.com/joe-possum/recipes/assets/46472944/b1ea3f58-78b8-4909-9c13-e9b6ab16bdb9)
+| ![thai_chicken_curry-1](https://github.com/joe-possum/recipes/assets/46472944/d30e9e6a-1df1-44a0-9e28-2403a40322a1) | ![image](https://github.com/joe-possum/recipes/assets/46472944/b1ea3f58-78b8-4909-9c13-e9b6ab16bdb9) |
+|---|---|
+
