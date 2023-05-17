@@ -1,4 +1,5 @@
 * [HEB](https://www.heb.com/search/?q=coriander)
-=== Ground ===
+## Ground
+### Recipes 
 * [[Grilled Chicken Tikka Kebabs]]
 * [[Thai Coconut Curry]]
