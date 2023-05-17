@@ -6,6 +6,13 @@
 ## Cheddar
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]] (grated)
 
+## Feta
+* [HEB](https://www.heb.com/search/?q=Feta%20Cheese)
+### Recipes
+* [[Carrot, Date and Feta Salad]]
+* [[Kolokythokeftedes]]
+* [[Tomatokeftedes]]
+
 ## Neufchatel
 * [HEB](https://www.heb.com/product-detail/h-e-b-select-ingredients-neufchatel-cheese-8-oz/124488) (unripe)
 ### Recipes
