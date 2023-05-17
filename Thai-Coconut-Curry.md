@@ -34,3 +34,5 @@ Add spinach and coconut milk.  Select Steam, set timer for 2 minutes.  Will take
 Start rice.
 
 Add peppers and carrot.  Simmer until rice is ready.
+
+![thai_chicken_curry-1](https://github.com/joe-possum/recipes/assets/46472944/d30e9e6a-1df1-44a0-9e28-2403a40322a1)
