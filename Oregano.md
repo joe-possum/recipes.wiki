@@ -6,4 +6,5 @@
 * [[Marinated Tuna Steak]]
 * [[Pickled Jalapeños]]
 * [[Roasted Potatoes, Carrots, Parsnips and Brussels Sprouts]]
-* [[Snapper Veracruz]]* [[Tomatokeftedes]]
+* [[Snapper Veracruz]]
+* [[Tomatokeftedes]]
