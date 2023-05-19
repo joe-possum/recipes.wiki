@@ -27,3 +27,6 @@ After 20 to 25 minutes and the potatoes are fully cooked through, just pierce wi
 Gently mix everything together, then transfer into a large shallow bowl and sprinkle with finely chopped parsley, enjoy!
 
 [ref: Spain on a Fork](https://spainonafork.com/spanish-spinach-and-potatoes-recipe/)
+| ![image](https://github.com/joe-possum/recipes/assets/46472944/07bf2e8f-0edc-4d6f-9ab1-78856237280c) | ![image](https://github.com/joe-possum/recipes/assets/46472944/30448ac0-9380-4348-b11d-6e4829fdedf8) |
+| -- | -- |
+
