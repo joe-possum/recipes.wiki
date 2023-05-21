@@ -13,6 +13,7 @@
 * [HEB: Sutter Pino Grigio](https://www.heb.com/product-detail/sutter-home-family-vineyards-pinot-grigio-187-ml-bottles-4-pk/562786) 3x
 ### Recipes
 * [[Rustic Potato Leek Soup]]
+* [[White Wine and Rosemary Gravy]]
 
 ## White Sweet
 * [HEB: Sutter Moscato](https://www.heb.com/product-detail/sutter-home-family-vineyards-moscato-187-ml-bottles-4-pk/977254) 2x
