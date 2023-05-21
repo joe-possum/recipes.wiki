@@ -2,7 +2,7 @@
 * 2 tablespoon minced garlic
 * 2 tablespoon salt
 * 2 tablespoons liquid smoke OPTIONAL: I use this for the portion I package as loose sausage so it has a smoky flavor. Not necessary for the sausage going into the smoker.
-* 2/3 cup sweet red wine , preferably Madeira. [See Note 1]
+* 2/3 cup [sweet red wine](Wine#Red%20Sweet) , preferably Madeira.
 * 4 tablespoons sweet paprika
 * 2 teaspoon freshly ground white pepper
 * 2 teaspoon dried oregano or marjoram
