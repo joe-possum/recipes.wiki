@@ -8,7 +8,7 @@
 * 1 teaspoon vanilla extract
 * 1 cup [heavy cream](Dairy#Heavy%20Cream)
 * &frac12; teaspoon vanilla extract
-* 4 oz rum
+* 4 oz [rum](Rum)
 * pinch ground nutmeg
 
 ## Procedure
