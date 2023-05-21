@@ -1,10 +1,10 @@
 ## INGREDIENTS
 * Reserved pan and contents from roast turkey.
-* 1 c. dry white wine
-* 2 c. chicken stock
-* 4 tbsp. (1/2 stick) unsalted butter
+* 8 oz [dry white wine](Wine#White%20Dry)
+* 16 oz [chicken stock](Chicken%20Stock)
+* 4 tbsp. (1/2 stick) [unsalted butter](Butter#Unsalted)
 * &frac13; c. all-purpose flour
-* 2 sprigs rosemary
+* 2 sprigs [rosemary](Rosemary#Fresh)
 * Kosher salt and freshly ground pepper
 
 ## DIRECTIONS
