@@ -1,0 +1,14 @@
+* [Dryness/Sweetness charts](https://winefolly.com/tips/wines-listed-dry-sweet/)
+
+## Red Dry
+* [HEB: Woodbridge Cabernet Sauvignon](https://www.heb.com/product-detail/woodbridge-cabernet-sauvignon-red-wine-4-pk-cans-187-ml/595802) 5x
+* [HEB: Sutter Cabernet Sauvignon](https://www.heb.com/product-detail/sutter-home-family-vineyards-cabernet-sauvignon-187-ml-bottles-4-pk/216384)
+
+## Red Sweet
+* [HEB: Sutter Merlot](https://www.heb.com/product-detail/sutter-home-family-vineyards-merlot-187-ml-bottles-4-pk/216381) 4x
+
+## White Dry
+* [HEB: Sutter Pino Grigio](https://www.heb.com/product-detail/sutter-home-family-vineyards-pinot-grigio-187-ml-bottles-4-pk/562786) 3x
+
+## White Sweet
+* [HEB: Sutter Moscato](https://www.heb.com/product-detail/sutter-home-family-vineyards-moscato-187-ml-bottles-4-pk/977254) 2x
