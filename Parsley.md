@@ -10,6 +10,7 @@
 
 ## Recipes
 * [[Chicken Ginger Noodle Soup]]
+* [[Creamy Shrimp Pasta]]
 * [[Falafel]]
 * [[Kolokythokeftedes]]
 * [[Onion Pie]]
