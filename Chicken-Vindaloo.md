@@ -1,23 +1,24 @@
-* 2 lb Boneless Skinless Chicken Thighs
+## Ingredients
+* 2 lb Boneless Skinless [chicken thighs](Poultry#Thigh)
 
-=== Spice Mix ===
-* 1 tsp paprika
-* 1 tsp coriander
-* 1 tsp turmeric
-* 1 tsp mustard powder
-* ½ tsp cumin
-* ½ tsp cinnamon
-* 8-9 Cloves
+### Spice Mix
+* 1 tsp [paprika](Paprika)
+* 1 tsp [ground coriander](Coriander#Ground)
+* 1 tsp [turmeric](Turmeric)
+* 1 tsp [mustard powder](Mustard)
+* ½ tsp [cumin](Cumin)
+* ½ tsp [cinnamon](Cinnamon)
+* 8-9 [cloves](Cloves)
 
-=== Marinade ===
-* 3 oz red wine vinegar
+### Marinade 
+* 3 oz [red wine vinegar](Vinegar#Red%20Wine)
 * &frac14; tsp [[Tamarind Concentrate]]
 * 4 [arbol peppers](Peppers#Arbol)
-* 5-6 Garlic Cloves
-* &frac12; oz in Ginger
+* 5-6 [garlic cloves](Garlic#Fresh)
+* &frac12; oz in [ginger](Ginger)
 
-=== Curry ===
-* 3 Onions finely chopped
+### Curry
+* 3 [yellow onions](Onion#Yellow) finely chopped
 * 2 tablespoon Oil
 * 1 teaspoon Black Mustard seeds
 * 1/4 cup Jaggery
