@@ -1,1 +1,2 @@
 * [[Chicken Saag]]
+* [[Chicken Vindaloo]]
