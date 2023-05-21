@@ -19,6 +19,7 @@
 * [HEB](https://www.heb.com/search/?q=yellow%20onion)
 ### Recipes
 * [[1406 Pork Tenderloin Chili]]
+* [[Chicken Vindaloo]]
 * [[Spinach and Potatoes Andalucia]]
 
 ## Scallion
