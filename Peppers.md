@@ -8,6 +8,11 @@
 ### Recipes
 * [[Thai Coconut Curry]]
 * [[Vegetable Frittata]]
+
+## Cayenne
+* [HEB](https://www.heb.com/search/?q=cayenne%20pepper)
+### Recipes
+
 ## Jalapeño
 * [[1406 Pork Tenderloin Chili]]
 * [[Chicken Saag]]
