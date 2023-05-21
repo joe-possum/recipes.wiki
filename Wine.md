@@ -6,6 +6,8 @@
 
 ## Red Sweet
 * [HEB: Sutter Merlot](https://www.heb.com/product-detail/sutter-home-family-vineyards-merlot-187-ml-bottles-4-pk/216381) 4x
+### Recipes
+* [[Linguiça Sausage]]
 
 ## White Dry
 * [HEB: Sutter Pino Grigio](https://www.heb.com/product-detail/sutter-home-family-vineyards-pinot-grigio-187-ml-bottles-4-pk/562786) 3x
