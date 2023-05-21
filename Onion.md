@@ -31,4 +31,5 @@
 ## White
 * [HEB](https://www.heb.com/product-detail/h-e-b-texas-roots-fresh-white-onions/1286065)
 ### Recipes
+* [[Creamy Shrimp Pasta]]
 * [[Rustic Potato Leek Soup]]
