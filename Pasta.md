@@ -3,6 +3,10 @@
 ### Recipes
 * [[Artichoke and Sun-Dried Tomato Pasta]]
 
+## Fettuccini
+### Recipes
+* [[Creamy Shrimp Pasta]]
+
 ## Rotini
 * [HEB](https://www.heb.com/search/?q=rotini)
 ### Recipes
