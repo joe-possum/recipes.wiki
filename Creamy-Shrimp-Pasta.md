@@ -1,16 +1,16 @@
 ## Ingredients
-* 2x 5&frac13; fettuccini pasta
-* 2x 8 oz large raw shrimp, peeled and deveined (21-25 ct)
+* 2x 5&frac13; [fettuccini pasta](Pasta#Fettuccini)
+* 2x 8 oz [large raw shrimp](Shrimp#Large), peeled and deveined (21-25 ct)
 * 1 Tbsp olive oil
-* 1 onion, (medium), finely chopped
+* 1 [white onion](Onion#White), (medium), finely chopped
 * 2 Tbsp unsalted butter
-* 1 garlic clove, minced
-* 4 oz white wine, I used Chardonnay
+* 1 [garlic](Garlic) clove, minced
+* 4 oz [sweet white wine](Wine#White%20Sweet), I used Chardonnay
 * 16 oz whipping cream
 * &frac13; cup shredded parmesan cheese
 * &frac12; tsp salt, or to taste
 * &frac14; tsp black pepper, or to taste
-* &frac14; tsp paprika, or to taste
+* &frac14; tsp [paprika](Paprika), or to taste
 * 1 Tbsp [fresh parsley](Parsley#Fresh), finely chopped, to garnish
 
 ## Procedure
