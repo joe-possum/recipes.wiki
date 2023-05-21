@@ -1,3 +1,8 @@
+## Arbol
+* [HEB](https://www.heb.com/search/?q=Chile%20De%20Arbol)
+### Recipes
+* [[Chicken Vindaloo]]
+
 ## Bell
 * [HEB](https://www.heb.com/search/?q=bell%20peppers)
 ### Recipes
