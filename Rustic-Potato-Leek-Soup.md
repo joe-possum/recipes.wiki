@@ -3,13 +3,13 @@
 * 1 medium [white onion](Onion#White), peeled and diced
 * 3 [leeks](Leeks), sliced into 1/2-inch half moons (white and light green parts only)
 * 1 rib [celery](Celery), thinly sliced
-* 5 cloves garlic, minced
-* 1/2 cup dry white wine
-* 1 1/4 pounds [Yukon Gold potatoes](Potatoes#yukon-gold), cut into bite-sized chunks
-* 6 cups [vegetable stock](Vegetable%20Stock)
+* 5 [cloves garlic](Garlic#Fresh), minced
+* 4 oz [dry white wine](Wine#White%20Dry)
+* 20 oz [Yukon Gold potatoes](Potatoes#yukon-gold), cut into bite-sized chunks
+* 48 oz [vegetable stock](Vegetable%20Stock)
 * 4 sprigs [fresh thyme](Thyme#Fresh)
 * 2 bay leaves
-* 1/4 teaspoon cayenne (or less, if you prefer)
+* &frac14; teaspoon [cayenne](Peppers#Cayenne) (or less, if you prefer)
 * fine sea salt and freshly-cracked black pepper
 
 ## Procedure
