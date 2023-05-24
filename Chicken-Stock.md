@@ -21,7 +21,6 @@ Cool.  Skim off congealed fat.  Strain.
 * [[Boulangère Potatoes]]
 * [[Chicken Ginger Noodle Soup]]
 * [[Chicken Pot Pie]]
-* [[Christmas Dinner 2022]]
 * [[Lasagna]]
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
 * [[Mushroom Gravy]]
