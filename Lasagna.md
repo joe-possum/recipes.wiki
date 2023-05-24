@@ -4,7 +4,7 @@
 * 1 lb ground meat
 * 6 oz can tomato paste ([example](https://www.heb.com/product-detail/hunt-s-tomato-paste-6-oz/95044))
 * 28 oz can whole tomatoes ()
-* 2 cups chicken stock
+* 2 cups [chicken stock](Chicken%20Stock)
 * 1/4 tea spoon dried basil
 * pinch cayenne pepper
 * 1 bay leaf
