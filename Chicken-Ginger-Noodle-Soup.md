@@ -9,7 +9,7 @@
 * 3 to 4 tablespoons minced fresh [ginger](Ginger)
 * 2 tablespoons minced [fresh parsley](Parsley#Fresh)
 * 2 teaspoons chili powder
-* 4 cups chicken stock
+* 4 cups [chicken stock](Chicken%20Stock)
 * 1 can (11.8 ounces) coconut water
 * 3 tablespoons lemon juice
 ### Late additions
