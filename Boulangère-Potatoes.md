@@ -3,12 +3,12 @@
 * Dish: 2 Qt
 
 ## Ingredients
-* 1 lb onion
-* 2&frac12; lb potatoes
-* 2 tablespoon rosemary
+* 1 lb [yellow onion](Onion#Yellow)
+* 2&frac12; lb [potatoes](Potatoes)
+* 2 tablespoon [rosemary](Rosemary)
 * 2 teaspoon salt
 * 1 teaspoon black pepper
-* 2 cups chicken stock
+* 2 cups [chicken stock](Chicken%20Stock)
 * 2 tablespoon butter
 
 ## Procedure
