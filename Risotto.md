@@ -1,7 +1,7 @@
-* 3 cups chicken stock
+* 24 oz [chicken stock](Chicken%20Stock)
 * 1 tablespoon butter
-* 1 cup Arborio rice
-* 1/2 cup shredded Parmesan cheese
+* 1 cup [Arborio rice](Rice#Arborio)
+* 1/2 cup shredded [Parmesan cheese](Cheese#Parmesan)
 
 Add the Arborio rice to hot butter. Sauté until the rice is very lightly browned. 
 
