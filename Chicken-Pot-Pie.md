@@ -21,7 +21,7 @@ Total: approximately 48 oz
 * 4 oz Sweet Butter
 * ½ cup All Purpose Flour
 * 1 large Onion cut into small dice
-* 28 oz Chicken Stock, add more of needed
+* 28 oz [chicken stock](Chicken%20Stock)
 * 6 oz cup Heavy Whipping Cream
 
 Total: approximately 40 oz
