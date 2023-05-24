@@ -17,7 +17,12 @@ Remove solids.
 Cool.  Skim off congealed fat.  Strain.
 
 ### Recipes
+* [[16 Bean Soup]]
 * [[Boulangère Potatoes]]
+* [[Chicken Ginger Noodle Soup]]
+* [[Chicken Pot Pie]]
+* [[Christmas Dinner 2022]]
+* [[Lasagna]]
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
 * [[Mushroom Gravy]]
-* [[White Wine and Rosemary Gravy]]
+* [[Risotto]]
