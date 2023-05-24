@@ -4,8 +4,8 @@
 * 1 cup diced onion
 * 2 teaspoons minced garlic
 * 2 cups fresh tomatoes cored and cut into large one inch chunks (save any juice from cutting)
-* 1½ cups broth (we used vegetable, but chicken or beef will also work)
-* 1 cup long-grain white rice
+* 12 oz [vegetable stock](Vegetable%20Stock)
+* 1 cup [long-grain white rice](Rice#Long%20Grain)
 * ¼ teaspoon salt
 * ¼ teaspoon freshly ground black pepper
 
