@@ -11,4 +11,5 @@
 * [[Peppers]]
 * [[Potatoes]]
 * [[Spinach]]
+* [[Squash]]
 * [[Tomatoes]]
