@@ -3,7 +3,7 @@
 * 2 [scallions](Onion#Scallions), sliced (white and green parts separated)
 * 2 tablespoons chopped peeled fresh [ginger](Ginger)
 * 2 cloves garlic, smashed
-* Kosher salt and freshly ground pepper
+* Kosher salt and freshly [ground pepper](Pepper#Black)
 * 1 14-ounce can [coconut milk](Coconut%20Milk)
 * 1 15-ounce can [cannellini beans](Beans#Cannellini), undrained
 * 1/2 [acorn squash](Squash#Acorn), seeded and chopped into 3/4-inch pieces
