@@ -1,4 +1,6 @@
 ## Catfish
+* [HEB](https://www.heb.com/search/?q=catfish)
+### Recipes
 * [[Catfish Fillets With Mushroom Sauce]]
 * [[Lemon Pepper Catfish]]
 ## Red Snapper
