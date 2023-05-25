@@ -4,8 +4,8 @@
 * 2 tablespoons chopped peeled fresh [ginger](Ginger)
 * 2 cloves garlic, smashed
 * Kosher salt and freshly ground pepper
-* 1 14-ounce can light coconut milk
-* 1 15-ounce can cannellini beans, undrained
+* 1 14-ounce can [coconut milk](Coconut%20Milk)
+* 1 15-ounce can [cannellini beans](Beans#Cannellini), undrained
 * 1/2 [acorn squash](Squash#Acorn), seeded and chopped into 3/4-inch pieces
 * 3 cups roughly chopped [broccoli](Broccoli) florets and tender stems (about 1 head)
 ## Procedure
