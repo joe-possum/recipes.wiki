@@ -1,4 +1,5 @@
 ## Catfish
+* [[Catfish Fillets With Mushroom Sauce]]
 * [[Lemon Pepper Catfish]]
 ## Red Snapper
 * [[Snapper Veracruz]]
