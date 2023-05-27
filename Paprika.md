@@ -3,5 +3,6 @@
 * [[Musaka]]
 
 ## Sweet
+
 ### Recipes
 * [[Linguiça Sausage]]
