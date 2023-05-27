@@ -1,15 +1,14 @@
-* 5 pounds pork butt , cut into 1/2-inch pieces OR 5 pounds ground pork
-* 2 tablespoon minced garlic
+* 5 pounds [pork butt](Pork#Butt) , cut into 1/2-inch pieces OR 5 pounds ground pork
+* 2 tablespoon minced [garlic](Garlic)
 * 2 tablespoon salt
-* 2 tablespoons liquid smoke OPTIONAL: I use this for the portion I package as loose sausage so it has a smoky flavor. Not necessary for the sausage going into the smoker.
-* 2/3 cup [sweet red wine](Wine#Red%20Sweet) , preferably Madeira.
-* 4 tablespoons sweet paprika
-* 2 teaspoon freshly ground white pepper
-* 2 teaspoon dried oregano or marjoram
-* 1 1/2 teaspoons sugar
-* 1 teaspoon freshly ground black pepper
+* 6 oz [sweet red wine](Wine#Red%20Sweet) , preferably Madeira.
+* 4 tablespoons [sweet paprika](Paprika#Sweet)
+* 2 teaspoon freshly ground [white pepper](Pepper#White)
+* 2 teaspoon dried [oregano](Oregano) or [marjoram](Marjoram)
+* 1 1/2 teaspoons [sugar](Sugar)
+* 1 teaspoon freshly ground [black pepper](Pepper#Black)
 * 1 teaspoon crushed red pepper (optional for chourico spicy sausage version)
-* 1 teaspoon piri piri pepper or cayenne pepper powder (optional for chourico spicy sausage version) [See Note 2]
+* 1 teaspoon [piri piri pepper](Peppers#Piri%20Piri) or [cayenne pepper](Peppers#Cayenne) powder (optional for chourico spicy sausage version) [See Note 2]
 * 2 teaspoons vegetable oil
 * 1 cup wood chips , soaked – your favorite flavor
 
