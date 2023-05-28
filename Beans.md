@@ -1,6 +1,7 @@
-## Cannelli
+## Cannellini
 * [HEB](https://www.heb.com/search/?q=Cannellini%20Beans)
 ### Recipes
+* [[Carrot Ginger Soup with Roasted Vegetables]]
 
 ## Garbanzo
 * [HEB](https://www.heb.com/search/?q=Garbanzo)
