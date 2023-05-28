@@ -4,6 +4,7 @@
 
 ## Red
 ### Recipes
+* [[Thai Coconut Curry]]
 * [[Thai Creamy Chickpea Curry]]
 
 ## Yellow
