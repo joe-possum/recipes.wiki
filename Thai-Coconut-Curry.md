@@ -5,12 +5,12 @@ Combine with [[Jasmine Rice]].
 * 1.5 lb [chicken breast](Poultry#Breast)
 
 ### Marinade
-* 3 tablespoons Thai red curry paste
-* 3 cloves garlic, finely minced
+* 3 tablespoons [Thai red curry paste](Thai%20Curry%20Paste#Red)
+* 3 cloves [garlic](Garlic), finely minced
 * 1 tablespoon fresh [ginger](Ginger)
 * 2 teaspoons [ground coriander](Coriander)
 * 1 teaspoon kosher salt, or to taste
-* 1/2 teaspoon freshly ground black pepper, or to taste
+* 1/2 teaspoon freshly ground [black pepper](Pepper#Black), or to taste
 * 1 tablespoon lime juice
 
 ### Body
