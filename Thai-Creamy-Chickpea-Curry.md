@@ -1,15 +1,15 @@
 ## INGREDIENTS
 * 2 tablespoons oil
 * 2 cups chopped [onions](Onion)
-* 3 large cloves garlic, minced
+* 3 large cloves [garlic](Garlic), minced
 * 1 tablespoon Red or [[Yellow Curry]] Paste
-* 1-13&frac12; oz can Coconut Milk, divided
+* 1-13&frac12; oz can [Coconut Milk](Coconut#Milk), divided
 * 2-15&frac12; oz cans [garbanzo](Beans#Garbanzo), drained
 * 2 tablespoons soy sauce
 * 1 medium [tomato](Tomatoes#Fresh), chopped
 * 1 tablespoon brown sugar
 * 1 tablespoon fresh lime juice
-* 2 tablespoons chopped cilantro
+* 2 tablespoons chopped [cilantro](Cilantro)
 * 4 cups cooked Jasmine Rice
 
 ## Instructions
