@@ -15,7 +15,7 @@
 | [[Portuguese]] | [[Spanish]] | [[Swedish]] | [[Thai]] |
 
 ### Method 
-|||||
+|   |   |   |   |   |
 |---|---|---|---|---|
 | [[Baking Dishes]] | [[Baking Pans]] | [[Grill]] | [[Instant Pot]] |  [[Saucepans]] |
 
