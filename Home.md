@@ -16,8 +16,8 @@
 
 ### Method 
 |||||
-|---|---|---|---|
-|  [[Baking Pans]] | [[Grill]] | [[Instant Pot]] |  [[Saucepans]] |
+|---|---|---|---|---|
+| [[Baking Dishes]] | [[Baking Pans]] | [[Grill]] | [[Instant Pot]] |  [[Saucepans]] |
 
 ### Other 
 * [[Seasonal]]
