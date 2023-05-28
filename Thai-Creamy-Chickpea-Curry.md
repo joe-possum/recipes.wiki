@@ -2,7 +2,7 @@
 * 2 tablespoons oil
 * 2 cups chopped [onions](Onion)
 * 3 large cloves [garlic](Garlic), minced
-* 1 tablespoon Red or [[Yellow Curry]] Paste
+* 1 tablespoon [red](Thai%20Curry%20Paste#Red) or [yellow curry paste](Thai%20Curry%20Paste#Yellow)
 * 1-13&frac12; oz can [Coconut Milk](Coconut#Milk), divided
 * 2-15&frac12; oz cans [garbanzo](Beans#Garbanzo), drained
 * 2 tablespoons soy sauce
