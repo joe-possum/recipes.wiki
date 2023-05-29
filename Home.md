@@ -8,11 +8,11 @@
 
  ### Regional
 
-|||||
-|---|---|---|---|
-| [[Balkan]] | [[Cajun]] | [[English]] | [[French]] |
-| [[Greek]]  | [[Indian]] | [[Italian]] | [[Middle East]] |
-| [[Portuguese]] | [[Spanish]] | [[Swedish]] | [[Thai]] |
+||||||
+|---|---|---|---|---|
+| [[Balkan]] | [[Cajun]] | [[English]] | [[French]] | |
+| [[Greek]]  | [[Indian]] | [[Italian]] | [[Mexican]] | [[Middle East]] |
+| [[Portuguese]] | [[Spanish]] | [[Swedish]] | [[Thai]] | |
 
 ### Method 
 |   |   |   |   |   |
