@@ -1,3 +1,6 @@
+## Anaheim
+* [H-E-B fresh Anaheim](https://www.heb.com/product-detail/fresh-anaheim-peppers/585828)
+
 ## Ancho
 * [H-E-B dried Ancho](https://www.heb.com/product-detail/h-e-b-mi-tienda-dried-chile-ancho-peppers/5682023)
 
@@ -7,7 +10,8 @@
 * [[Chicken Vindaloo]]
 
 ## Bell
-* [HEB](https://www.heb.com/search/?q=bell%20peppers)
+* [H-E-B](https://www.heb.com/search/?q=bell%20peppers)
+
 ### Recipes
 * [[Thai Coconut Curry]]
 * [[Vegetable Frittata]]
@@ -16,7 +20,7 @@
 * [H-E-B dried Chipotle](https://www.heb.com/product-detail/h-e-b-mi-tienda-dried-chile-chipotle-peppers/852082)
 
 ## Cayenne
-* [HEB](https://www.heb.com/search/?q=cayenne%20pepper)
+* [H-E-B ground Cayenne](https://www.heb.com/search/?q=cayenne%20pepper)
 ### Recipes
 * [[Rustic Potato Leek Soup]]
 
@@ -37,6 +41,9 @@
 
 ## Piquin
 * [H-E-B dried Piquin](https://www.heb.com/product-detail/h-e-b-mi-tienda-dried-chile-piquin-peppers/8180024)
+
+## Poblano
+* [H-E-B fresh Poblano](https://www.heb.com/product-detail/fresh-poblano-peppers/374670)
 
 ## Puya
 * [H-E-B dried Puya](https://www.heb.com/product-detail/h-e-b-mi-tienda-dried-chile-puya-peppers/8180021)
