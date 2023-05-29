@@ -18,6 +18,11 @@
 ### Recipes
 * [[Artichoke, Jalapeño and Parmesan Dip]]
 
+## Oaxaca
+* [H-E-B](https://www.heb.com/product-detail/h-e-b-mi-tienda-queso-oaxaca-cheese/6224661)
+### Recipes
+* [[Rajas con Queso]]
+
 ## Parmesan
 * [HEB](https://www.heb.com/product-detail/h-e-b-grated-parmesan-cheese-6-oz/1541758) (grated)
 ### Recipes
