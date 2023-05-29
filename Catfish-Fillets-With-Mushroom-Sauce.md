@@ -12,8 +12,8 @@
 * 1 teaspoon [dried thyme](Thyme#Dried)
 * 1/2 teaspoon salt
 * 1/8 teaspoon [white pepper](Pepper#White)
-* 1 cup milk
-* 1/2 cup [sour cream](Sour%20Cream)
+* 8 oz milk
+* 4 oz [crema agria](Cream#Agria)
 * 2 tablespoons lemon juice
 * 1 teaspoon lemon zest, grated
 
