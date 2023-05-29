@@ -1,3 +1,6 @@
+## Ancho
+* [H-E-B dried Ancho](https://www.heb.com/product-detail/h-e-b-mi-tienda-dried-chile-ancho-peppers/5682023)
+
 ## Arbol
 * [HEB](https://www.heb.com/search/?q=Chile%20De%20Arbol)
 ### Recipes
@@ -9,14 +12,37 @@
 * [[Thai Coconut Curry]]
 * [[Vegetable Frittata]]
 
+## Chipotle
+* [H-E-B dried Chipotle](https://www.heb.com/product-detail/h-e-b-mi-tienda-dried-chile-chipotle-peppers/852082)
+
 ## Cayenne
 * [HEB](https://www.heb.com/search/?q=cayenne%20pepper)
 ### Recipes
 * [[Rustic Potato Leek Soup]]
 
+## Guajillo
+* [H-E-B dried Guajillo](https://www.heb.com/product-detail/h-e-b-mi-tienda-dried-chile-guajillo-peppers/5682022)
+
+## Habañero
+* [H-E-B fresh Habañero](https://www.heb.com/product-detail/fresh-habanero-peppers/374683)
+
 ## Jalapeño
+* [H-E-B fresh Jalapeño](https://www.heb.com/product-detail/fresh-jalapeno-peppers/374686)
+### Recipes
 * [[1406 Pork Tenderloin Chili]]
 * [[Chicken Saag]]
+
+## Pasillo
+* [H-E-B dried Pasillo](https://www.heb.com/product-detail/h-e-b-mi-tienda-dried-chile-pasilla-peppers/8180022)
+
+## Piquin
+* [H-E-B dried Piquin](https://www.heb.com/product-detail/h-e-b-mi-tienda-dried-chile-piquin-peppers/8180024)
+
+## Puya
+* [H-E-B dried Puya](https://www.heb.com/product-detail/h-e-b-mi-tienda-dried-chile-puya-peppers/8180021)
+
 ## Serrano
+* [H-E-B fresh Serrano](https://www.heb.com/product-detail/fresh-serrano-peppers/374707)
+### Recipes
 * [[1406 Pork Tenderloin Chili]]
 * [[Chicken Saag]]
