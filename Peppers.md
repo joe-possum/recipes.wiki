@@ -44,6 +44,8 @@
 
 ## Poblano
 * [H-E-B fresh Poblano](https://www.heb.com/product-detail/fresh-poblano-peppers/374670)
+### Recipes
+* [[Rajas con Queso]]
 
 ## Puya
 * [H-E-B dried Puya](https://www.heb.com/product-detail/h-e-b-mi-tienda-dried-chile-puya-peppers/8180021)
