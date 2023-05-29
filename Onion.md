@@ -33,4 +33,5 @@
 ### Recipes
 * [[Catfish Fillets With Mushroom Sauce]]
 * [[Creamy Shrimp Pasta]]
+* [[Rajas con Queso]]
 * [[Rustic Potato Leek Soup]]
