@@ -19,3 +19,8 @@
 * [HEB: Sutter Moscato](https://www.heb.com/product-detail/sutter-home-family-vineyards-moscato-187-ml-bottles-4-pk/977254) 2x
 ### Recipes
 * [[Creamy Shrimp Pasta]]
+
+## Dry Sherry
+* [H-E-B Taylor Dry Sherry](https://www.heb.com/product-detail/taylor-dry-sherry-wine-750-ml/221271)
+### Recipes
+* [[Chicken Alfredo]]
