@@ -1,9 +1,9 @@
 ## Ingredients
 * 16 oz [farfalle](Pasta#Farfalle) pasta
-* 4 cloves garlic, minced
+* 4 cloves [garlic](Garlic), minced
 * 2 tablespoons good quality olive oil
 * 1 [red pepper](Peppers#Red), diced
-* 1 cup oil-packed sun-dried tomatoes, drained
+* 1 cup oil-packed [sun-dried tomatoes](Tomatoes#Sun%20Dried), drained
 * 1 cup [artichoke hearts](Artichoke#Marinated%20Artichoke%20Hearts), drained well and coarsely chopped
 * &frac12; cup [black olives](Olives#Black), sliced
 * &frac12; cup basil, chopped fresh
