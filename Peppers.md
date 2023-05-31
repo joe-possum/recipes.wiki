@@ -13,7 +13,8 @@
 * [H-E-B](https://www.heb.com/search/?q=bell%20peppers)
 
 ### Recipes
-* [[Thai Coconut Curry]]
+* [[Artichoke and Sun Dried Tomato Pasta]] red
+* [[Thai Coconut Curry]] red, yellow, green
 * [[Vegetable Frittata]]
 
 ## Chipotle
