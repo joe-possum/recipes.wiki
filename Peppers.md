@@ -14,6 +14,7 @@
 
 ### Recipes
 * [[Artichoke and Sun Dried Tomato Pasta]] red
+* [[Chicken Alfredo]] red
 * [[Thai Coconut Curry]] red, yellow, green
 * [[Vegetable Frittata]]
 
