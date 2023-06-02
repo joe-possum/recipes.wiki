@@ -24,6 +24,7 @@
 ## Cayenne
 * [H-E-B ground Cayenne](https://www.heb.com/search/?q=cayenne%20pepper)
 ### Recipes
+* [[Ghurma Aloo]]
 * [[Rustic Potato Leek Soup]]
 
 ## Guajillo
