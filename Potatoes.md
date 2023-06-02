@@ -11,6 +11,7 @@
 * [HEB](https://www.heb.com/product-detail/h-e-b-texas-roots-russet-potatoes-4-ct/4457028) 4x 8 oz
 ### Recipes
 * [[Baked Potato with Broccoli and Cheddar]]
+* [[Ghurma Aloo]]
 
 ## Yukon Gold
 * [HEB](https://www.heb.com/product-detail/fresh-gold-potatoes-5-lb-bag/591301) 5 lb
@@ -18,6 +19,7 @@
 ### Recipes
 * [[Rustic Potato Leek Soup]]
 * [[Swedish Meatballs (Turkey)]]
+* [[Ghurma Aloo]]
 
 ### French
 * [[Boulangère Potatoes]]
