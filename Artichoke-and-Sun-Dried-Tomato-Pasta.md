@@ -6,7 +6,7 @@
 * 1 cup oil-packed [sun-dried tomatoes](Tomatoes#Sun%20Dried), drained
 * 1 cup [artichoke hearts](Artichoke#Marinated%20Artichoke%20Hearts), drained well and coarsely chopped
 * &frac12; cup [black olives](Olives#Black), sliced
-* &frac12; cup basil, chopped fresh
+* &frac12; cup [basil](Basil#Fresh), chopped fresh
 
 ## Procedure
 Cook the pasta according to instructions on package and drain.
