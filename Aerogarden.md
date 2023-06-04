@@ -1,24 +1,21 @@
 <pre>
      / \.    / \                           / \      / \
-    | A |   | B |                         | E |    | F |
+    | u |   | u |                         | u |    | X |
      \ /     \ /                           \ /      \ /
 
  / \     / \      / \                / \       / \      / \
-| A |   | B |    | C |     / \      | D |     | E |    | F |
- \ /     \ /      \ /     | D |      \ /       \ /      \ /
+| d |   | d |    | u |     / \      | d |     | X |    | X |
+ \ /     \ /      \ /     | d |      \ /       \ /      \ /
                            \ /
  / \     / \      / \                / \       / \      / \
-| A |   | B |    | C |              | D |     | E |    | F |
+| u |   | u |    | d |              | u |     | X |    | X |
  \ /     \ /      \ /                \ /       \ /      \ /
 
    / \     / \      / \            / \       / \      / \
-  | A |   | B |    | C |          | D |     | E |    | F |
+  | d |   | d |    | u |          | d |     | X |    | X |
    \ /     \ /      \ /            \ /       \ /      \ /
 
 </pre>
-* A: San Marzano tomato
-* B: Sage (broadleaf)
-* C: Lemon Balm
-* D: Italian Oregano
-* E: Rosemary
-* F: Thai Basil
+### Lemon seeds:
+* u: pointed end up
+* d: pointed end down
