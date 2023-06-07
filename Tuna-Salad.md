@@ -1,10 +1,10 @@
 ## Ingredients
-* 12 oz white meat tuna packed in water, drained
-* 2 tablespoons minced [celery](Celery)
-* 2 tablespoons minced [red onion](Onion#Red), soaked in cold water for 5 minutes and drained
+* 12 oz [white meat tuna](Tuna#Canned%20in%20Water) packed in water, drained
+* 1 rib [celery](Celery) minced
+* 1 oz [red onion](Onion#Red), minced then soaked in cold water for 5 minutes and drained
 * 1 teaspoon minced [flat-leaf parsley](Parsley#Fresh)
-* 1/3 cup prepared mayonnaise
-* 1 tablespoon whole-grain mustard
+* 2-&frac12 oz prepared mayonnaise
+* &frac12; oz whole-grain mustard
 * Freshly ground black pepper
 * Freshly squeezed lemon juice (optional)
 
