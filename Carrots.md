@@ -5,5 +5,6 @@
 * [[Carrot-Tahini Dip]]
 * [[Carrot, Date and Feta Salad]]
 * [[Chicken Ginger Noodle Soup]]
+* [[Mexican Rice]]
 * [[Oven-Roasted Spiced Carrots]]
 * [[Thai Coconut Curry]]
