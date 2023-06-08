@@ -1,6 +1,7 @@
 ## Fresh
 ### Recipes
 * [[Arroz de Tomates]]
+* [[Mexican Rice]]
 * [[Thai Creamy Chickpea Curry]]
 
 ## Grape
