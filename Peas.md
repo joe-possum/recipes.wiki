@@ -3,3 +3,4 @@
 ### Recipes
 * [[Chicken Ginger Noodle Soup]]
 * [[Chicken Pot Pie]]
+* [[Mexican Rice]]
