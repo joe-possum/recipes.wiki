@@ -6,7 +6,7 @@
 * 1 [tomato](Tomatoes)
 * 1 tsp [tomato bouillon](Boullion#Tomato)
 * &frac18; tsp salt
-* 1 [carrot](Carrots)) , diced
+* 1 [carrot](Carrots) , diced
 * 1/2 cup [peas](Peas#Frozen) (frozen or fresh)
 * 10 &frac23; oz chicken stock / water
 * 1-3 whole serrano peppers , optional
