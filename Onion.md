@@ -3,6 +3,7 @@
 * [[Chicken Saag]]
 * [[Falafel]]
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
+* [[Mexican Rice]]
 * [[Onion and Cheddar Biscuits]]
 * [[Onion Pie]]
 * [[Thai Coconut Curry]]
