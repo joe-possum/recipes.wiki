@@ -31,4 +31,4 @@ Salt
 Serve immediately on hot tortillas.
 
 * Categories: [[Mexican]]
-* 6/8/23 Corn tortillas are a bit of a challenge.  Package recommends comal 450-500&deg;F.  Estimate needs 1 tsp salt.
+* 6/8/23 Corn tortillas are a bit of a challenge.  Package recommends comal 450-500&deg;F.  Estimate needs 1 tsp salt.  Air fry until most of skin is starting to blacken, green skin is difficult to peel.
