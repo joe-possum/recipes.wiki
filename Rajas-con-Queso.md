@@ -29,3 +29,6 @@ Add the cheese and stir continually until the cheese is just melted.
 Salt
 
 Serve immediately on hot tortillas.
+
+* Categories: [[Mexican]]
+* 6/8/23 Corn tortillas are a bit of a challenge.  Package recommends comal 450-500&deg;F.  Estimate needs 1 tsp salt.
