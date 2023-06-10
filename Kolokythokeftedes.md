@@ -1,6 +1,6 @@
 ## Ingredients
-* 2 cups grated zucchini, 3-5 depending on size drained in colander for minimum of 3hrs, overnight is best.*
-* 1/3 cup feta
+* 2 cups grated [zucchini](Zucchini), 3-5 depending on size drained in colander for minimum of 3hrs, overnight is best.
+* 1/3 cup [feta](Cheese#Feta)
 * 3/4 cup flour
 * 1/4 teaspoon fresh dill
 * 1/4 teaspoon [fresh parsley](Parsley#Fresh)
