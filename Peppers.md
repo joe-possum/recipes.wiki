@@ -49,6 +49,7 @@
 ## Poblano
 * [H-E-B fresh Poblano](https://www.heb.com/product-detail/fresh-poblano-peppers/374670)
 ### Recipes
+* [[Chile Verde]]
 * [[Rajas con Queso]]
 
 ## Puya
@@ -59,3 +60,4 @@
 ### Recipes
 * [[1406 Pork Tenderloin Chili]]
 * [[Chicken Saag]]
+* [[Chile Verde]]
