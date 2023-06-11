@@ -10,8 +10,8 @@
 
 ||||||
 |---|---|---|---|---|
-| [[Balkan]] | [[Cajun]] | [[English]] | [[French]] | |
-| [[Greek]]  | [[Indian]] | [[Italian]] | [[Mexican]] | [[Middle East]] |
+| [[Balkan]] | [[Cajun]] | [[English]] | [[French]] | [[Greek]]  |
+| [[Indian]] | [[Italian]] |  [[North African]] | [[Mexican]] | [[Middle East]] |
 | [[Portuguese]] | [[Spanish]] | [[Swedish]] | [[Thai]] | |
 
 ### Method 
