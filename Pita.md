@@ -14,7 +14,7 @@ Knead the dough: Dust a clean working surface with just a little bit of flour. K
 
 Let the dough rise. Clean the mixing bowl and coat it lightly with extra virgin olive oil and put the dough back in the bowl. Turn the dough a couple times in the bowl to coat with the olive oil. Cover the mixing bowl tightly with plastic wrap then lay a kitchen towel over. Put the bowl in a warm place. Leave it alone for 1 hour or until the dough rises to double its size.
 
-Divide the dough. Deflate the dough and place it on a clean work surface. Divide the dough into 7 to 8 equal pieces and shape them into balls. Cover with a towel and leave them for 10 minutes or so to rest.
+Divide the dough. Deflate the dough and place it on a clean work surface. Divide the dough into 4 equal pieces and shape them into balls. Cover with a towel and leave them for 10 minutes or so to rest.
 
 Shape the pitas. Using a floured rolling pin, roll one of the pieces into a circle that's 8-9 inches wide and about a quarter inch thick. It helps to lift and turn the dough frequently as you roll so that dough doesn't stick to your counter too much. (If dough starts to stick, sprinkle a tiny bit of flour). If the dough starts to spring back, set it aside to rest for a few minutes, then continue rolling. Repeat with the other pieces of dough. (Once you get going, you can be cooking one pita while rolling another, if you like).
 
