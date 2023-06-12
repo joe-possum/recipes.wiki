@@ -1,6 +1,6 @@
 * 4 oz warm water
 * 1 tsp active dry yeast
-* &frac18 oz honey
+* 0.1 oz honey
 * 8 oz all-purpose flour, divided
 * 1 tsp kosher salt
 * 1  tbsp extra virgin olive oil
@@ -18,6 +18,6 @@ Divide the dough. Deflate the dough and place it on a clean work surface. Divide
 
 Shape the pitas. Using a floured rolling pin, roll one of the pieces into a circle that's 8-9 inches wide and about a quarter inch thick. It helps to lift and turn the dough frequently as you roll so that dough doesn't stick to your counter too much. (If dough starts to stick, sprinkle a tiny bit of flour). If the dough starts to spring back, set it aside to rest for a few minutes, then continue rolling. Repeat with the other pieces of dough. (Once you get going, you can be cooking one pita while rolling another, if you like).
 
-Heat a cast iron skillet to 475&def;F.  Drizzle a tiny bit of extra virgin olive oil and wipe off any excess. Working with one pita at a time, lay a rolled-out pita on the skillet and bake for 30 seconds, until bubbles start to form. Using a spatula, flip the pita over and cook for 1-2 minutes on  the other side, until large toasted spots appear on the underside. Flip again and cook another 1-2 minutes to toast the other side. The pita is ready when it puffs up forming a pocket (sometimes, with this method, the pita may not puff or may only form a small pocket. Try pressing the surface of the pita gently with a clean towel). Keep baked pita covered with a clean towel while you work on the rest.
+Heat a cast iron skillet to 475&deg;F.  Drizzle a tiny bit of extra virgin olive oil and wipe off any excess. Working with one pita at a time, lay a rolled-out pita on the skillet and bake for 30 seconds, until bubbles start to form. Using a spatula, flip the pita over and cook for 1-2 minutes on  the other side, until large toasted spots appear on the underside. Flip again and cook another 1-2 minutes to toast the other side. The pita is ready when it puffs up forming a pocket (sometimes, with this method, the pita may not puff or may only form a small pocket. Try pressing the surface of the pita gently with a clean towel). Keep baked pita covered with a clean towel while you work on the rest.
 
 [Ref: The Mediterranean Dish, Easy Homemade Pita Bread Recipe](https://www.themediterraneandish.com/homemade-pita-bread-recipe/)
