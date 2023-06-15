@@ -1,3 +1,5 @@
+* [H-E-B 16 oz baby spinach](https://www.heb.com/product-detail/h-e-b-organics-baby-spinach-texas-size-pack-16-oz/900946)
+### Recipes
 * [[Chicken Saag]] 16 oz
 * [[Creamed Spinach and Mushrooms]] 16 oz
 * [[Roasted Potatoes and Spinach]]
