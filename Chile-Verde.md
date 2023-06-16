@@ -18,9 +18,9 @@ Place in bowl and cover for 10 minutes.
 
 Place pork in air fryer at 500&deg;F until well seared.
 
-Remove pepper skins.  Remote seeds as desired.
+Remove pepper skins.  Remove seeds as desired.
 
-Blend.
+Blend tomatillos and peppers, onions and garlic.
 
 Place sauce and seared pork in to Instant Pot.  Slow cook for 3 hours.
 
