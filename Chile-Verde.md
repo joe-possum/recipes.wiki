@@ -16,6 +16,8 @@ Air fry tomatillos and peppers at 500&deg;F for 10 minutes, turning halfway.
 
 Place in bowl and cover for 10 minutes.
 
+Slice pork into bite size pieces.  Season well with salt and black pepper. 
+
 Place pork in air fryer at 500&deg;F until well seared.
 
 Remove pepper skins.  Remove seeds as desired.
