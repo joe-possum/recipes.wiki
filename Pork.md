@@ -1,7 +1,8 @@
 ## Shoulder
 * [H-E-B](https://www.heb.com/search/?q=Pork%20Shoulder)
-### Recipes
-* [[Chile Verde]]
 
 ## Tenderloin
+* [H-E-B](https://www.heb.com/product-detail/h-e-b-natural-pork-tenderloin/960257)
+### Recipes
 * [[1406 Pork Tenderloin Chili]]
+* [[Chile Verde]]
