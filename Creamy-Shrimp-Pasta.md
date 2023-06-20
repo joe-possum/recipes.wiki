@@ -6,7 +6,7 @@
 * 2 Tbsp unsalted butter
 * 1 [garlic](Garlic) clove, minced
 * 4 oz [sweet white wine](Wine#White-Sweet), I used Chardonnay
-* 16 oz whipping cream
+* 16 oz [whipping cream](Cream#Heavy)
 * &frac13; cup shredded parmesan cheese
 * &frac12; tsp salt, or to taste
 * &frac14; tsp black pepper, or to taste
