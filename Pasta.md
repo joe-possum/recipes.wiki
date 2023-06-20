@@ -4,6 +4,7 @@
 * [[Artichoke and Sun-Dried Tomato Pasta]]
 
 ## Fettuccini
+* [H-E-B](https://www.heb.com/product-detail/h-e-b-organics-fettuccine/1739766)
 ### Recipes
 * [[Creamy Shrimp Pasta]]
 
