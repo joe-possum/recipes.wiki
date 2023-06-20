@@ -14,3 +14,7 @@
 * [[Grilled Shrimp with Ancho Pasilla Sauce]]
 * [[Orange Pepper Shrimp]]
 * [[Spicy Chipotle Grilled Shrimp]]
+## Swordfish
+* [H-E-B Swordfish loin](https://www.heb.com/product-detail/h-e-b-wild-caught-fresh-swordfish-loin/373358)
+### Recipes
+* [[Grilled Swordfish]]
