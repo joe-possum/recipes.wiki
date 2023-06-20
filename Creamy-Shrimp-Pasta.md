@@ -5,7 +5,7 @@
 * 1 [white onion](Onion#White), (medium), finely chopped
 * 2 Tbsp unsalted butter
 * 1 [garlic](Garlic) clove, minced
-* 4 oz [sweet white wine](Wine#White%20Sweet), I used Chardonnay
+* 4 oz [sweet white wine](Wine#White-Sweet), I used Chardonnay
 * 16 oz whipping cream
 * &frac13; cup shredded parmesan cheese
 * &frac12; tsp salt, or to taste
