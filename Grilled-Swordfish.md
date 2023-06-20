@@ -7,7 +7,7 @@
 * ½ to 1 teaspoon sweet [Spanish paprika](Paprika)
 * ¾ tsp salt
 * ½ tsp freshly ground black pepper
-* 4 swordfish steaks, about 5 to 6 ounces each, from sustainable sources
+* 4 [swordfish](Seafood#Swordfish) steaks, about 5 to 6 ounces each, from sustainable sources
 * Crushed red pepper, optional
 
 ## Procedure
