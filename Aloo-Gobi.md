@@ -1,18 +1,18 @@
 ## Ingredients
 * 1 tablespoon of oil or ghee
-* 1 large cauliflower – broken into medium sized florets
-* 2 large potatoes – peeled, cubed and par-boiled
-* 1 large onion – roughly chopped
-* 3-inch piece ginger – crushed or finely minced
-* 4 garlic cloves – crushed or finely minced
+* 1 large [cauliflower](Cauliflower) – broken into medium sized florets
+* 2 large [potatoes](Potatoes) – peeled, cubed and par-boiled
+* 1 large [onion](Onion) – roughly chopped
+* 3-inch piece [ginger](Ginger) – crushed or finely minced
+* 4 garlic [cloves](Cloves) – crushed or finely minced
 * 3 chillies finely chopped
-* 1 tablespoon tomato puree
-* 1 teaspoon cumin seeds
-* 1 teaspoon crushed coriander seeds
-* 1 teaspoon turmeric
-* 1 teaspoon kashmiri chilli
-* 1 teaspoon coriander powder
-* 1 teaspoon garam masala
+* 1 tablespoon [tomato puree](Tomatoes#Paste)
+* 1 teaspoon [cumin seeds](Cumin#Seeds]
+* 1 teaspoon crushed [coriander seeds](Coriander#Seeds)
+* 1 teaspoon [turmeric]
+* 1 teaspoon [[Kashmiri chilli]]
+* 1 teaspoon [coriander powder](Coriander#Powder)
+* 1 teaspoon [[Garam Masala]]
 * 2 teaspoons dried fenugreek
 * 1 teaspoon salt
 ## Procedure
