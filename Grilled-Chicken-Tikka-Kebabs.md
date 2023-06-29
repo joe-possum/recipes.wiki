@@ -1,6 +1,6 @@
 * 20 oz [Greek yogurt](Yogurt#Greek)
 * 3 oz canola oil
-* 6 tbsp. ginger-garlic paste (substitute 3in ginger + 6 clove garlic)
+* 6 tbsp. ginger-garlic paste (substitute 3in [ginger](Ginger) + 6 clove [garlic](Garlic))
 * 4 tbsp. distilled [white vinegar](Vinegar#White)
 * 4 tbsp. Kashmiri chile powder
 * 4 tbsp. kosher salt
