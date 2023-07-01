@@ -15,6 +15,7 @@
 * [[Creamy Shrimp Pasta]]
 * [[Falafel]]
 * [[Herbed Grilled Corn on the Cob]]
+* [[Grilled Mushroom Kabobs]]
 * [[Kolokythokeftedes]]
 * [[Marinated Tuna Steak]]
 * [[Onion Pie]]
