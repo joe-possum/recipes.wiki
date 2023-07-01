@@ -9,6 +9,9 @@
 * [[Marinated Tuna Steak]]
 * [[Tuna Salad]]
 ## Shrimp
+* [H-E-B 16 oz Raw Wild Gulf Peeled & Deveined Shrimp, 50-70ct /lb](https://www.heb.com/product-detail/h-e-b-raw-wild-gulf-peeled-deveined-shrimp-50-70ct-lb/4725053)
+* [H-E-B Great 32 oz Catch Raw Peeled and Deveined Tail-Off Large Shrimp, 41-50ct /lb](https://www.heb.com/product-detail/great-catch-raw-peeled-and-deveined-tail-off-large-shrimp-41-50ct-lb/899288)
+### Recipes
 * [[Blackened Shrimp]]
 * [[Creamy Shrimp Pasta]]
 * [[Grilled Shrimp with Ancho Pasilla Sauce]]
