@@ -1,12 +1,12 @@
-* [[Grilled Mushroom Kabobs]]
+## Ingredients
 
-* 20 medium fresh mushrooms
-* 1/3 cup balsamic vinegar
-* 1/4 cup butter, cubed
-* 2 garlic cloves, minced
+* 20 medium [fresh mushrooms](Mushrooms#Fresh)
+* 1/3 cup [balsamic vinegar](Vinegar#Balsamic)
+* 1/4 cup [butter], cubed
+* 2 [garlic] cloves, minced
 * 1/2 teaspoon salt
-* 1/2 teaspoon pepper
-* Minced fresh parsley
+* 1/2 teaspoon [pepper]
+* Minced [fresh parsley](Parsley#Fresh)
 
 ## Procedure
 
