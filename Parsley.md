@@ -10,16 +10,16 @@
 
 ## Recipes
 * [[Chicken Ginger Noodle Soup]]
+* [[Chicken Pot Pie]]
+* [[Creamy Shrimp Pasta]]
 * [[Creamy Shrimp Pasta]]
 * [[Falafel]]
+* [[Herbed Grilled Corn on the Cob]]
 * [[Kolokythokeftedes]]
+* [[Marinated Tuna Steak]]
 * [[Onion Pie]]
 * [[Shrimp and Okra Gumbo]]
 * [[Spinach and Potatoes Andalucia]]
-
-* [[Chicken Pot Pie]]
-* [[Creamy Shrimp Pasta]]
-* [[Marinated Tuna Steak]]
 * [[Tahini Sauce]]
 * [[Tomatokeftedes]]
 * [[Tuna Salad]]
