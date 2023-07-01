@@ -3,3 +3,5 @@
 ### Recipes
 * [[Chicken Vindaloo]]
 * [[Grilled Chicken Tikka Kebabs]]
+* [[Grilled Mushroom Kabobs]]
+
