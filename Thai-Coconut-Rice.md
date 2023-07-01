@@ -23,3 +23,5 @@ Bring to boil and simmer covered 18 minutes.
 Uncover 5 minutes, while toasting almond slices.
 
 Garnish with almond slices.
+
+[ref: Food Network](https://www.food.com/recipe/thai-coconut-rice-63446)
