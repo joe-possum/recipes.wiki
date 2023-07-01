@@ -9,3 +9,4 @@
 * [[Spinach and Garlic Lentils]] 6 oz
 * [[Spinach and Potatoes Andalucia]] 6 oz
 * [[Thai Coconut Curry]] 4 oz
+* [[Thai Stir Fried Spinach With Garlic and Peanuts]] 16 oz
