@@ -16,6 +16,7 @@
 * [[Artichoke and Sun Dried Tomato Pasta]] red
 * [[Chicken Alfredo]] red
 * [[Thai Coconut Curry]] red, yellow, green
+* [[Thai Stir Fried Spinach With Garlic and Peanuts]] red
 * [[Vegetable Frittata]]
 
 ## Chipotle
