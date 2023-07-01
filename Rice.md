@@ -9,5 +9,6 @@
 * [[Mexican Rice]]
 ## Jasmine
 ### Recipes
+* [[Thai Coconut Rice]]
 * [[Jasmine Rice]]
 
