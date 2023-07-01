@@ -27,6 +27,10 @@
 * [[Ghurma Aloo]]
 * [[Rustic Potato Leek Soup]]
 
+## Crushed Red Pepper Flakes
+### Recipes
+* [[Thai Coconut Rice]]
+
 ## Guajillo
 * [H-E-B dried Guajillo](https://www.heb.com/product-detail/h-e-b-mi-tienda-dried-chile-guajillo-peppers/5682022)
 
