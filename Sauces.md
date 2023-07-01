@@ -1,3 +1,9 @@
+## Fish
+* [H-E-B](https://www.heb.com/search/?q=Fish%20Sauce)
+### Recipes
+* [[Thai Stir Fried Spinach With Garlic and Peanuts]]
+
 ## Stir Fry
+* [H-E-B Kikkoman Stir-Fry Sauce](https://www.heb.com/product-detail/kikkoman-preservative-free-stir-fry-sauce-11-4-oz/1370635)
 ### Recipes
 * [[Thai Stir Fried Spinach With Garlic and Peanuts]]
