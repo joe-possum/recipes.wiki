@@ -1,6 +1,6 @@
 ## Ingredients
 * 2x 5&frac13; oz [fettuccini pasta](Pasta#Fettuccini)
-* 2x 8 oz [large raw shrimp](Shrimp#Large), peeled and deveined (21-25 ct)
+* 2x 8 oz [large raw shrimp](Seafood#Shrimp), peeled and deveined (21-25 ct)
 * 1 Tbsp olive oil
 * 1 [white onion](Onion#White), (medium), finely chopped
 * 2 Tbsp unsalted butter
