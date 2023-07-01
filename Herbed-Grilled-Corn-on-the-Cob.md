@@ -3,7 +3,7 @@
 
 ## Ingredients
 * 4 [medium ears sweet corn](Corn#Fresh)
-* 4 tbsp [butter], softened
+* 4 tbsp [[butter]], softened
 * 1 tablespoons minced [fresh basil](Basil#Fresh)
 * 1 tablespoons minced [fresh parsley](Parsley#Fresh)
 * &frac14; teaspoon salt
