@@ -1,4 +1,4 @@
-*[HEB](https://www.heb.com/search/?q=Mushrooms)
+* [H-E-B](https://www.heb.com/search/?q=Mushrooms)
 ### Recipes
 * [[Catfish Fillets With Mushroom Sauce]]
 * [[Chicken Alfredo]]
