@@ -1,0 +1,3 @@
+## Oil
+### Recipes
+* [[Blackened Shrimp]]
