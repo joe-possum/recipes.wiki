@@ -44,6 +44,10 @@
 ### Recipes
 * [[Blackened Shrimp]]
 
+## Paprika
+### Recipes
+* [[Blackened Shrimp]]
+
 ## Pasillo
 * [H-E-B dried Pasillo](https://www.heb.com/product-detail/h-e-b-mi-tienda-dried-chile-pasilla-peppers/8180022)
 
