@@ -5,7 +5,7 @@
 * 7-&frac34; oz [Jasmine rice](Rice#Jasmine)
 * 14 oz can [coconut milk](Coconut#Milk)
 * &frac12; tsp salt
-* &frac12; tsp [crushed red pepper flakes](Peppers#Crushed%20Red%20Pepper%20Flakes)
+* &frac12; tsp [crushed red pepper flakes](Peppers#Crushed-Red-Pepper-Flakes)
 * &frac18; tsp [turmeric](Turmeric)
 * 1 tsp finely chopped [ginger](Ginger)
 * toasted sliced [almond](Nuts#Almond)
