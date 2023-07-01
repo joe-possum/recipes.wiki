@@ -1,4 +1,5 @@
 ## Meta 
+* 20 minutes passive prep
 * 25-30 minutes on grill
 
 ## Ingredients
