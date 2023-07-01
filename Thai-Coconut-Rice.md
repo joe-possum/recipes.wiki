@@ -8,7 +8,7 @@
 * &frac12; tsp [crushed red pepper flakes](Peppers#Crushed-Red-Pepper-Flakes)
 * &frac18; tsp [turmeric](Turmeric)
 * 1 tsp finely chopped [ginger](Ginger)
-* toasted sliced [almond](Nuts#Almond)
+* toasted sliced [almond](Nuts#Almonds)
 
 ## Procedure
 
