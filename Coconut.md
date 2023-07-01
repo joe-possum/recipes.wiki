@@ -1,7 +1,11 @@
 * [H-E-B Coconut](https://www.heb.com/search/?q=coconut) 
-* [H-E-B Coconut milk](https://www.heb.com/search/?q=coconut%20milk)
 
-### Coconut Cream vs Coconut Milk
+## Milk
+* [H-E-B Coconut milk](https://www.heb.com/search/?q=coconut%20milk)
+### Recipes
+* [[Thai Coconut Rice]]
+
+## Coconut Cream vs Coconut Milk
 
 Coconut Milk:
 * &frac14; coconut cream
