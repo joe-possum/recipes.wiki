@@ -2,3 +2,4 @@
 * [[Thai Coconut Rice]]
 * [[Thai Creamy Chickpea Curry]]
 * [[Thai Green Curry Chicken]]
+* [[Thai Stir Fried Spinach With Garlic and Peanuts]]
