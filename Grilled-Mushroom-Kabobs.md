@@ -1,3 +1,6 @@
+## Meta
+* 10-15 minute grill
+
 ## Ingredients
 
 * 20 medium [fresh mushrooms](Mushrooms#Fresh)
