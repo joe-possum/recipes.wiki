@@ -4,3 +4,4 @@
 * [[Chicken Alfredo]]
 * [[Chicken Pot Pie]]
 * [[Creamed Spinach and Mushrooms]]
+* [[Grilled Mushroom Kabobs]]
