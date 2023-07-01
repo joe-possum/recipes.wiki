@@ -7,7 +7,7 @@
 * 1 teaspoon [brown sugar](Sugar#Brown)
 * &frac12; teaspoon salt
 * &frac14; teaspoon [pepper](Pepper#Black)
-* 16 oz [shrimp](Shrimp) (uncooked, peeled)
+* 16 oz [shrimp](Seafood#Shrimp) (uncooked, peeled)
 * &frac12; tablespoon [olive oil](Olive#Oil)
 * 2 cloves [garlic](Garlic#Fresh) (minced)
 ### Optional garnish
