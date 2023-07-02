@@ -1,9 +1,9 @@
 * 16 oz H‑E‑B Select Ingredients Cornbread Stuffing
 * 6 oz H‑E‑B Dry Cured Post Oak Smoked Bacon
-* 2 yellow onions
+* 2 [yellow onions](Onion#Yellow)
 * 5 stems celery
-* 4 tsp fresh sage
-* 4 tsp fresh thyme
+* 4 tsp [fresh sage](Sage#Fresh)
+* 4 tsp [fresh thyme](Thyme#Fresh)
 * 6 oz chopped pecans
 * 2 cups chicken broth
 * 2 tbsp butter
