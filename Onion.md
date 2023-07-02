@@ -22,6 +22,7 @@
 ### Recipes
 * [[1406 Pork Tenderloin Chili]]
 * [[Chicken Vindaloo]]
+* [[Grilled Chicken]]
 * [[Spinach and Potatoes Andalucia]]
 
 ## Scallion
