@@ -9,7 +9,7 @@
 
 ### For Chicken
 * 1 (3-5-pound) [whole chicken](Poultry#Whole)
-* 1 tablespoon crushed [garlic]
+* 1 tablespoon crushed [garlic](Garlic#Fresh)
 * 1 teaspoon [onion powder](Onion#Powder)
 * Salt and freshly ground black pepper, to taste 
 * 1 medium [yellow onion](Onion#Yellow) quartered
