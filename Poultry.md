@@ -4,6 +4,7 @@
 * [[Brine for 6 lb chicken]]
 * [[Cider and Turmeric Poultry Brine]]
 * [[Chicken Stock]]
+* [[Grilled Chicken]]
 
 ### Breast
 * [[Chicken and Long Grain Rice]]
