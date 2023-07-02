@@ -3,19 +3,19 @@
 
 ## Ingredients
 ### For Brines
-1 cup brown sugar
-½ cup kosher sait
-16 cups watet
+* 1 cup [brown sugar](Sugar#Brown)
+* ½ cup kosher salt
+* 16 cups water
 
 ### For Chicken
-* 1 (3-5-pound) whole chicken
-* 1 tablespoon crushed garlic
-* 1 teaspoon onion powder
+* 1 (3-5-pound) [whole chicken](Poultry#Whole)
+* 1 tablespoon crushed [garlic]
+* 1 teaspoon [onion powder](Onion#Powder)
 * Salt and freshly ground black pepper, to taste 
-* 1 quartered medium yellow onion
-* 3 peeled whole garlic cloves
-* 1 quartered lemon
-* 4-5 fresh thyme sprigs
+* 1 medium [yellow onion](Onion#Yellow) quartered
+* 3 peeled whole [garlic] cloves
+* 1 quartered [lemon](Lemon#Fresh)
+* 4-5 fresh [thyme sprigs](Thyme#Fresh)
 
 ## Procedure
 Brine chicken overnight.
