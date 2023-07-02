@@ -1,5 +1,5 @@
 ## Meta
-* 3 hours grill
+* 3 hours grill 225&deg;F
 
 ## Ingredients
 ### For Brines
