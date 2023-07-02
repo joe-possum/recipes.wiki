@@ -9,6 +9,11 @@
 * [[Thai Coconut Curry]]
 * [[Thai Creamy Chickpea Curry]]
 
+## Powder
+* [H-E-B](https://www.heb.com/search/?q=Onion%20Powder)
+### Recipes
+* [[Grilled Chicken]]
+
 ## Red
 * [HEB](https://www.heb.com/product-detail/h-e-b-texas-roots-fresh-red-onions/2051110)
 ### Recipes
