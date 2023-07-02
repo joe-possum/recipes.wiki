@@ -13,7 +13,7 @@
 * 1 teaspoon [onion powder](Onion#Powder)
 * Salt and freshly ground black pepper, to taste 
 * 1 medium [yellow onion](Onion#Yellow) quartered
-* 3 peeled whole [garlic] cloves
+* 3 peeled whole [[garlic]] cloves
 * 1 quartered [lemon](Lemon#Fresh)
 * 4-5 fresh [thyme sprigs](Thyme#Fresh)
 
