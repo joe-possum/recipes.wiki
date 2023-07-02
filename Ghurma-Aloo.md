@@ -5,7 +5,7 @@
 * 1 small [red onion](Onion#Red), cut in half lengthwise and then into 1/2-inch cubes
 * 1 teaspoon ground [turmeric](Turmeric#Ground)
 * 2 teaspoons coarse kosher or sea salt
-* 1 teaspoon [cayenne](Peppers#Cayenne)
+* 1 teaspoon [cayenne](Peppers#Cayenne) (half is preferred my Monk)
 * 1 medium-size [tomato](Tomatoes), cored and cut into 1-inch cubes
 * 2 tablespoons finely chopped fresh cilantro leaves and tender stems
 
