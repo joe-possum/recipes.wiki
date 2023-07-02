@@ -17,4 +17,4 @@ Place the potatoes on the grate over the unlit side of the grill. Grill, covered
 
 Remove the potatoes from the grill and carefully unwrap. Make a slit in each potato and fluff the insides with a fork. Top with sour cream, chives and the remaining 1/4 teaspoon salt.
 
-[ref: https://www.eatingwell.com/recipe/278398/baked-potatoes-on-the-grill/]
+[ref: EatingWell](https://www.eatingwell.com/recipe/278398/baked-potatoes-on-the-grill/)
