@@ -3,13 +3,13 @@
 * 2x 8 oz [large raw shrimp](Seafood#Shrimp), peeled and deveined (21-25 ct)
 * 1 Tbsp olive oil
 * 1 [white onion](Onion#White), (medium), finely chopped
-* 2 Tbsp unsalted butter
+* 2 Tbsp [unsalted butter](Dairy#Butter)
 * 1 [garlic](Garlic) clove, minced
 * 4 oz [sweet white wine](Wine#White-Sweet), I used Chardonnay
 * 16 oz [whipping cream](Cream#Heavy)
-* &frac13; cup shredded parmesan cheese
+* &frac13; cup shredded [parmesan cheese](Cheese#Parmesan)
 * &frac12; tsp salt, or to taste
-* &frac14; tsp black pepper, or to taste
+* &frac14; tsp [black pepper](Pepper#Black), or to taste
 * &frac14; tsp [paprika](Paprika), or to taste
 * 1 Tbsp [fresh parsley](Parsley#Fresh), finely chopped, to garnish
 
