@@ -4,7 +4,7 @@
 * 1 large [white onion](Onion#White)
 * 1 cup [corn kernels](Corn)
 * 3 cloves [garlic](Garlic)
-* ¾ cup [crema agria](Cream#Agria)
+* ¾ cup [crema agria](Dairy#Cream-Agria)
 * ¾ cup shredded [Oaxaca cheese](Cheese#Oaxaca)
 * [corn tortillas](Tortillas#Corn)
 * 1 tsp salt
