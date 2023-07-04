@@ -2,32 +2,32 @@
 ### Meatballs:
 * 1 lb Ground Turkey
 * 2 eggs
-* 2 Tbsp Garlic Mince
-* 2 Tbsp whole milk
+* 2 Tbsp [[garlic]] mince
+* 2 Tbsp [whole milk](Dairy#Milk)
 * &frac14; cup Panko Bread Crumbs
 * &frac12; tsp of salt
-* 1 tsp black pepper
-* &frac12; tsp all spice
-* 1 tsp Worcestershire Sauce
-* 1 small white onion, finely diced
+* 1 tsp [black pepper](Pepper#Black)
+* &frac12; tsp [all spice](All%20Spice)
+* 1 tsp [Worcestershire Sauce](Sauces#Worcestershire)
+* 1 small [white onion](Onion#White), finely diced
 * [dried parsley](Parsley#Dried) for Garnish
 
 Gravy:
-* 4 Tbsp stick of butter
+* 4 Tbsp stick of [butter](Dairy#Butter)
 * 16 oz of [vegetable stock](Vegetable%20Stock)
-* 8 oz heavy whipping cream
-* 1 Tbsp Dijon Mustard
-* 1/2 tsp black pepper
-* 1 tsp dried dill
+* 8 oz [heavy cream](Dairy#Heavy)
+* 1 Tbsp [Dijon Mustard](Mustard#Djion)
+* 1/2 tsp [black pepper](Pepper#Black)
+* 1 tsp [dried dill](Dill#Weed)
 * pinch of flour and water, mixed to a paste
 
 Mashed Potatoes:
 * 4-5 [Yukon Gold](Potatoes#Yukon%20Gold) potatoes leads to about 3 servings or so
-* 2 Tbsp Sour Cream
-* 1 tsp garlic powder
-* 1/2 tsp black pepper
-* 1 tsp cumin
-* 1 tsp Dried Dill
+* 2 Tbsp [crema agria](Dairy#Crema-Agria]
+* 1 tsp [garlic powder](Garlic#Powder)
+* 1/2 tsp [black pepper](Pepper#Black)
+* 1 tsp [[cumin]]
+* 1 tsp [dried dill](Dill#Weed)
 
 ## Procedure
 
