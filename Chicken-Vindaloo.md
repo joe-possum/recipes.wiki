@@ -20,7 +20,7 @@
 ### Curry
 * 3 [yellow onions](Onion#Yellow) finely chopped
 * 2 tablespoon Oil
-* 1 teaspoon Black Mustard seeds
+* 1 teaspoon [Black Mustard seeds](Mustard#Black-Seeds)
 * 1/4 cup Jaggery
 * 1/2 cup Water
 
