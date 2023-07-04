@@ -12,12 +12,12 @@
 * 4 oz [heavy cream](Dairy#Heavy-Cream)
 * 8 oz [chicken stock](Chicken%20Stock)
 * 3 oz grated [cheddar](Cheese#Cheddar) 
-* 2 teaspoons dry mustard
+* 2 teaspoons [dry mustard](Mustard#Dry)
 * 1 teaspoon kosher salt
-* ¼ teaspoon black pepper
-* ⅛ teaspoon freshly grated nutmeg
-* ⅛ teaspoon cayenne pepper
-* 2 teaspoons Worcestershire sauce
+* ¼ teaspoon [black pepper](Pepper#Black)
+* ⅛ teaspoon freshly grated [nutmeg](Nutmeg)
+* ⅛ teaspoon [cayenne pepper](Peppers#Cayenne)
+* 2 teaspoons [Worcestershire sauce](Sauces#Worcestershire)
 
 ## Procedure
 ### Chicken
