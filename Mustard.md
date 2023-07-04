@@ -3,6 +3,10 @@
 
 ## Brown Seeds
 
+## Dijon
+* [H-E-B](https://www.heb.com/search/?q=dijon)
+### Recipes
+
 ## Dry
 ### Recipes
 * [[Chicken Vindaloo]]
