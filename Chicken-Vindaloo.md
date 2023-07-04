@@ -5,7 +5,7 @@
 * 1 tsp [paprika](Paprika)
 * 1 tsp [ground coriander](Coriander#Ground)
 * 1 tsp [turmeric](Turmeric)
-* 1 tsp [mustard powder](Mustard)
+* 1 tsp [mustard powder](Mustard#Dry)
 * ½ tsp [cumin](Cumin)
 * ½ tsp [cinnamon](Cinnamon)
 * 8-9 [cloves](Cloves)
