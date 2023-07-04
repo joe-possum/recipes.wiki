@@ -18,17 +18,17 @@
 Total: approximately 48 oz
 
 ### For the Sauce:
-* 4 oz Sweet Butter
+* 4 oz [sweet butter](Dairy#Sweet)
 * ½ cup All Purpose Flour
-* 1 large Onion cut into small dice
+* 1 large [[onion]] cut into small dice
 * 28 oz [chicken stock](Chicken%20Stock)
-* 6 oz cup Heavy Whipping Cream
+* 6 oz [heavy cream](Dairy#Heavy-Cream)
 
 Total: approximately 40 oz
 
 ### Prepare the Dish:
 * 1 sheet Puff Pastry Dough
-* 2 Egg Yolks, mixed with 1 tablespoon of Milk
+* 2 [[egg]] yolks, mixed with 1 tablespoon of Milk
 
 ## Procedure
 ### Make the Pie:
