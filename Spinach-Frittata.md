@@ -1,13 +1,13 @@
 ## Ingredients
 * 4 large [eggs](Eggs)
-* 1/2 cup [heavy cream](Dairy#Heavy-Cream)
+* 4 oz [heavy cream](Dairy#Heavy-Cream)
 * Salt
 * [black pepper](Pepper#Black)
 * 1 cup shredded [Swiss cheese](Cheese#Swiss)
 * 1 cup grape [tomatoes](Tomatoes#Grape), halved lengthwise
-* 2 tablespoons [salted butter](Dairy#Butter)
+* 1 oz [salted butter](Dairy#Butter)
 * 1 small [[onion]], finely chopped
-* 4 cups baby [spinach](Spinach)
+* 16 oz baby [spinach](Spinach)
 
 ## Procedure
 Preheat the oven to broil. In a medium bowl, whisk together the eggs, heavy cream, 1/2 teaspoon salt and 1/4 teaspoon pepper until smooth. Fold in the cheese and tomatoes and set aside.
