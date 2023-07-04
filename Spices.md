@@ -33,7 +33,7 @@
 * [[Thyme]] 12/'21 0.7 oz dried leaf
 * [[Tumeric]]
 
-=== Blends ===
+## Blends
 * [[Garam Masala]] 12/'21 8 oz
 * [[Mixed Spice]]
 * [[Lemon Pepper]] 12/'21 9 oz
