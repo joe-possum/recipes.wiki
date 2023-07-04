@@ -3,16 +3,16 @@
 
 ## Ingredients
 ### For the Pie:
-* 6 oz Bacon sliced
+* 6 oz [bacon](Pork#Bacon) sliced
 * 1 lb boneless and skinless [chicken breast](Poultry#Breast) cut into bite size
 * 6 ounces [mushrooms](Mushrooms) sliced
-* 1 tablespoons Fresh Sage chopped, ½ if dried
-* 1 tablespoons Fresh Thyme chopped, ½ if dried
-* ½ teaspoon Cayenne
+* 1 tablespoons [fresh sage](Sage#Fresh) chopped, ½ if dried
+* 1 tablespoons [fresh thyme](Thyme#Fresh) chopped, ½ if dried
+* ½ teaspoon [cayenne](Cayenne)
 * 1 cup [peas](Peas#Frozen) defrosted
 * 9 oz [carrot](Carrot) Pieces parboiled 90%
-* 2 tablespoons Garlic chopped
-* ¼ teaspoon Ground Nutmeg
+* 2 tablespoons [garlic](Garlic#Fresh) chopped
+* ¼ teaspoon [ground nutmeg](Nutmeg)
 * 2 tablespoons [fresh parsley](Parsley#Fresh) chopped
 
 Total: approximately 48 oz
