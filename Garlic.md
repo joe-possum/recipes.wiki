@@ -1,4 +1,6 @@
-=== Fresh ===
+## Fresh
+* [H-E-B](https://www.heb.com/product-detail/fresh-garlic-each/325168)
+### Recipes
 * [[Artichoke and Sun Dried Tomato Pasta]]
 * [[Blackened Shrimp]]
 * [[Chicken Saag]]
@@ -13,3 +15,7 @@
 * [[Sesame Chicken with Cashews]]
 * [[Swedish Meatballs (Turkey)]]
 * [[Thai Stir Fried Spinach With Garlic and Peanuts]]
+
+## Powder
+### Recipes
+* [[Swedish Meatballs (Turkey)]]
