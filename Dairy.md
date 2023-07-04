@@ -1,14 +1,19 @@
 ## Butter
+* [H-E-B Unsalted](https://www.heb.com/product-detail/central-market-european-style-unsalted-butter-4-ct/569524)
+* [H-E-B Salted](https://www.heb.com/product-detail/central-market-european-style-salted-butter-4-ct/569523)
 ### Recipes
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
 
 ## Heavy Cream
+* [HEB 16 oz](https://www.heb.com/product-detail/h-e-b-select-ingredients-heavy-whipping-cream-16-oz/314240)
+* [HEB 32 oz](https://www.heb.com/product-detail/h-e-b-select-ingredients-heavy-whipping-cream-32-oz/676456)
 ### Recipes
 * [[Eggnog]]
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
 
 
 ## Milk
+* [HEB Whole Milk](https://www.heb.com/product-detail/h-e-b-select-ingredients-whole-milk/314135)
 ### Recipes
 * [[Eggnog]]
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
