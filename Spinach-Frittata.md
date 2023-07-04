@@ -7,7 +7,7 @@
 * 1 cup grape [tomatoes](Tomatoes#Grape), halved lengthwise
 * 1 oz [salted butter](Dairy#Butter)
 * 1 small [[onion]], finely chopped
-* 16 oz baby [spinach](Spinach)
+* 6 oz baby [spinach](Spinach)
 
 ## Procedure
 Preheat the oven to broil. In a medium bowl, whisk together the eggs, heavy cream, 1/2 teaspoon salt and 1/4 teaspoon pepper until smooth. Fold in the cheese and tomatoes and set aside.
