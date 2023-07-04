@@ -8,6 +8,7 @@
 * [H-E-B Unsalted 16 oz](https://www.heb.com/product-detail/central-market-european-style-unsalted-butter-4-ct/569524)
 * [H-E-B Salted 16 oz](https://www.heb.com/product-detail/central-market-european-style-salted-butter-4-ct/569523)
 ### Recipes
+* [[Creamy Shrimp Pasta]]
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
 
 ## Heavy Cream
