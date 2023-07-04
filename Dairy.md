@@ -11,6 +11,7 @@
 ### Recipes
 * [[Creamy Shrimp Pasta]]
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
+* [[Spinach Frittata]]
 * [[Swedish Meatballs (Turkey)]]
 
 ## Heavy Cream
