@@ -28,6 +28,7 @@
 * [[1406 Pork Tenderloin Chili]]
 * [[Chicken Vindaloo]]
 * [[Grilled Chicken]]
+* [[Spinach Frittata]]
 * [[Spinach and Potatoes Andalucia]]
 
 ## Scallion
