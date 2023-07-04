@@ -1,3 +1,7 @@
+## Bacon
+### Recipes
+* [[Chicken Pot Pie]]
+
 ## Shoulder
 * [H-E-B](https://www.heb.com/search/?q=Pork%20Shoulder)
 
