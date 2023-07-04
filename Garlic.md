@@ -17,5 +17,6 @@
 * [[Thai Stir Fried Spinach With Garlic and Peanuts]]
 
 ## Powder
+* [H-E-B](https://www.heb.com/search/?q=Garlic%20Powder)
 ### Recipes
 * [[Swedish Meatballs (Turkey)]]
