@@ -13,7 +13,7 @@
 
 
 ## Milk
-* [HEB Whole Milk &grac12; gal](https://www.heb.com/product-detail/h-e-b-select-ingredients-whole-milk/314135)
+* [HEB Whole Milk &frac12; gal](https://www.heb.com/product-detail/h-e-b-select-ingredients-whole-milk/314135)
 ### Recipes
 * [[Eggnog]]
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
