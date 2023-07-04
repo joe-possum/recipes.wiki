@@ -9,7 +9,7 @@
 * 1 oz [butter](Dairy#Butter)
 * 1 oz [flour](Flour)
 * 16 oz [milk](Dairy#Milk)
-* 4 oz [heavy cream](Dairy#Heavy%20Cream)
+* 4 oz [heavy cream](Dairy#Heavy-Cream)
 * 8 oz [chicken stock](Chicken%20Stock)
 * 3 oz grated [cheddar](Cheese#Cheddar) 
 * 2 teaspoons dry mustard
@@ -23,7 +23,7 @@
 ### Chicken
 Chop chicken and season with salt and pepper.
 
-Saute for several minutes.  Add onion, saute additional 7 minutes.
+Sauté for several minutes.  Add onion, sauté additional 7 minutes.
 
 Reserve.
 
