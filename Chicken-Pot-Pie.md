@@ -27,7 +27,7 @@ Total: approximately 48 oz
 Total: approximately 40 oz
 
 ### Prepare the Dish:
-* 1 sheet Puff Pastry Dough
+* 1 sheet [Puff Pastry Dough](Pastry#Puff-pastry)
 * 2 [[eggs]] yolks, mixed with 1 tablespoon of Milk
 
 ## Procedure
