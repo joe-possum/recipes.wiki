@@ -4,6 +4,8 @@
 * [[Rotini with Spinach and Asiago Cheese]]
 
 ## Cheddar
+* [H-E-B](https://www.heb.com/search/?q=cheddar)
+### Recipes
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]] (grated)
 
 ## Feta
