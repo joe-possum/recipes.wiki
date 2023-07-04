@@ -19,6 +19,7 @@
 * [[Creamy Shrimp Pasta]]
 * [[Eggnog]]
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
+* [[Swedish Meatballs (Turkey)]] 8 oz
 
 
 ## Milk
