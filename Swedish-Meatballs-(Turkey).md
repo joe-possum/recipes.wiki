@@ -23,7 +23,7 @@ Gravy:
 
 Mashed Potatoes:
 * 4-5 [Yukon Gold](Potatoes#Yukon%20Gold) potatoes leads to about 3 servings or so
-* 2 Tbsp [crema agria](Dairy#Crema-Agria]
+* 2 Tbsp [crema agria](Dairy#Crema-Agria)
 * 1 tsp [garlic powder](Garlic#Powder)
 * 1/2 tsp [black pepper](Pepper#Black)
 * 1 tsp [[cumin]]
