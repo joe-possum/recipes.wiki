@@ -7,15 +7,15 @@
 * 4 cloves [garlic](Garlic)
 * 1 teaspoon [fresh ginger](Ginger).
 * 16 oz [fresh spinach](Spinach), chopped.
-* 1 tablespoon [Garam Masala]
+* 1 tablespoon [[Garam Masala]]
 * 1 teaspoon [cayenne pepper](Cayenne)
 * 1 teaspoon [turmeric](Turmeric)
 * 1/2 teaspoon [cumin](Cumin)
 * 1/2 teaspoon [cardamom](Cardamom)
 * 1/2 teaspoon [coriander](Coriander)
 * salt and pepper to taste.
-* 1/2 cup milk (or use heavy cream)
-* 1/2 cup plain yogurt
+* 4 oz cup [milk](Dairy#Milk)
+* 4 oz cup [plain yogurt](Dairy#Yogurt)
 
 ## Procedure
 
