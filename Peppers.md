@@ -26,6 +26,7 @@
 * [H-E-B ground Cayenne](https://www.heb.com/search/?q=cayenne%20pepper)
 ### Recipes
 * [[Ghurma Aloo]]
+* [[Mac and Cheddar Cheese with Chicken and Broccoli]]
 * [[Rustic Potato Leek Soup]]
 
 ## Crushed Red Pepper Flakes
