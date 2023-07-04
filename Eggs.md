@@ -1,4 +1,4 @@
 * [[Eggnog]]
 * [[Onion Pie]]
-* [[Spinach Frittata]]
+* [[Spinach Frittata]] 4
 * [[Vegetable Frittata]]
