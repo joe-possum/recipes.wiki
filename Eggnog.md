@@ -6,10 +6,10 @@
 * 20 oz [milk](Dairy#Milk)
 ### Character
 * 1 teaspoon vanilla extract
-* 1 cup [heavy cream](Dairy#Heavy%20Cream)
+* 1 cup [heavy cream](Dairy#Heavy-Cream)
 * &frac12; teaspoon vanilla extract
 * 4 oz [rum](Rum)
-* pinch ground nutmeg
+* pinch ground [[nutmeg]]
 
 ## Procedure
 Warm Milk to simmer in small saucepan.
