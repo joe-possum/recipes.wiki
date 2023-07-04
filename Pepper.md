@@ -3,6 +3,7 @@
 ### Recipes
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
 * [[Rosemary Citrus Cornish Hens]] Marinade
+* [[Spinach Frittata]]
 * [[Swedish Meatballs (Turkey)]]
 
 ## White
