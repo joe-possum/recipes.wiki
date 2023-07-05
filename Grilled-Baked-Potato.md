@@ -4,7 +4,7 @@
 * 4 [russet potatoes](Potatoes#Russet) (about 8 oz. each)
 * 1 tablespoon extra-virgin [olive oil](Olive#Oil)
 * ½ teaspoon [ground pepper](Pepper#Black)
-* ½ teaspoon [[garlic]] powder
+* ½ teaspoon [garlic powder](Garlic#Powder)
 * ½ teaspoon [paprika](Peppers#Paprika)
 * ½ teaspoon salt, divided
 * ¼ cup [crema agria](Drary#Crema-Agria)
