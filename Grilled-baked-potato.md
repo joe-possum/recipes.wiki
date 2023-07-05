@@ -8,7 +8,7 @@
 * ½ teaspoon [paprika](Peppers#Paprika)
 * ½ teaspoon salt, divided
 * ¼ cup [crema agria](Drary#Crema-Agria)
-* 2 tablespoons chopped fresh chives
+* 2 tablespoons chopped [fresh chives](Onion#Chives)
 
 ## Procedure
 Place each potato on a separate, double-layer piece of foil. Drizzle evenly with oil and turn to coat. Sprinkle the potatoes evenly with pepper, garlic powder, paprika and 1/4 teaspoon salt. Wrap them tightly with the foil.
