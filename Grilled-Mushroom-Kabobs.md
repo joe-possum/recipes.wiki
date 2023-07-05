@@ -5,7 +5,7 @@
 
 * 20 medium [fresh mushrooms](Mushrooms#Fresh)
 * 1/3 cup [balsamic vinegar](Vinegar#Balsamic)
-* 1/4 cup [[butter]], cubed
+* 1/4 cup [butter](Dairy#Butter), cubed
 * 2 [[garlic]] cloves, minced
 * 1/2 teaspoon salt
 * 1/2 teaspoon [[pepper]]
