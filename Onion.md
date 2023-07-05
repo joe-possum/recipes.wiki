@@ -10,6 +10,8 @@
 * [[Thai Creamy Chickpea Curry]]
 
 ## Chives
+### Recipes
+* [[Grilled Baked Potato]]
 
 ## Powder
 * [H-E-B](https://www.heb.com/search/?q=Onion%20Powder)
