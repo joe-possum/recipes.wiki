@@ -7,6 +7,7 @@
 * [[Chicken Vindaloo]]
 * [[Chile Verde]]
 * [[Creamy Shrimp Pasta]]
+* [[Grilled Baked Potato]]
 * [[Grilled Chicken]]
 * [[Grilled Chicken Tikka Kebabs]]
 * [[Grilled Mushroom Kabobs]]
