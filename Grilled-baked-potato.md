@@ -1,13 +1,13 @@
 ## Meta 
 * 90 minutes
 ## Ingredients
-* 4 russet potatoes (about 8 oz. each)
-* 1 tablespoon extra-virgin olive oil
-* ½ teaspoon ground pepper
-* ½ teaspoon garlic powder
-* ½ teaspoon paprika
+* 4 [russet potatoes](Potatoes#Russet) (about 8 oz. each)
+* 1 tablespoon extra-virgin [olive oil](Olive#Oil)
+* ½ teaspoon [ground pepper](Pepper#Black)
+* ½ teaspoon [[garlic]] powder
+* ½ teaspoon [paprika](Peppers#Paprika)
 * ½ teaspoon salt, divided
-* ¼ cup sour cream
+* ¼ cup [crema agria](Drary#Crema-Agria)
 * 2 tablespoons chopped fresh chives
 
 ## Procedure
