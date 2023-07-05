@@ -18,3 +18,7 @@ Place the potatoes on the grate over the unlit side of the grill. Grill, covered
 Remove the potatoes from the grill and carefully unwrap. Make a slit in each potato and fluff the insides with a fork. Top with sour cream, chives and the remaining 1/4 teaspoon salt.
 
 [ref: EatingWell](https://www.eatingwell.com/recipe/278398/baked-potatoes-on-the-grill/)
+
+## Notes:
+Original recipe was 90 minutes at 350&deg;F, 75 minutes at 225&deg;F and 15 minutes at 450&deg;F was fine.  Skin was not crisp, so would open for last 15 minutes.
+
