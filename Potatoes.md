@@ -12,7 +12,7 @@
 ### Recipes
 * [[Baked Potato with Broccoli and Cheddar]]
 * [[Ghurma Aloo]]
-* [[Grilled baked potato]]
+* [[Grilled Baked Potato]]
 
 ## Yukon Gold
 * [HEB](https://www.heb.com/product-detail/fresh-gold-potatoes-5-lb-bag/591301) 5 lb
