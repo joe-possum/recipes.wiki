@@ -1,4 +1,4 @@
 ## Oil
 ### Recipes
 * [[Blackened Shrimp]]
-* [[Grilled baked potato]]
+* [[Grilled Baked Potato]]
