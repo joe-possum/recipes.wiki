@@ -9,6 +9,8 @@
 * [[Thai Coconut Curry]]
 * [[Thai Creamy Chickpea Curry]]
 
+## Chives
+
 ## Powder
 * [H-E-B](https://www.heb.com/search/?q=Onion%20Powder)
 ### Recipes
