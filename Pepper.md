@@ -1,6 +1,7 @@
 ## Black
 * [H-E-B Whole Peppercorns by lb](https://www.heb.com/product-detail/southern-style-spices-whole-black-peppercorn-sold-by-the-pound/7996)
 ### Recipes
+* [[Grilled baked potato]]
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
 * [[Rosemary Citrus Cornish Hens]] Marinade
 * [[Spinach Frittata]]
