@@ -7,7 +7,7 @@
 * ½ teaspoon [garlic powder](Garlic#Powder)
 * ½ teaspoon [paprika](Peppers#Paprika)
 * ½ teaspoon salt, divided
-* ¼ cup [crema agria](Drary#Crema-Agria)
+* ¼ cup [crema agria](Dairy#Crema-Agria)
 * 2 tablespoons chopped [fresh chives](Onion#Chives)
 
 ## Procedure
