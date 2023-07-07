@@ -1,5 +1,5 @@
 ## Ingredients
-* 1 1/2 pounds [russet](Potatoes#Russet) or [Yukon Gold potatoes](Potatoes#Yukon%20Gold), peeled, cut into 1/2-inch cubes, and submerged in a bowl of cold water to prevent browning
+* 1 1/2 pounds [russet](Potatoes#Russet) or [Yukon Gold potatoes](Potatoes#Yukon-Gold), peeled, cut into 1/2-inch cubes, and submerged in a bowl of cold water to prevent browning
 * 2 tablespoons canola oil
 * 1 tablespoon [cumin seeds](Cumin#Seeds)
 * 1 small [red onion](Onion#Red), cut in half lengthwise and then into 1/2-inch cubes
