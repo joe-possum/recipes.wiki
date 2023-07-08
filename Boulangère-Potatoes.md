@@ -6,10 +6,10 @@
 * 1 lb [yellow onion](Onion#Yellow)
 * 2&frac12; lb [potatoes](Potatoes)
 * 2 tablespoon [rosemary](Rosemary)
-* 2 teaspoon salt
-* 1 teaspoon black pepper
+* 2 teaspoon [[salt]]
+* 1 teaspoon [black pepper](Pepper#Black)
 * 2 cups [chicken stock](Chicken%20Stock)
-* 2 tablespoon butter
+* 2 tablespoon [butter](Dairy#Butter)
 
 ## Procedure
 Finely slice onion
