@@ -1,4 +1,4 @@
-* [[Vegetable Stock]] <star> 2 stalks celery, coarsely chopped
+* [[Vegetable Stock]] Combine ingredients in Instant Pot.  Soup setting for 240 minutes.
 * [[Naan Bread]] <star> &frac16; oz honey
 * [[Tandoori Chicken Drumsticks]] <star> 3 lb. chicken drumsticks (about 10 pieces)
 * [[Mediterranean Grilled Eggplant]] <star> Kosher salt
@@ -48,7 +48,7 @@
 * [[Artichoke and Sun Dried Tomato Pasta]] Cook the pasta according to instructions on package and drain.
 * [[Chicken Vindaloo]] ### Spice Mix
 * [[Chicken Stock]] <star> chicken remains
-* [[Skillet Pita]] <star> 4 oz water
+* [[Skillet Pita]] <star> 1 tsp dry yeast
 * [[Grilled Swordfish]] <star> 6 to 12 garlic cloves, peeled
 * [[Spinach and Garlic Lentils]] <star> One 2-inch piece ginger, finely chopped
 * [[Daal]] ### Daal
