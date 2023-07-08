@@ -7,6 +7,7 @@
 * [[Snapper Veracruz]]
 ## Tuna
 * [H-E-B Frozen Ahi Tuna Steaks; 2x 6 oz](https://www.heb.com/product-detail/frozen-ahi-tuna-steaks-2-ct/1705130)
+* [H‑E‑B Premium White Meat Albacore Tuna in Water 12 oz](https://www.heb.com/product-detail/h-e-b-premium-white-meat-albacore-tuna-in-water/1214449)
 ### Recipes
 * [[Marinated Tuna Steak]]
 * [[Tuna Salad]]
