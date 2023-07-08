@@ -17,7 +17,7 @@
 ### Recipes
 * [[Blackened Shrimp]]
 * [[Creamy Shrimp Pasta]]
-* [[Grilled Shrimp with Ancho Pasilla Sauce]]
+* [[Grilled Shrimp with Ancho Pasilla Sauce]] 24 oz
 * [[Orange Pepper Shrimp]]
 * [[Spicy Chipotle Grilled Shrimp]]
 ## Swordfish
