@@ -3,6 +3,8 @@
 
 ## Ancho
 * [H-E-B dried Ancho](https://www.heb.com/product-detail/h-e-b-mi-tienda-dried-chile-ancho-peppers/5682023)
+### Recipes
+* [[Grilled Shrimp with Ancho Pasilla Sauce]]
 
 ## Arbol
 * [HEB](https://www.heb.com/search/?q=Chile%20De%20Arbol)
@@ -56,8 +58,10 @@
 * [[Blackened Shrimp]]
 * [[Grilled Baked Potato]]
 
-## Pasillo
-* [H-E-B dried Pasillo](https://www.heb.com/product-detail/h-e-b-mi-tienda-dried-chile-pasilla-peppers/8180022)
+## Pasilla
+* [H-E-B dried Pasilla](https://www.heb.com/product-detail/h-e-b-mi-tienda-dried-chile-pasilla-peppers/8180022)
+### Recipes
+* [[Grilled Shrimp with Ancho Pasilla Sauce]]
 
 ## Piquin
 * [H-E-B dried Piquin](https://www.heb.com/product-detail/h-e-b-mi-tienda-dried-chile-piquin-peppers/8180024)
