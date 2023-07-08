@@ -1,6 +1,6 @@
 ## ingredients
-* 2 tablespoons extra virgin olive oil
-* 1 tablespoon pork lard
+* 2 tablespoons extra virgin [olive oil](Olive#Oil)
+* 1 tablespoon [pork lard](Pork#Lard)
 * 2 [yellow onion](Onion#Yellow)
 * 2 teaspoons minced [[garlic]]
 * 2 ripe [tomatoes](Tomato) cored and cut into large one inch chunks (save any juice from cutting)
