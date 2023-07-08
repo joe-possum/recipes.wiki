@@ -1,12 +1,12 @@
-* 3 dried ancho chilies, seeds and stems removed 
-* 4 dried pasilla chilies, seeds and stems removed 
-* 3 H‑E‑B® White Peeled Garlic 
-* 1 1/2 cup(s) frozen orange juice 
-* 3 Tbsp 100% pure olive oil 
+* 3 [dried ancho chilies](Peppers#Ancho), seeds and stems removed 
+* 4 [dried pasilla chilies](Peppers#Pasilla), seeds and stems removed 
+* 3 [garlic] 
+* 12 oz [frozen orange juice](Orange#Juice) 
+* 3 Tbsp [olive oil](Olive#Oil) 
 * 1/2 Tsp salt 
-* 1/2 cup(s) water 
+* 4 oz water 
 * 10 bamboo skewers 
-* 1 1/2 Lb large shrimp, peeled and deveined
+* 24 oz [large shrimp](Seafood#Shrimp), peeled and deveined
 
 ## Instructions
 
