@@ -11,8 +11,8 @@
 * &frac12; tablespoon [olive oil](Olive#Oil)
 * 2 cloves [garlic](Garlic#Fresh) (minced)
 ### Optional garnish
-* cilantro (fresh, chopped)
-* lime wedges
+* [[cilantro]] (fresh, chopped)
+* [[lime]] wedges
 
 ## Procedure
 Combine the chili powder, paprika, cumin, oregano, garlic powder, brown sugar, salt, and pepper in a bowl. Dump the mixture over the shrimp and mix well. Set aside to marinate for 30 minutes.
