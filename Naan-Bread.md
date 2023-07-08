@@ -1,14 +1,12 @@
 ## Ingredients
 
-* &frac16; oz honey
+* &frac16; oz [[honey]]
 * 2 oz warm water
-* 1 tsp active dry yeast
-* 1 cup all-purpose flour
-* 2 oz plain yogurt
-* &frac14; teaspoon salt
-* &frac14; oz oil
-* some oil, for greasing the skillet
-* 1&frac12; tablespoons melted butter
+* 1 tsp active [dry yeast]
+* 1 cup all-purpose [[flour]]
+* 2 oz plain [[yogurt]]
+* &frac14; teaspoon [[salt]]
+* 1&frac12; tablespoons melted [[butter]]
 
 ## Procedure
 
