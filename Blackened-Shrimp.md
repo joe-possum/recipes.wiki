@@ -5,7 +5,7 @@
 * &frac12; teaspoon [oregano](Oregano#Dried) (dried)
 * &frac12; teaspoon [garlic powder](Garlic#Powder)
 * 1 teaspoon [brown sugar](Sugar#Brown)
-* &frac12; teaspoon salt
+* &frac12; teaspoon [[salt]]
 * &frac14; teaspoon [pepper](Pepper#Black)
 * 16 oz [shrimp](Seafood#Shrimp) (uncooked, peeled)
 * &frac12; tablespoon [olive oil](Olive#Oil)
