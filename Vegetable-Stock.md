@@ -1,15 +1,15 @@
 ## Ingredients
-* 2 stalks celery, coarsely chopped
-* 1 medium potato, cut into large chunks
-* 1 medium carrot, coarsely chopped
-* 1 medium onion, coarsely chopped
-* 4 ounces mushrooms, halved, optional
-* 3 to 4 cloves garlic, crushed
+* 2 stalks [[celery]], coarsely chopped
+* 1 medium [[potato]], cut into large chunks
+* 1 medium [[carrot]] coarsely chopped
+* 1 medium [[onion]], coarsely chopped
+* 4 ounces [[mushrooms]], halved, optional
+* 3 to 4 cloves [[garlic]], crushed
 * 8 cups water
-* 1 tablespoon soy sauce
-* 3 large bay leaves
-* 1 dash salt
-* 1 dash pepper
+* 1 tablespoon [soy sauce](Sauces#Soy)
+* 3 large [bay leaves](Bay)
+* 1 dash [[salt]]
+* 1 dash [pepper](Pepper#Black)
 
 ## Procedure
 Combine ingredients in Instant Pot.  Soup setting for 240 minutes.
