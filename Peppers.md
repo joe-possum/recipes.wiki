@@ -84,3 +84,5 @@
 
 ## Thai
 * [H-E-B Frieda's Thai Peppers (4 oz)](https://www.heb.com/product-detail/frieda-s-thai-peppers-4-oz/2121736)
+### Recipes
+* [[Aloo Gobi]]
