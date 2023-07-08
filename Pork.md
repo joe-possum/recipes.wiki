@@ -1,9 +1,15 @@
 ## Bacon
 ### Recipes
+* [[Bacon Wrapped Lil' Smokies]]
 * [[Chicken Pot Pie]]
 
 ## Shoulder
 * [H-E-B](https://www.heb.com/search/?q=Pork%20Shoulder)
+
+## Smokies
+* [H-E-B](https://www.heb.com/search/?q=smokies)
+### Recipes
+* [[Bacon Wrapped Lil' Smokies]]
 
 ## Tenderloin
 * [H-E-B](https://www.heb.com/product-detail/h-e-b-natural-pork-tenderloin/960257)
