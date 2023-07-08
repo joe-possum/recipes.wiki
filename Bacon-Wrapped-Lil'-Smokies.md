@@ -1,4 +1,4 @@
-## Info
+## Meta
 * 30m @ 400&deg;F
 
 ## Ingredients
