@@ -4,7 +4,7 @@
 * 1 large [onion](Onion) – roughly chopped
 * 3-inch piece [ginger](Ginger) – crushed or finely minced
 * 4 garlic [cloves](Cloves) – crushed or finely minced
-* 3 [chillies](Peppers#Thai) finely chopped
+* 3 [thai chillies](Peppers#Thai) finely chopped
 * 1 tablespoon [tomato puree](Tomatoes#Paste)
 * 1 teaspoon [cumin seeds](Cumin#Seed)
 * 1 teaspoon crushed [coriander seeds](Coriander#Seeds)
