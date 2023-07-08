@@ -7,5 +7,6 @@
 * [toothpicks](Hardware#Toothpicks)
 
 ## Procedure
-* Slice bacon in 3rds
-* Wrap Smokies in bacon, secured with toothpick
+Slice bacon in 3rds
+
+Wrap Smokies in bacon, secured with toothpick
