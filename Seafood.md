@@ -6,7 +6,8 @@
 ## Red Snapper
 * [[Snapper Veracruz]]
 ## Tuna
-*[[H-E-B Frozen Ahi Tuna Steaks; 2x 6 oz](https://www.heb.com/product-detail/frozen-ahi-tuna-steaks-2-ct/1705130)
+* [H-E-B Frozen Ahi Tuna Steaks; 2x 6 oz](https://www.heb.com/product-detail/frozen-ahi-tuna-steaks-2-ct/1705130)
+### Recipes
 * [[Marinated Tuna Steak]]
 * [[Tuna Salad]]
 ## Shrimp
