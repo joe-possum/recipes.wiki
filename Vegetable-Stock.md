@@ -1,7 +1,7 @@
 ## Ingredients
 * 2 stalks [[celery]], coarsely chopped
-* 1 medium [[potato]], cut into large chunks
-* 1 medium [[carrot]] coarsely chopped
+* 1 medium [[potatoes]], cut into large chunks
+* 1 medium [[carrots]] coarsely chopped
 * 1 medium [[onion]], coarsely chopped
 * 4 ounces [[mushrooms]], halved, optional
 * 3 to 4 cloves [[garlic]], crushed
