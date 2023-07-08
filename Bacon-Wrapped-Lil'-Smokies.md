@@ -2,9 +2,9 @@
 * 30m @ 400&deg;F
 
 ## Ingredients
-* Bacon
-* Lit'l Smokies
-* Toothpicks
+* [bacon](Pork#Bacon)
+* [Lit'l Smokies](Pork#Smokies)
+* [toothpicks](Hardware#Toothpicks)
 
 ## Procedure
 * Slice bacon in 3rds
