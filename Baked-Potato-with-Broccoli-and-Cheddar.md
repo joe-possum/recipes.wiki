@@ -2,15 +2,16 @@
 * Preheat oven 450&deg;F
 ## Ingredients
 * 2 medium [russet potatoes](Potatoes#Russet) (about 3 pounds 12 ounces)
-* 1 tablespoon olive oil
-* Kosher salt and freshly ground black pepper
-* &frac12; head broccoli (about 8 oz), cut into small florets
+* 1 tablespoon [olive oil](Olive#Oil)
+* [Kosher salt](Salt#Kosher)
+* freshly ground [black pepper](Pepper#Black)
+* &frac12; head [[broccoli]] (about 8 oz), cut into small florets
 ### Sauce (double)
-* 4 strips thick-cut bacon, cut into 1/4-inch pieces
-* 2 tablespoons unsalted butter
-* 3 tablespoons all-purpose flour
-* 1 &frac12; cups whole milk
-* 8 ounces mild Cheddar, shredded (about 2 cups)
+* 4 strips thick-cut [bacon](Pork#Bacon), cut into 1/4-inch pieces
+* 2 tablespoons unsalted [butter](Dairy#Butter)
+* 3 tablespoons all-purpose [flour](Wheat#Flour)
+* 12 oz [whole milk](Dairy#Milk)
+* 8 oz [mild Cheddar](Cheese#Cheddar), shredded (about 2 cups)
 
 ## Procedure
 Pour 1 cup of water in the bottom of a 6-quart Instant Pot® and add a trivet. Place the potatoes on top of the trivet. Set the pot to pressure cook on high for 20 minutes.  
