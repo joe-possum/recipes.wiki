@@ -2,9 +2,9 @@
 
 * &frac16; oz [[honey]]
 * 2 oz warm water
-* 1 tsp active [dry yeast]
-* 1 cup all-purpose [[flour]]
-* 2 oz plain [[yogurt]]
+* 1 tsp active [dry yeast](Yeast#Dry)
+* 1 cup all-purpose [flour](Wheat#Flour)
+* 2 oz plain [yogurt](Dairy#Yogurt)
 * &frac14; teaspoon [[salt]]
 * 1&frac12; tablespoons melted [[butter]]
 
