@@ -1,13 +1,13 @@
 ## ingredients
 * 2 tablespoons extra virgin olive oil
-* 1 tablespoon bacon fat (use lard if you don’t have bacon fat, but we don’t recommend using vegetable shortening since it won’t add much flavor to this dish)
-* 1 cup diced onion
-* 2 teaspoons minced garlic
-* 2 cups fresh tomatoes cored and cut into large one inch chunks (save any juice from cutting)
+* 1 tablespoon pork lard
+* 2 [yellow onion](Onion#Yellow)
+* 2 teaspoons minced [[garlic]]
+* 2 ripe [tomatoes](Tomato) cored and cut into large one inch chunks (save any juice from cutting)
 * 12 oz [vegetable stock](Vegetable%20Stock)
 * 1 cup [long-grain white rice](Rice#Long%20Grain)
-* ¼ teaspoon salt
-* ¼ teaspoon freshly ground black pepper
+* ¼ teaspoon [[salt]]
+* ¼ teaspoon freshly ground [black pepper](Pepper#Black)
 
 ## Procedure
 In a medium pot with a tight-fitting lid, melt bacon fat in the oil over medium high.
