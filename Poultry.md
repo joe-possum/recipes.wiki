@@ -22,7 +22,7 @@
 * [[Chicken Saag]]
 * [[Chicken Vindaloo]]
 
-### Drumstick / Wing
+### Drumstick
 * [[Tandoori Chicken Drumsticks]]
 
 ### Ground Turkey
