@@ -6,7 +6,7 @@
 * 1 cup all-purpose [flour](Wheat#Flour)
 * 2 oz plain [yogurt](Dairy#Yogurt)
 * &frac14; teaspoon [[salt]]
-* 1&frac12; tablespoons melted [[butter]]
+* 1&frac12; tablespoons melted [butter](Dairy#Butter)
 
 ## Procedure
 
