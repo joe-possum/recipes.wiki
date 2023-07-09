@@ -8,7 +8,7 @@
 * 1 1/2 cups [cremini mushrooms](Mushrooms#Cremini), sliced
 * 1 medium [white onion](Onion#White), finely chopped
 * 3 cloves [[garlic]], minced
-* 2 tablespoons [flour](Wheat#Flour))
+* 2 tablespoons [flour](Wheat#Flour)
 * 1 teaspoon [dried thyme](Thyme#Dried)
 * 1/2 teaspoon [[salt]]
 * 1/8 teaspoon [white pepper](Pepper#White)
