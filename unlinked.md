@@ -1,7 +1,3 @@
-* [[Naan Bread]] <star> &frac16; oz honey
-* [[Tandoori Chicken Drumsticks]] <star> 3 lb. chicken drumsticks (about 10 pieces)
-* [[Catfish Fillets With Mushroom Sauce]] <star> 2 tablespoons butter
-* [[Mediterranean Grilled Eggplant]] <star> Kosher salt
 * [[Texas Chili]] <star> 5 ancho peppers
 * [[Chicken Pot Pie]] <star> ½ cup All Purpose Flour
 * [[Thai Coconut Rice]] <star> &frac12; tsp salt
@@ -35,7 +31,6 @@
 * [[Guajillo Chile Salsa]] <star> 4 cloves of garlic
 * [[Falafel]] <star> ½ tsp baking soda
 * [[Grilled Mushroom Kabobs]] <star> 1/2 teaspoon salt
-* [[Grilled Onion Blossom]] <star> 1 tsp brown sugar
 * [[Kolokythokeftedes]] <star> 3/4 cup flour
 * [[Tahini Sauce]] <star> 1-2 garlic cloves
 * [[Herbed Grilled Corn on the Cob]] <star> &frac14; teaspoon salt
