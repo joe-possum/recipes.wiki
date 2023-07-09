@@ -1,17 +1,17 @@
 ## Ingredients
-* 3 lb. chicken drumsticks (about 10 pieces)
-* 1 teaspoon salt
-* ½ teaspoon ground black pepper
-* 1 teaspoon garlic powder
-* 1 teaspoon ginger root powder
-* 1 teaspoon ground turmeric
-* 1 teaspoon ground cumin
-* 1 teaspoon garam masala
-* 1 teaspoon paprika (for colouring)
-* 1 tablespoon olive oil
-* 3 tablespoons lemon juice (from 1 freshly squeezed lemon)
-* 1 cup plain Greek yogurt
-* 1 teaspoon fresh cilantro, finely chopped (for garnish)
+* 3 lb. [chicken drumsticks](Poultry#Drumstick) (about 10 pieces)
+* 1 teaspoon [[salt]]
+* ½ teaspoon ground [black pepper](Pepper#Black)
+* 1 teaspoon [garlic powder](Garlic#Powder)
+* 1 teaspoon [ginger root powder](Ginger#Powder)
+* 1 teaspoon ground [[turmeric]]
+* 1 teaspoon ground [[cumin]]
+* 1 teaspoon [[Garam Masala]]
+* 1 teaspoon [paprika](Peppers#Paprika) (for coloring)
+* 1 tablespoon [olive oil](Olive#Oil)
+* 3 tablespoons [lemon juice](Lemon#Juice) (from 1 freshly squeezed lemon)
+* 1 cup plain [Greek yogurt](Dairy#Yogurt)
+* 1 teaspoon [fresh cilantro](Cilantro#Fresh), finely chopped (for garnish)
 
 ## Procedure
 Use a paper towel to pat dry the chicken drumsticks completely before adding seasoning. Score each drumstick with a knife to make 2-3 shallow cuts, about ¼-inch deep. This helps the chicken soak in all the flavors.
