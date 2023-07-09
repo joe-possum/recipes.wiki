@@ -1,9 +1,9 @@
 ## Ingredients
 * 1 globe [eggplant](Eggplant), sliced into ½-inch rounds
-* Kosher salt
-* extra virgin olive oil
-* 2 garlic cloves, minced
-* 1 lemon, juice of
+* [kosher salt](Salt#Kosher)
+* extra virgin [olive oil](Olive#Oil)
+* 2 [[garlic]] cloves, minced
+* 2 Tbsp [lemon juice](Lemon#Juice)
 * 1 [jalapeño](Peppers#Jalapeño), finely chopped, remove ribs and seeds if you need it to be more mild
 * 1 to 2 teaspoons [sumac](Sumac)
 *  whipped feta (make [this recipe](https://www.themediterraneandish.com/creamy-whipped-feta-dip/)), optional, omit nuts
