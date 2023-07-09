@@ -4,18 +4,18 @@
 
 ## Ingredients
 *  2 lb [catfish fillet](Seafood#Catfish)
-* 2 tablespoons butter
+* 2 tablespoons [butter](Dairy#Butter)
 * 1 1/2 cups [cremini mushrooms](Mushrooms#Cremini), sliced
 * 1 medium [white onion](Onion#White), finely chopped
-* 3 cloves garlic, minced
-* 2 tablespoons flour
+* 3 cloves [[garlic]], minced
+* 2 tablespoons [flour](Wheat#Flour))
 * 1 teaspoon [dried thyme](Thyme#Dried)
-* 1/2 teaspoon salt
+* 1/2 teaspoon [[salt]]
 * 1/8 teaspoon [white pepper](Pepper#White)
-* 8 oz milk
+* 8 oz [milk](Dairy#Milk)
 * 4 oz [crema agria](Dairy#Crema-Agria)
-* 2 tablespoons lemon juice
-* 1 teaspoon lemon zest, grated
+* 2 tablespoons [lemon juice](Lemon#Juice)
+* 1 teaspoon [lemon zest](Lemon#Zest), grated
 
 ## Procedure
 Sauté onions, mushrooms and garlic.  ~10 minutes.
