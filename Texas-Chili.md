@@ -1,20 +1,20 @@
 ## Ingredients
-* 5 ancho peppers
-* 5 guajillo peppers
-* 3 pasilla peppers
-* 3 arbol peppers
-* 2.5 pounds pork tenderloin cut into bite-sized cubes
-* 2 teaspoons cumin
-* Salt and pepper to taste
-* 2 tablespoons olive oil
-* 2 onion chopped
-* 5 jalapeno peppers chopped
-* 5 serrano peppers chopped (optional for extra heat – use extra jalapenos for milder)
-* 4 cloves garlic chopped
-* Pecan Porter
-* 2 tablespoons masa harina corn flour, for thickening, if desired
-* 1 tablespoon brown sugar
-* 1 tablespoon Worcestershire
+* 5 [ancho peppers](Peppers#Ancho)
+* 5 [guajillo peppers](Peppers#Guajillo)
+* 3 [pasilla peppers](Peppers#Pasilla)
+* 3 [arbol peppers](Peppers#Arbol)
+* 2.5 pounds [pork tenderloin](Pork#Tenderloin) cut into bite-sized cubes
+* 2 teaspoons [[cumin]]
+* [[Salt]] and [pepper](Pepper#Black) to taste
+* 2 tablespoons [olive oil](Olive#Oil)
+* 2 [[onion]] chopped
+* 5 [jalapeño peppers](Peppers#Jalapeño) chopped
+* 5 [serrano peppers](Peppers#Serrano) chopped (optional for extra heat – use extra jalapenos for milder)
+* 4 cloves [[garlic]] chopped
+* [Pecan Porter](Beer#Porter)
+* 2 tablespoons masa harina [corn flour](Corn#Flour), for thickening, if desired
+* 1 tablespoon [brown sugar](Sugar#Brown)
+* 1 tablespoon [Worcestershire sauce](Sauces#Worcestershire)
 
 ### For serving
 Chopped onion, spicy chili flakes, freshly chopped cilantro, lime wedges, crema or sour cream, Fritos or tortilla chips, whatever else you desire
