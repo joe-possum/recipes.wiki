@@ -3,12 +3,12 @@
 * 45 minute grill
 ## Ingredients
 ### Brine
-* 1 tsp brown sugar
-* 1 tsp. salt
-* &frac12; tsp. dill weed
-* &frac12; tsp. dill seed
+* 1 tsp [brown sugar](Sugar#Brown)
+* 1 tsp. [[salt]]
+* &frac12; tsp. [dill weed](Dill#Weed)
+* &frac12; tsp. [dill seed](Dill#Weed)
 * 2 oz water
-* 4 oz white vinegar
+* 4 oz [white vinegar](Vinegar#White)
 
 ## Procedure
 ### Brine
