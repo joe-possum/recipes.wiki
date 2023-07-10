@@ -17,7 +17,12 @@
 * 1 tablespoon [Worcestershire sauce](Sauces#Worcestershire)
 
 ### For serving
-Chopped onion, spicy chili flakes, freshly chopped cilantro, lime wedges, crema or sour cream, Fritos or tortilla chips, whatever else you desire
+* Chopped [[onion]]
+* spicy [chili flakes](Peppers#Flakes)
+* freshly chopped [cilantro](Cilantro#Fresh)
+* [[lime]] wedges
+* [crema agria](Dairy#Crema-Agria)
+Fritos or tortilla chips, whatever else you desire
 
 ## Instructions
 
