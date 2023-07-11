@@ -19,7 +19,7 @@ Total: approximately 48 oz
 
 ### For the Sauce:
 * 4 oz [sweet butter](Dairy#Sweet)
-* ½ cup All Purpose Flour
+* ½ cup [All Purpose Flour](Wheat#Flour)
 * 1 large [[onion]] cut into small dice
 * 28 oz [chicken stock](Chicken%20Stock)
 * 6 oz [heavy cream](Dairy#Heavy-Cream)
