@@ -1,16 +1,16 @@
 ## Ingredients
-* 2 pounds carrots
-* 3 tablespoons olive oil
-* 1/2 teaspoon salt
-* 1/2 teaspoon ground coriander
-* 1/2 teaspoon ground cumin
-* 1/2 teaspoon pepper
-* 1/4 teaspoon chili powder
-* 1/4 teaspoon paprika
-* 1/8 teaspoon ground ginger
-* 1/8 teaspoon ground cinnamon
-* Dash ground cloves
-* Dash cayenne pepper
+* 2 lb [[carrots]]
+* 3 tablespoons [olive oil](Olive#Oil)
+* 1/2 teaspoon [[salt]]
+* 1/2 teaspoon ground [[coriander]]
+* 1/2 teaspoon ground [[cumin]]
+* 1/2 teaspoon [pepper](Pepper#Black)
+* 1/4 teaspoon [chili powder](Peppers#Chili-Powder)
+* 1/4 teaspoon [paprika](Peppers#Paprika)
+* 1/8 teaspoon [ground ginger](Ginger#Powder)
+* 1/8 teaspoon [ground cinnamon](Cinnamon#Ground)
+* Dash ground [[cloves]]
+* Dash [cayenne pepper](Peppers#Cayenne)
 
 ## Procedure
 
