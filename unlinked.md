@@ -1,6 +1,3 @@
-* [[Chicken Pot Pie]] <star> ½ cup All Purpose Flour
-* [[Thai Coconut Rice]] <star> &frac12; tsp salt
-* [[Spinach and Potatoes Andalucia]] <star> 2 tbsp extra virgin olive oil 30 ml
 * [[Oven Roasted Spiced Carrots]] <star> 2 pounds carrots
 * [[Chicken Ginger Noodle Soup]] <star> 2 teaspoons pepper
 * [[Chile De Arbol Salsa]] <star> 1 red onion
