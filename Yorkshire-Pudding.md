@@ -3,10 +3,10 @@
 * 20 minutes
 
 ## Ingredients
-* 2 eggs
-* &frac12; cup flour
-* &frac12; cup milk
-* pinch salt
+* 2 [[eggs]]
+* &frac12; cup [flour](Wheat#Flour)
+* &frac12; cup [milk](Dairy#Milk)
+* pinch [[salt]]
 
 ## Procedure
 Blend eggs, milk, flour and salt.  Allow mixture to rest 30m to 24h.
