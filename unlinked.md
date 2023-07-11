@@ -1,7 +1,3 @@
-* [[Cavolfiore Colla Balsamella]] <star> 1 medium head cauliflower
-* [[Grilled Baked Potato]] <star> ½ teaspoon salt, divided
-* [[Yorkshire Pudding]] <star> 2 eggs
-* [[Swedish Meatballs (Turkey)]] <star> 2 eggs
 * [[Spinach Frittata]] <star> Salt
 * [[Béchamel sauce]] <star> 2 1/2 cups whole milk
 * [[Ghurma Aloo]] <star> 2 tablespoons canola oil
