@@ -1,5 +1,3 @@
-* [[Spinach Frittata]] <star> Salt
-* [[Béchamel sauce]] <star> 2 1/2 cups whole milk
 * [[Ghurma Aloo]] <star> 2 tablespoons canola oil
 * [[Rajas con Queso]] <star> 1 tsp salt
 * [[Shakshuka]] <star> Pinch red pepper flakes optional
