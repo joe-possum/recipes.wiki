@@ -1,4 +1,3 @@
-* [[Texas Chili]] <star> 5 ancho peppers
 * [[Chicken Pot Pie]] <star> ½ cup All Purpose Flour
 * [[Thai Coconut Rice]] <star> &frac12; tsp salt
 * [[Spinach and Potatoes Andalucia]] <star> 2 tbsp extra virgin olive oil 30 ml
@@ -17,7 +16,6 @@
 * [[Yorkshire Pudding]] <star> 2 eggs
 * [[Swedish Meatballs (Turkey)]] <star> 2 eggs
 * [[Spinach Frittata]] <star> Salt
-* [[Onion Pie]] <star> 2 tablespoons canola oil
 * [[Béchamel sauce]] <star> 2 1/2 cups whole milk
 * [[Ghurma Aloo]] <star> 2 tablespoons canola oil
 * [[Rajas con Queso]] <star> 1 tsp salt
