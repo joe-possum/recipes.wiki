@@ -7,8 +7,8 @@ Recommend serving with [pita](Pita)
 * 1 teaspoon [ground coriander](Coriander#Ground)
 * 1 teaspoon [sweet paprika](Paprika#Spanish)
 * ½ teaspoon [ground cumin](Cumin#Ground)
-* Pinch red pepper flakes optional
-* Salt and pepper
+* Pinch [red pepper flakes](Peppers#Crush) optional
+* [[Salt]] and [pepper](Pepper#Black)
 * 6 medium [tomatoes](Tomatoes), chopped (about 6 cups chopped tomatoes)
 * ½ cup [tomato sauce](Tomatoes#Sauce)
 * 6 large [eggs](Eggs)
