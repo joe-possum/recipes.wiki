@@ -1,9 +1,9 @@
 ## Ingredients
-* 1 red onion
-* &frac12; weight of onion of dried arbol chilies
-* 1 clove garlic / oz onion
-* lime juice
-* 1 tsp salt
+* 1 [red onion](Onion#Red)
+* &frac12; weight of onion of [dried arbol chilies](Peppers#Arbol)
+* 1 clove [[garlic]] / oz onion
+* [lime juice](Lime#Juice)
+* 1 tsp [[salt]]
 
 ## Instructions
 * Remove seeds and stems from chilies.
