@@ -1,13 +1,12 @@
 ## Ingredients
 * 1 1/2 pounds [russet](Potatoes#Russet) or [Yukon Gold potatoes](Potatoes#Yukon-Gold), peeled, cut into 1/2-inch cubes, and submerged in a bowl of cold water to prevent browning
-* 2 tablespoons canola oil
 * 1 tablespoon [cumin seeds](Cumin#Seeds)
 * 1 small [red onion](Onion#Red), cut in half lengthwise and then into 1/2-inch cubes
 * 1 teaspoon ground [turmeric](Turmeric#Ground)
-* 2 teaspoons coarse kosher or sea salt
+* 2 teaspoons coarse [kosher salt](Salt#Kosher)
 * 1 teaspoon [cayenne](Peppers#Cayenne) (half is preferred by Monk)
 * 1 medium-size [tomato](Tomatoes), cored and cut into 1-inch cubes
-* 2 tablespoons finely chopped fresh cilantro leaves and tender stems
+* 2 tablespoons finely chopped fresh [[cilantro]] leaves and tender stems
 
 ## Procedure
 Drain the potatoes and pat them dry.
