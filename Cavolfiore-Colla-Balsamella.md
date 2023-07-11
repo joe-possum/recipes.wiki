@@ -1,9 +1,9 @@
 ## Ingredients
-* 1 medium head cauliflower
-* 2 tablespoons unsalted butter, melted
-* Kosher salt, to taste
-* Freshly ground black pepper, to taste
-* 2 tablespoons grated Parmigiano-Reggiano cheese
+* 1 medium head [[cauliflower]]
+* 2 tablespoons [unsalted butter](Dairy#Butter), melted
+* [Kosher salt](Salt#Kosher), to taste
+* Freshly ground [black pepper](Pepper#Black), to taste
+* 2 tablespoons grated [Parmigiano-Reggiano cheese](Cheese#Parmigiano-Reggiano)
 * [[Béchamel sauce]], to taste
 
 ## Procedure
