@@ -1,13 +1,13 @@
 ## Ingredients
 * 3 medium [carrots](Carrots)
-* 2 tablespoons roughly chopped fresh cilantro
-* 1 1/2 tablespoons extra-virgin olive oil
-* 2 teaspoons honey
-* Kosher salt
-* Juice of 1 lime
+* 2 tablespoons roughly chopped fresh [[cilantro]]
+* 1 1/2 tablespoons extra-virgin [olive oil](Olive#Oil)
+* 2 teaspoons [[honey]]
+* [Kosher salt](Salt#Kosher)
+* Juice of 1 [lime](Lime#Juice)
 * 1/4 cup crumbled [feta cheese](Cheese#Feta)
 * 2 tablespoons chopped toasted [almonds](Nuts#almonds)
-* 2 tablespoons finely chopped dates
+* 2 tablespoons finely chopped [[dates]]
 
 ## Procedure
 Thinly slice the carrots into ribbons using a mandolin. 
