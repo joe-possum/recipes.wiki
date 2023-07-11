@@ -13,7 +13,7 @@
 * 1/2 teaspoon [cumin](Cumin)
 * 1/2 teaspoon [cardamom](Cardamom)
 * 1/2 teaspoon [coriander](Coriander)
-* salt and pepper to taste.
+* [[salt]] and [pepper](Pepper#Black) to taste.
 * 4 oz cup [milk](Dairy#Milk)
 * 4 oz cup [plain yogurt](Dairy#Yogurt)
 
