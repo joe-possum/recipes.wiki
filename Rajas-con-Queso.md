@@ -7,7 +7,7 @@
 * ¾ cup [crema agria](Dairy#Cream-Agria)
 * ¾ cup shredded [Oaxaca cheese](Cheese#Oaxaca)
 * [corn tortillas](Tortillas#Corn)
-* 1 tsp salt
+* 1 tsp [[salt]]
 
 ## Procedure
 Roast chilies at 500&deg;F until skin starts to blacken.  Place in covered bowl to steam.  Remove skin.
