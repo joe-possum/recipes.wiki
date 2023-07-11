@@ -6,9 +6,9 @@
 * 2 [medium white onions](Onion#White), halved
 * 3 cloves [garlic](Garlic)
 * 2 ½ pounds [pork tenderloin](Pork#Tenderloin), cut into bite sized chunks
-* kosher salt and black pepper, to taste
+* [kosher salt](Salt#Kosher) and [black pepper](Pepper#Black), to taste
 * 2 tablespoons [lime juice](Lime#Juice) (about 1 lime)
-* ⅓ cup chopped cilantro
+* ⅓ cup chopped [[cilantro]]
 
 ## Procedure
 
