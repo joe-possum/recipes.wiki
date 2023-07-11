@@ -5,21 +5,21 @@
 
 ## Ingredients
 
-* 1 lb Ground Turkey or Spicy Italian Sausage
-* 1 medium Onion finely diced
-* &frac34; cups Carrots small dice
-* &frac34; cups Celery small dice
-* &frac12; cup Baked Ham diced
-* &frac14; cup Sage freshly chopped
-* 1  tablespoons Garlic chopped
-* 1 cups Spinach chopped
-* About 12 oz Cornbread crumbled
-* &frac14; cup Walnuts chopped
-* &frac14; cup Dried Cherries
-* &frac14; cup Dried Cranberries
-* &frac14; cup Dried Apricot cut into small dice
-* 1 medium Granny Smith Apple cut into small dice
-* 3 oz Buttermilk
+* 1 lb [ground turkey](Poultry#Ground-Turkey) or Spicy Italian Sausage
+* 1 medium [[Onion]] finely diced
+* &frac34; cups [[carrots]] small dice
+* &frac34; cups [[celery]] small dice
+* &frac12; cup [baked ham](Pork#Backed-Ham) diced
+* &frac14; cup [[sage]] freshly chopped
+* 1  tablespoons [[garlic]] chopped
+* 1 cups [[spinach]] chopped
+* About 12 oz [[cornbread]] crumbled
+* &frac14; cup [walnuts](Nuts#Walnuts) chopped
+* &frac14; cup [dried cherries](Cherries#Dried)
+* &frac14; cup [dried cranberries](Cranberries#Dried)
+* &frac14; cup [dried apricot](Apricot#Dried) cut into small dice
+* 1 medium [Granny Smith apple](Apples#Granny-Smith) cut into small dice
+* 3 oz [buttermilk](Dairy#Buttermilk)
 
 ## Procedure
 ### Can be prepared early
