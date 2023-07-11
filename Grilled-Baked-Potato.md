@@ -6,7 +6,7 @@
 * ½ teaspoon [ground pepper](Pepper#Black)
 * ½ teaspoon [garlic powder](Garlic#Powder)
 * ½ teaspoon [paprika](Peppers#Paprika)
-* ½ teaspoon salt, divided
+* ½ teaspoon [[salt]], divided
 * ¼ cup [crema agria](Dairy#Crema-Agria)
 * 2 tablespoons chopped [fresh chives](Onion#Chives)
 
