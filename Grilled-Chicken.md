@@ -4,14 +4,14 @@
 ## Ingredients
 ### For Brines
 * 1 cup [brown sugar](Sugar#Brown)
-* ½ cup kosher salt
+* ½ cup [kosher salt](Salt#Kosher)
 * 16 cups water
 
 ### For Chicken
 * 1 (3-5-pound) [whole chicken](Poultry#Whole)
 * 1 tablespoon crushed [garlic](Garlic#Fresh)
 * 1 teaspoon [onion powder](Onion#Powder)
-* Salt and freshly ground black pepper, to taste 
+* [[Salt]] and freshly ground [black pepper](Pepper#Black), to taste 
 * 1 medium [yellow onion](Onion#Yellow) quartered
 * 3 peeled whole [[garlic]] cloves
 * 1 quartered [lemon](Lemon#Fresh)
