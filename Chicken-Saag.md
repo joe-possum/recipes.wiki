@@ -1,6 +1,6 @@
 ## Ingredients
 * 16 oz [chicken thighs](Poultry#Thigh). You can also use chicken breast, or a combination of boneless chicken.
-* 1 tablespoon olive oil
+* 1 tablespoon [olive oil](Olive#Oil)
 * 1 medium [onion](Onion)
 * 1 [jalapeño pepper](Peppers#Jalapeño)
 * 1 [serrano pepper](Peppers#Serrano) (optional, for more heat)
