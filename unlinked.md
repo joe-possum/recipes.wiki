@@ -1,4 +1,3 @@
-* [[Chicken Saag]] <star> 1 tablespoon olive oil
 * [[Rustic Potato Leek Soup]] <star> 2 tablespoons olive oil (or butter)
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]] <star> 1 teaspoon kosher salt
 * [[Chile Verde]] <star> kosher salt and black pepper, to taste
