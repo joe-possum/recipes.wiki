@@ -1,13 +1,13 @@
 ## Ingredients
-* 2 1/2 cups whole milk
-* 1 oz clarified butter (around 2 tablespoons, or 35 grams unsalted butter)
-* 1 oz all-purpose flour (around 1/4 cup)
-* 1 fresh bay leaf
-* 1/4 medium onion, peeled
-* 2 to 3 whole cloves
-* Kosher salt, to taste
-* Ground white pepper, to taste
-* 1 pinch ground nutmeg
+* 2 1/2 cups [whole milk](Dairy#Milk)
+* 1 oz clarified [butter](Dairy#Butter) (around 2 tablespoons, or 35 grams unsalted butter)
+* 1 oz all-purpose [flour](Wheat#Flour) (around 1/4 cup)
+* 1 fresh [bay leaf](Bay)
+* 1/4 medium [[onion]], peeled
+* 2 to 3 whole [[cloves]]
+* [Kosher salt](Salt#Kosher), to taste
+* Ground [white pepper](Pepper#White), to taste
+* 1 pinch ground [[nutmeg]]
 
 ## Procedure
 In a heavy-bottomed saucepan, warm the milk over medium heat, stirring occasionally. You just want it to be warm (around 110 F), not hot, and certainly not boiling.
