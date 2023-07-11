@@ -1,6 +1,3 @@
-* [[Oven Roasted Spiced Carrots]] <star> 2 pounds carrots
-* [[Chicken Ginger Noodle Soup]] <star> 2 teaspoons pepper
-* [[Chile De Arbol Salsa]] <star> 1 red onion
 * [[Chicken Saag]] <star> 1 tablespoon olive oil
 * [[Rustic Potato Leek Soup]] <star> 2 tablespoons olive oil (or butter)
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]] <star> 1 teaspoon kosher salt
