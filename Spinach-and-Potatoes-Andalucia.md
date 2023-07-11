@@ -1,14 +1,14 @@
 ## Ingredients
-* 2 tbsp extra virgin olive oil 30 ml
+* 2 tbsp extra virgin [olive oil](Olive#Oil) 30 ml
 * 12 [baby red potatoes](Potatoes#Red)
 * 1 [yellow onion](Onion#Yellow)
-* 8 cloves garlic
-* 1 1/4 tsp sweet smoked Spanish paprika 3 grams
-* 3/4 tsp ground cumin 1.50 grams
-* 2 tomatoes
+* 8 cloves [[garlic]]
+* 1 1/4 tsp sweet smoked [Spanish paprika](Pepper#Paprika) 3 grams
+* 3/4 tsp ground [[cumin]] 1.50 grams
+* 2 [[tomatoes]]
 * 5 oz [fresh spinach](Spinach) 150 grams
-* pinch sea salt
-* dash black pepper
+* pinch sea [[salt]]
+* dash [black pepper](Pepper#Black)
 * handful [fresh parsley](Parsley#Fresh)
 
 ## Instructions
