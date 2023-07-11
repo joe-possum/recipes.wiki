@@ -1,7 +1,3 @@
-* [[Rustic Potato Leek Soup]] <star> 2 tablespoons olive oil (or butter)
-* [[Mac and Cheddar Cheese with Chicken and Broccoli]] <star> 1 teaspoon kosher salt
-* [[Chile Verde]] <star> kosher salt and black pepper, to taste
-* [[Grilled Chicken]] <star> ½ cup kosher salt
 * [[Jean Pierre's Cornbread Stuffing]] <star> 1 lb Ground Turkey or Spicy Italian Sausage
 * [[Carrot, Date and Feta Salad]] <star> 2 tablespoons roughly chopped fresh cilantro
 * [[Cavolfiore Colla Balsamella]] <star> 1 medium head cauliflower
