@@ -1,6 +1,3 @@
-* [[Ghurma Aloo]] <star> 2 tablespoons canola oil
-* [[Rajas con Queso]] <star> 1 tsp salt
-* [[Shakshuka]] <star> Pinch red pepper flakes optional
 * [[Thai Coconut Curry]] <star> 1 teaspoon kosher salt, or to taste
 * [[Eggnog]] <star> &frac13; cup white sugar
 * [[Cream of Artichoke Soup]] <star> 2 tablespoons lemon juice
