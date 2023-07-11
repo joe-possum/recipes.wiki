@@ -1,5 +1,3 @@
-* [[Jean Pierre's Cornbread Stuffing]] <star> 1 lb Ground Turkey or Spicy Italian Sausage
-* [[Carrot, Date and Feta Salad]] <star> 2 tablespoons roughly chopped fresh cilantro
 * [[Cavolfiore Colla Balsamella]] <star> 1 medium head cauliflower
 * [[Grilled Baked Potato]] <star> ½ teaspoon salt, divided
 * [[Yorkshire Pudding]] <star> 2 eggs
