@@ -1,11 +1,11 @@
 ## Ingredients
 ### Meatballs:
 * 1 lb [ground turkey](Poultry#Ground-Turkey)
-* 2 eggs
+* 2 [[eggs]]
 * 2 Tbsp [[garlic]] mince
 * 2 Tbsp [whole milk](Dairy#Milk)
-* &frac14; cup Panko Bread Crumbs
-* &frac12; tsp of salt
+* &frac14; cup [Panko Bread Crumbs](Wheat#Panko)
+* &frac12; tsp of [[salt]]
 * 1 tsp [black pepper](Pepper#Black)
 * &frac12; tsp [all spice](All%20Spice)
 * 1 tsp [Worcestershire Sauce](Sauces#Worcestershire)
