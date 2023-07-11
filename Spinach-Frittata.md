@@ -1,7 +1,7 @@
 ## Ingredients
 * 4 large [eggs](Eggs)
 * 4 oz [heavy cream](Dairy#Heavy-Cream)
-* Salt
+* [[Salt]]
 * [black pepper](Pepper#Black)
 * 1 cup shredded [Swiss cheese](Cheese#Swiss)
 * 1 cup grape [tomatoes](Tomatoes#Grape), halved lengthwise
