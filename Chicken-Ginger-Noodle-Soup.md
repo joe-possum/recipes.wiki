@@ -15,7 +15,7 @@
 ### Late additions
 * 1 cup [frozen corn](Corn#Frozen) (about 5 ounces), thawed
 * 1 cup [frozen peas](Peas#Frozen) (about 4 ounces), thawed
-* 8 ounces rice noodles or thin spaghetti
+* 8 ounces [rice noodles](Rice#Noodle) or thin [spaghetti](Pasta#Spaghetti)
 
 ## Procedure
 Season chicken with salt and pepper
