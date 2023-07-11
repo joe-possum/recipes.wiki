@@ -13,7 +13,7 @@
 * 8 oz [chicken stock](Chicken%20Stock)
 * 3 oz grated [cheddar](Cheese#Cheddar) 
 * 2 teaspoons [dry mustard](Mustard#Dry)
-* 1 teaspoon kosher salt
+* 1 teaspoon [kosher salt](Salt#Kosher)
 * ¼ teaspoon [black pepper](Pepper#Black)
 * ⅛ teaspoon freshly grated [nutmeg](Nutmeg)
 * ⅛ teaspoon [cayenne pepper](Peppers#Cayenne)
