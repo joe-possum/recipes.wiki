@@ -28,5 +28,4 @@
 * [[Skillet Pita]] <star> 1 tsp dry yeast
 * [[Grilled Swordfish]] <star> 6 to 12 garlic cloves, peeled
 * [[Spinach and Garlic Lentils]] <star> One 2-inch piece ginger, finely chopped
-* [[Daal]] <star> 1 cup Red Lentils
 * [[Mexican Rice]] <star> 1 oz oil (vegetable or canola oil)
