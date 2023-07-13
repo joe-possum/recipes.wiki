@@ -11,7 +11,7 @@ Combine with [[Jasmine Rice]].
 * 2 teaspoons [ground coriander](Coriander)
 * 1 teaspoon kosher salt, or to taste
 * 1/2 teaspoon freshly ground [black pepper](Pepper#Black), or to taste
-* 1 tablespoon lime juice
+* 1 tablespoon [lime juice](Lime#Juice)
 
 ### Body
 * one 13-ounce can [coconut milk](Coconut)
@@ -19,8 +19,8 @@ Combine with [[Jasmine Rice]].
 * 3 shredded [carrots](Carrots)
 * 1 [onion](Onion)
 * 1 red [bell pepper](Peppers#Bell)
-* 1 green bell pepper
-* 1 yellow bell pepper
+* 1 green [bell pepper](Peppers#Bell)
+* 1 yellow [bell pepper](Peppers#Bell)
 
 ## Procedure
 Combine marinade ingredients.  Slice chicken breast in to strips and marinate overnight.
