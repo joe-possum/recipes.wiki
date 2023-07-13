@@ -1,15 +1,14 @@
 ## Ingredients
 * 6 oz [long grain white rice](Rice#Long%20Grain)
-* 1 oz oil (vegetable or canola oil)
 * &frac12; oz [garlic](Garlic) , minced
 * 1/4 medium [onion](Onion) , finely diced
 * 1 [tomato](Tomatoes)
 * 1 tsp [tomato bouillon](Boullion#Tomato)
-* &frac18; tsp salt
+* &frac18; tsp [[salt]]
 * 1 [carrot](Carrots) , diced
 * 1/2 cup [peas](Peas#Frozen) (frozen or fresh)
 * 10 &frac23; oz chicken stock / water
-* 1-3 whole serrano peppers , optional
+* 1-3 whole [serrano peppers](Peppers#Serrano) , optional
 
 ## Procedure
 Rinse rice
