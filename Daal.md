@@ -1,19 +1,19 @@
 ## Ingredients
 
 ### Daal
-* 1 cup Red Lentils
-* 1 tsp Turmeric
-* 2&frac12; Water
-* Olive oil  - to drizzle
+* 1 cup [red lentils](Lentils#Red)
+* 1 tsp [[Turmeric]]
+* 20 oz water
+* [Olive oil](Olive#Oil)  - to drizzle
 ### Tarka
-* 2 Tbsp Ghee or butter
-* 1&frac12; tsp Cumin seeds
-* 1 Onion chopped
-* 1 inch Fresh Ginger
-* Green chilli pepper  -  to taste
+* 2 Tbsp Ghee or [butter](Dairy#Butter)
+* 1&frac12; tsp [[cumin]] seeds
+* 1 [[onion]] chopped
+* 1 inch fresh [[ginger]]
+* [Green chili pepper](Peppers#Thai)  -  to taste
 ### Serve
-* 1&frac12; tsp salt
-* Fresh  Cilantro  -  a few leaves  - washed and water squeezed out.
+* 1&frac12; tsp [[salt]]
+* Fresh  [[cilantro]]  -  a few leaves  - washed and water squeezed out.
 
 ## Procedure
 ### Daal
