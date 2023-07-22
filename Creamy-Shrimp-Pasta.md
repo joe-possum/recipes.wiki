@@ -6,7 +6,7 @@
 * 2 Tbsp [unsalted butter](Dairy#Butter)
 * 1 [garlic](Garlic) clove, minced
 * 4 oz [sweet white wine](Wine#White-Sweet), I used Chardonnay
-* 16 oz [whipping cream](Dairy#Heavy-Cream)
+* 16 oz [whipping cream](Dairy#heavy-cream)
 * &frac13; cup shredded [parmesan cheese](Cheese#Parmesan)
 * &frac12; tsp salt, or to taste
 * &frac14; tsp [black pepper](Pepper#Black), or to taste
