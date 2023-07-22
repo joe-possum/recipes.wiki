@@ -26,7 +26,7 @@
 * [[Rajas con Queso]]
 
 ## Parmesan
-* [H-E-B](https://www.heb.com/product-detail/h-e-b-grated-parmesan-cheese-6-oz/1541758) (grated)
+* [H-E-B](https://www.heb.com/search/?q=Parmesan%20Cheese)
 ### Recipes
 * [[Artichoke, Jalapeño and Parmesan Dip]]
 * [[Onion Pie]]
