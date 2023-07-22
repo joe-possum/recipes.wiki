@@ -9,8 +9,8 @@ Recommend serving with [pita](Pita)
 * ½ teaspoon [ground cumin](Cumin#Ground)
 * Pinch [red pepper flakes](Peppers#Crush) optional
 * [[Salt]] and [pepper](Pepper#Black)
-* 6 medium [tomatoes](Tomatoes), chopped (about 6 cups chopped tomatoes)
-* ½ cup [tomato sauce](Tomatoes#Sauce)
+* 6 medium [tomatoes](Tomatoes), chopped, or 28 oz canned tomatoes with juice
+* ½ cup [tomato sauce](Tomatoes#Sauce) not required if using canned tomatoes
 * 6 large [eggs](Eggs)
 * ¼ cup chopped [fresh parsley](Parsley#Fresh) leaves
 * ¼ cup chopped [fresh mint](Mint#Fresh) leaves
