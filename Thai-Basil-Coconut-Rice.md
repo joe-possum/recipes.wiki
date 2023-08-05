@@ -9,6 +9,8 @@
 * 4 scallions, thinly sliced (white and green parts separated)
 * 6 oz jasmine rice
 ## Procedure
+Puree the coconut milk, 2 cups basil, and jalapeno in a blender, about 30 seconds. (Do not over-blend or the coconut milk might separate.) Set aside.
+
 Melt the butter in a medium saucepan over medium-high heat. 
 
 Add the scallion whites and cook, stirring occasionally, until softened, about 2 minutes. 
@@ -20,5 +22,7 @@ Bring to a simmer, stirring and scraping the bottom of the pot with a wooden spo
 Reduce the heat to low. Cover and cook until the rice is tender and the liquid is absorbed, 15 to 17 minutes. 
 
 Remove from the heat and keep covered.
+
+Fluff the rice with a fork, stir in the scallion greens. 
 
 [ref: Food Network, Thai-Style Basil Shrimp with Basil-Coconut Rice](https://www.foodnetwork.com/recipes/food-network-kitchen/thai-style-basil-shrimp-with-basil-coconut-rice-3364381)
