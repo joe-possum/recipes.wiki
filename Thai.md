@@ -1,3 +1,5 @@
+* [[Thai Basil Coconut Rice]]
+* [[Thai Basil Shrimp]]
 * [[Thai Coconut Curry]]
 * [[Thai Coconut Rice]]
 * [[Thai Creamy Chickpea Curry]]
