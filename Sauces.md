@@ -1,6 +1,7 @@
 ## Fish
 * [H-E-B](https://www.heb.com/search/?q=Fish%20Sauce)
 ### Recipes
+* [[Thai Basil Shrimp]]
 * [[Thai Stir Fried Spinach With Garlic and Peanuts]]
 
 ## Stir Fry
