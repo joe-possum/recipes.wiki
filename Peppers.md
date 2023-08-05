@@ -48,6 +48,7 @@
 * [[1406 Pork Tenderloin Chili]]
 * [[Chicken Saag]]
 * [[Chile Verde]]
+* [[Thai Basil Coconut Rice]]
 
 ## Kashmiri
 ### Recipes
