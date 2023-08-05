@@ -1,13 +1,13 @@
 ## Meta
 * Serve with [[Thai Basil Shrimp]]
 ## Ingredients
-* 1 13.5-ounce can unsweetened [coconut milk](Coconut#Milk)
+* 1 13.5-ounce can unsweetened [coconut milk](Coconut#milk)
 * 2 cups fresh [[basil]] leaves
-* 1 [jalapeño pepper](Peppers#Jalapeño), seeded and chopped
+* 1 [jalapeño pepper](Peppers#jalapeño), seeded and chopped
 * 1 tsp Kosher salt
-* 1 tablespoon unsalted [butter](Dairy#Butter)
-* 4 [scallions](Onion#Scallions), thinly sliced (white and green parts separated)
-* 6 oz jasmine rice
+* 1 tablespoon unsalted [butter](Dairy#butter)
+* 4 [scallions](Onion#scallions), thinly sliced (white and green parts separated)
+* 6 oz [jasmine rice](Rice#jasmine)
 ## Procedure
 Puree the coconut milk, 2 cups basil, and jalapeño in a blender, about 30 seconds. (Do not over-blend or the coconut milk might separate.) Set aside.
 
