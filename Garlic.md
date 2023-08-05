@@ -15,6 +15,7 @@
 * [[Rajas con Queso]]
 * [[Sesame Chicken with Cashews]]
 * [[Swedish Meatballs (Turkey)]]
+* [[Thai Basil Shrimp]]
 * [[Thai Stir Fried Spinach With Garlic and Peanuts]]
 
 ## Powder
