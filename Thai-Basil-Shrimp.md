@@ -4,7 +4,7 @@
 ## Ingredients
 * 2 oz fresh [lime juice](Lime#Juice) (from about 3 limes), plus wedges for serving
 * 2 oz [olive](Olive#Oil), plus more for the grill
-* 1-&frac12; oz [Thai red curry paste](Thai Curry Paste#Red)
+* 1-&frac12; oz [Thai red curry paste](Thai%20Curry%20Paste#Red)
 * 1 oz [fish sauce]
 * 3 cloves [garlic], grated
 * 2 pounds large [shrimp](Seafood#Shrimp), peeled and deveined (tails intact)
