@@ -3,13 +3,13 @@
 ## Ingredients
 * 1 13.5-ounce can unsweetened [coconut milk](Coconut#Milk)
 * 2 cups fresh [[basil]] leaves
-* 1 [jalapeno pepper](Peppers#Jalapeño), seeded and chopped
+* 1 [jalapeño pepper](Peppers#Jalapeño), seeded and chopped
 * 1 tsp Kosher salt
 * 1 tablespoon unsalted [butter](Dairy#Butter)
 * 4 [scallions](Onion#Scallions), thinly sliced (white and green parts separated)
 * 6 oz jasmine rice
 ## Procedure
-Puree the coconut milk, 2 cups basil, and jalapeno in a blender, about 30 seconds. (Do not over-blend or the coconut milk might separate.) Set aside.
+Puree the coconut milk, 2 cups basil, and jalapeño in a blender, about 30 seconds. (Do not over-blend or the coconut milk might separate.) Set aside.
 
 Melt the butter in a medium saucepan over medium-high heat. 
 
