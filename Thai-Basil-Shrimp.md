@@ -2,12 +2,12 @@
 * Serve with [[Thai Basil Coconut Rice]]
 
 ## Ingredients
-* 2 oz fresh lime juice (from about 3 limes), plus wedges for serving
-* 2 oz vegetable oil, plus more for the grill
+* 2 oz fresh [lime](Lime#Juice) (from about 3 limes), plus wedges for serving
+* 2 oz [olive](Olive#Oil), plus more for the grill
 * 1-&frac12; oz Thai red curry paste
-* 1 oz fish sauce
-* 3 cloves garlic, grated
-* 2 pounds large shrimp, peeled and deveined (tails intact)
+* 1 oz [fish sauce]
+* 3 cloves [garlic], grated
+* 2 pounds large [shrimp](Seafood#Shrimp), peeled and deveined (tails intact)
 ## Procedure
 Whisk the lime juice, vegetable oil, curry paste, fish sauce and garlic in a large bowl. 
 
@@ -25,5 +25,4 @@ Combine the bean sprouts, peanuts and basil. Top the lettuce leaves with the bea
 
 Serve with the rice and lime wedges.
 
-* [[Thai Basil Coconut Rice]]
-* [[Thai Basil Shrimp]]
+[ref: Food Network, Thai-Style Basil Shrimp with Basil-Coconut Rice](https://www.foodnetwork.com/recipes/food-network-kitchen/thai-style-basil-shrimp-with-basil-coconut-rice-3364381)
