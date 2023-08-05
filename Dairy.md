@@ -15,6 +15,7 @@
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
 * [[Spinach Frittata]]
 * [[Swedish Meatballs (Turkey)]]
+* [[Thai Basil Coconut Rice]]
 
 ## Heavy Cream
 * [HEB 16 oz](https://www.heb.com/product-detail/h-e-b-select-ingredients-heavy-whipping-cream-16-oz/314240)
