@@ -2,13 +2,13 @@
 * Serve with [[Thai Basil Coconut Rice]]
 
 ## Ingredients
-* 2 oz fresh [lime juice](Lime#Juice) (from about 3 limes), plus wedges for serving
-* 2 oz [olive oil](Olive#Oil), plus more for the grill
-* 1-&frac12; oz [Thai red curry paste](Thai%20Curry%20Paste#Red)
+* 2 oz fresh [lime juice](Lime#juice) (from about 3 limes), plus wedges for serving
+* 2 oz [olive oil](Olive#oil), plus more for the grill
+* 1-&frac12; oz [Thai red curry paste](Thai%20Curry%20Paste#red)
 * 1 oz [fish sauce](Sauces#fish)
 * 2 cups fresh [[basil]]
 * 3 cloves [[garlic]], grated
-* 2 pounds large [shrimp](Seafood#Shrimp), peeled and deveined (tails intact)
+* 2 pounds large [shrimp](Seafood#shrimp), peeled and deveined (tails intact)
 ## Procedure
 Whisk the lime juice, vegetable oil, curry paste, fish sauce and garlic in a large bowl. 
 
