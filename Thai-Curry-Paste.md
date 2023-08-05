@@ -6,6 +6,7 @@
 ### Recipes
 * [[Thai Coconut Curry]]
 * [[Thai Creamy Chickpea Curry]]
+* [[Thai Basil Shrimp]]
 
 ## Yellow
 ### Recipes
