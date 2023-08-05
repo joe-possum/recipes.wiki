@@ -3,6 +3,7 @@
 ## Milk
 * [H-E-B Coconut milk](https://www.heb.com/search/?q=coconut%20milk)
 ### Recipes
+* [[Thai Basil Coconut Rice]]
 * [[Thai Coconut Rice]]
 
 ## Coconut Cream vs Coconut Milk
