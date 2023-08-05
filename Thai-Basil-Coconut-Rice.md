@@ -6,7 +6,7 @@
 * 1 [jalapeño pepper](Peppers#jalapeño), seeded and chopped
 * 1 tsp Kosher salt
 * 1 tablespoon unsalted [butter](Dairy#butter)
-* 4 [scallions](Onion#scallions), thinly sliced (white and green parts separated)
+* 4 [scallions](Onion#scallion), thinly sliced (white and green parts separated)
 * 6 oz [jasmine rice](Rice#jasmine)
 ## Procedure
 Puree the coconut milk, 2 cups basil, and jalapeño in a blender, about 30 seconds. (Do not over-blend or the coconut milk might separate.) Set aside.
