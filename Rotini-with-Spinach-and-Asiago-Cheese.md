@@ -1,11 +1,11 @@
 ## Ingredients
-* 1 pound [rotini](Pasta#Rotini) pasta
+* 1 pound [rotini](Pasta#rotini) pasta
 * 1/4 cup olive oil
 * 1 garlic clove, minced
 * 9 oz fresh [spinach](Spinach), roughly chopped
-* 8 oz cherry [tomatoes](Tomatoes#Cherry), halved
-* 2&frac12; oz grated [Asiago](Cheese#Asiago)
-* &frac14; cup grated [Parmesan](Cheese#Parmesan)
+* 8 oz cherry [tomatoes](Tomatoes#cherry), halved
+* 2&frac12; oz grated [Asiago](Cheese#asiago)
+* &frac14; cup grated [Parmesan](Cheese#aarmesan)
 * 1 teaspoon salt
 * 3/4 teaspoon freshly ground black pepper
 
