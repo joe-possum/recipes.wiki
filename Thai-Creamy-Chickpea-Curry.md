@@ -5,7 +5,7 @@
 * &frac12; oz [yellow curry paste](Thai%20Curry%20Paste#yellow)
 * 1-13&frac12; oz can [Coconut Milk](Coconut#milk), divided
 * 2-15&frac12; oz cans [garbanzo](Beans#garbanzo), drained
-* 1 oz soy sauce
+* 1 oz [soy sauce](Sauces#soy)
 * 1 medium [tomato](Tomatoes#fresh), chopped
 * &frac12; oz fresh lime juice
 * 2 tablespoons chopped [cilantro](Cilantro)
