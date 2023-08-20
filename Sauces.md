@@ -4,6 +4,11 @@
 * [[Thai Basil Shrimp]]
 * [[Thai Stir Fried Spinach With Garlic and Peanuts]]
 
+## Soy
+* [H-E-B Kikkoman Soy Sauce](https://www.heb.com/product-detail/kikkoman-soy-sauce-10-oz/129450)
+### Recipes
+* [[Thai Creamy Chickpea Curry]]
+
 ## Stir Fry
 * [H-E-B Kikkoman Stir-Fry Sauce](https://www.heb.com/product-detail/kikkoman-preservative-free-stir-fry-sauce-11-4-oz/1370635)
 ### Recipes
