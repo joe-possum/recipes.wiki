@@ -2,11 +2,11 @@
 * 2 tablespoons oil
 * 2 chopped [onions](Onion)
 * 3 large cloves [garlic](Garlic), minced
-* &frac12; oz [yellow curry paste](Thai%20Curry%20Paste#Yellow)
-* 1-13&frac12; oz can [Coconut Milk](Coconut#Milk), divided
-* 2-15&frac12; oz cans [garbanzo](Beans#Garbanzo), drained
+* &frac12; oz [yellow curry paste](Thai%20Curry%20Paste#yellow)
+* 1-13&frac12; oz can [Coconut Milk](Coconut#milk), divided
+* 2-15&frac12; oz cans [garbanzo](Beans#garbanzo), drained
 * 1 oz soy sauce
-* 1 medium [tomato](Tomatoes#Fresh), chopped
+* 1 medium [tomato](Tomatoes#fresh), chopped
 * &frac12; oz fresh lime juice
 * 2 tablespoons chopped [cilantro](Cilantro)
 
