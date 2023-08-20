@@ -25,6 +25,8 @@
 ## <a name=18>Friday, August 18</a>
 ## <a name=19>Saturday, August 19</a>
 ## <a name=20>Sunday, August 20</a>
+Salmon with [[Rotini with Spinach and Asiago Cheese]]
+
 ## <a name=21>Monday, August 21</a>
 ## <a name=22>Tuesday, August 22</a>
 ## <a name=23>Wednesday, August 23</a>
