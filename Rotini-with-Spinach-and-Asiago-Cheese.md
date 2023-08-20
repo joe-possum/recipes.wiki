@@ -3,9 +3,9 @@
 * 1/4 cup olive oil
 * 1 garlic clove, minced
 * 9 oz fresh [spinach](Spinach), roughly chopped
-* 8 oz cherry [tomatoes](Tomatoes#cherry), halved
+* 8 oz cherry [tomatoes](Tomatoes#grape), halved
 * 2&frac12; oz grated [Asiago](Cheese#asiago)
-* &frac14; cup grated [Parmesan](Cheese#aarmesan)
+* &frac14; cup grated [Parmesan](Cheese#parmesan)
 * 1 teaspoon salt
 * 3/4 teaspoon freshly ground black pepper
 
