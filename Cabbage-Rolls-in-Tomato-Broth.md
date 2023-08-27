@@ -2,7 +2,7 @@
   
 * 1 large 2 to 3 pound [[cabbage]]
 * 1 pound [ground turkey](Poultry#ground-turkey)
-* 1 cup [medium grain](Rice#medium-grain) or converted rice
+* 1 cup [medium grain rice](Rice#medium-grain)
 * 4 oz. [butter](Dairy#butter), melted
 * 2 teaspoons kosher salt, plus more to season the tomato juice
 * 1/2 teaspoon [black pepper](Pepper#black)
