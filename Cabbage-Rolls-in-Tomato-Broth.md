@@ -1,7 +1,7 @@
 ## Ingredients
   
 * 1 large 2 to 3 pound [[cabbage]]
-* 1 pound [ground turkey](Turkey#ground)
+* 1 pound [ground turkey](Poultry#ground-turkey)
 * 1 cup medium grain or converted rice
 * 4 oz. [butter](Dairy#butter), melted
 * 2 teaspoons kosher salt, plus more to season the tomato juice
