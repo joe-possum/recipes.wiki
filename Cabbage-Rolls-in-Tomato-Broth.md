@@ -9,7 +9,7 @@
 * 1 teaspoon [[cinnamon]]
 * 2 teaspoons chopped [fresh mint](Mint#fresh)
 * 8-10 cloves [[garlic]], peeled
-* 4 cups [tomato juice](Tomato#juice)
+* 4 cups [tomato juice](Tomatoes#juice)
 
 ## Procedure
 
