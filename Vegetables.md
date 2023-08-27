@@ -1,5 +1,6 @@
 * [[Broccoli]]
 * [[Brussels Sprouts]]
+* [[Cabbage]]
 * [[Carrots]]
 * [[Cauliflower]]
 * [[Celery]]
