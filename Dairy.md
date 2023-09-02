@@ -33,3 +33,8 @@
 ### Recipes
 * [[Eggnog]]
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
+
+## Greek Yogurt
+* [H-E-B](https://www.heb.com/search/?q=Greek%20Yogurt%20plain)
+### Recipes
+* [Tzatziki Sauce]]
