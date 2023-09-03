@@ -1,13 +1,13 @@
 ## Ingredient
 * 5 [carrots](Carrots), chopped
-* 2 [scallions](Onion#Scallion), sliced (white and green parts separated)
-* 2 tablespoons chopped peeled fresh [ginger](Ginger)
+* 2 [scallions](Onion#scallion), sliced (white and green parts separated)
+* 2 tablespoons chopped peeled fresh [[ginger]]
 * 2 cloves garlic, smashed
-* Kosher salt and freshly [ground pepper](Pepper#Black)
-* 1 14-ounce can [coconut milk](Coconut%20Milk)
-* 1 15-ounce can [cannellini beans](Beans#Cannellini), undrained
-* 1/2 [acorn squash](Squash#Acorn), seeded and chopped into 3/4-inch pieces
-* 3 cups roughly chopped [broccoli](Broccoli) florets and tender stems (about 1 head)
+* Kosher salt and freshly [ground pepper](Pepper#black)
+* 1 14-ounce can [coconut milk](Coconut#milk)
+* 1 15-ounce can [cannellini beans](Beans#cannellini), undrained
+* 1/2 [acorn squash](Squash#acorn), seeded and chopped into 3/4-inch pieces
+* 3 cups roughly chopped [[broccoli]] florets and tender stems (about 1 head)
 ## Procedure
 Preheat the oven to 450 degrees F. 
 
