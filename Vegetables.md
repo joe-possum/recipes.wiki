@@ -5,6 +5,7 @@
 * [[Cauliflower]]
 * [[Celery]]
 * [[Corn]]
+* [[Cucumber]]
 * [[Eggplant]]
 * [[Leeks]]
 * [[Mushrooms]]
