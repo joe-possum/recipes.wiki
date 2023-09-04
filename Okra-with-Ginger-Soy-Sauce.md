@@ -7,7 +7,7 @@
 ## Procedure
 Bring a medium pot of water to a boil over medium-high heat.
 
-Peel the ginger and grate it (I love using my [ceramic grater](https://amzn.to/3JvH2fq)) and measure ½ tsp ginger grated, with juice.
+Peel the ginger and grate it.
 
 In a large bowl, combine soy sauce and the grated ginger.
 
