@@ -11,8 +11,8 @@
 ||||||
 |---|---|---|---|---|
 | [[Balkan]] | [[Cajun]] | [[English]] | [[French]] | [[Greek]]  |
-| [[Indian]] | [[Italian]] |  [[North African]] | [[Mexican]] | [[Middle East]] |
-| [[Portuguese]] | [[Spanish]] | [[Swedish]] | [[Thai]] | |
+| [[Indian]] | [[Italian]] |  [[Japanese]] | [[North African]] | [[Mexican]] |
+| [[Middle East]] | [[Portuguese]] | [[Spanish]] | [[Swedish]] | [[Thai]] | |
 
 ### Method 
 |   |   |   |   |   |
