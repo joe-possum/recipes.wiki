@@ -1,3 +1,4 @@
+# Grape
 * [Dryness/Sweetness charts](https://winefolly.com/tips/wines-listed-dry-sweet/)
 
 ## Red Dry
@@ -24,3 +25,7 @@
 * [H-E-B Taylor Dry Sherry](https://www.heb.com/product-detail/taylor-dry-sherry-wine-750-ml/221271)
 ### Recipes
 * [[Chicken Alfredo]]
+
+# Rice
+## Mirin
+* [H-E-B Wan Ja Shan Mirin Sweet Cooking Rice Wine](https://www.heb.com/product-detail/wan-ja-shan-mirin-sweet-cooking-rice-wine-15-oz/1599176)
