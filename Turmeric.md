@@ -1,4 +1,5 @@
 * [[Chicken Saag]]
 * [[Chicken Vindaloo]]
 * [[Ghurma Aloo]]
+* [[Saag Aloo]]
 * [[Thai Coconut Rice]]
