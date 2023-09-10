@@ -1,19 +1,19 @@
 ## Ingredients
-* 1 tablespoon olive oil
-* 1 teaspoon cumin seeds
-* 2 teaspoon minced ginger about ½-inch piece
-* 1 tablespoon minced garlic about 3 cloves
-* 1 cup onion (1 medium onion, chopped or sliced)
-* 1 serrano chili (deseed or skip for mild)
+* 1 tablespoon [olive oil](Olives#oil)
+* 1 teaspoon [[cumin]] seeds
+* 2 teaspoon minced [[ginger]] about ½-inch piece
+* 1 tablespoon minced [[garlic]] about 3 cloves
+* 1 cup onion (1 medium [[onion]], chopped or sliced)
+* 1 [serrano chili](Peppers#serrano) (deseed or skip for mild)
 * 1 teaspoon salt
-* ½ teaspoon turmeric powder
-* 1 teaspoon garam masala
-* 2 teaspoon coriander powder
-* 1 teaspoon cumin powder
-* 1 teaspoon kashmiri red chilli powder
-* 12 oz. baby spinach
+* ½ teaspoon [[turmeric]] powder
+* 1 teaspoon [[garam masala]]
+* 2 teaspoon [[coriander]] powder
+* 1 teaspoon [[cumin]] powder
+* 1 teaspoon [[kashmiri red chilli]] powder
+* 12 oz. baby [[spinach]]
 * 1 cup water adjust based on size of pot
-* 2 cups russet or gold [potato](Potatoes) cubed in 1-inch pieces (1 large russet, or 2 gold)
+* 2 cups russet or gold [potato](Potatoes#yukon) cubed in 1-inch pieces (1 large russet, or 2 gold)
 
 ### Procedure
 Coarsely chop or slice onions, mince ginger and garlic. Wash, peel and chop potato in ½-inch cubes. Wash the baby spinach, if not pre-washed. 
