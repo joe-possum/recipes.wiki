@@ -29,6 +29,8 @@ Left over salmon.
 [[Saag Aloo]]
 
 ## <a name=14>Thursday, September 14</a>
+[[Carrot Ginger Soup with Roasted Vegetables]]
+
 ## <a name=15>Friday, September 15</a>
 ## <a name=16>Saturday, September 16</a>
 ## <a name=17>Sunday, September 17</a>
