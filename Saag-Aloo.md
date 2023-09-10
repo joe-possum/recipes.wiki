@@ -1,6 +1,6 @@
 ## Ingredients
 * 1 tablespoon [olive oil](Olives#oil)
-* 1 teaspoon [[cumin]] seeds
+* 1 teaspoon [cumin seeds](Cumin#seed)
 * 2 teaspoon minced [[ginger]] about ½-inch piece
 * 1 tablespoon minced [[garlic]] about 3 cloves
 * 1 cup onion (1 medium [[onion]], chopped or sliced)
@@ -9,7 +9,7 @@
 * ½ teaspoon [[turmeric]] powder
 * 1 teaspoon [[garam masala]]
 * 2 teaspoon [[coriander]] powder
-* 1 teaspoon [[cumin]] powder
+* 1 teaspoon [cumin powder](Cumin#ground)
 * 1 teaspoon [[kashmiri red chilli]] powder
 * 12 oz. baby [[spinach]]
 * 1 cup water adjust based on size of pot
