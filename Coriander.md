@@ -4,4 +4,5 @@
 * [[Chicken Saag]]
 * [[Chicken Vindaloo]]
 * [[Grilled Chicken Tikka Kebabs]]
+* [[Saag Aloo]]
 * [[Thai Coconut Curry]]
