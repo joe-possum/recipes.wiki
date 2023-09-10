@@ -14,10 +14,20 @@
 ## <a name=7>Thursday, September 7</a>
 ## <a name=8>Friday, September 8</a>
 ## <a name=9>Saturday, September 9</a>
+[[Thai Basil Shrimp]] and [[Thai Basil Coconut Rice]]
+
 ## <a name=10>Sunday, September 10</a>
+[[Thai Basil Shrimp]] and [[Thai Basil Coconut Rice]] left overs.
+
 ## <a name=11>Monday, September 11</a>
+Left over salmon.
+
 ## <a name=12>Tuesday, September 12</a>
+[[Thai Coconut Curry]] with [[Jasmine Rice]]
+
 ## <a name=13>Wednesday, September 13</a>
+[[Saag Aloo]]
+
 ## <a name=14>Thursday, September 14</a>
 ## <a name=15>Friday, September 15</a>
 ## <a name=16>Saturday, September 16</a>
