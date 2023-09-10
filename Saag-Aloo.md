@@ -13,7 +13,7 @@
 * 1 teaspoon [[kashmiri red chilli]] powder
 * 12 oz. baby [[spinach]]
 * 1 cup water adjust based on size of pot
-* 2 cups russet or gold [potato](Potatoes#yukon) cubed in 1-inch pieces (1 large russet, or 2 gold)
+* 2 cups russet or gold [potato](Potatoes#yukon-gold) cubed in 1-inch pieces (1 large russet, or 2 gold)
 
 ### Procedure
 Coarsely chop or slice onions, mince ginger and garlic. Wash, peel and chop potato in ½-inch cubes. Wash the baby spinach, if not pre-washed. 
