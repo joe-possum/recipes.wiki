@@ -3,7 +3,7 @@
 * 1 teaspoon [cumin seeds](Cumin#seed)
 * 2 teaspoon minced [[ginger]] about ½-inch piece
 * 1 tablespoon minced [[garlic]] about 3 cloves
-* 1 cup onion (1 medium [[onion]], chopped or sliced)
+* 1 medium [yellow onion](Onion#yellow), chopped or sliced
 * 1 [serrano chili](Peppers#serrano) (deseed or skip for mild)
 * 1 teaspoon salt
 * ½ teaspoon [[turmeric]] powder
