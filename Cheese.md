@@ -35,4 +35,4 @@
 ## Swiss
 * [H-E-B](https://www.heb.com/search/?q=Swiss%20Cheese)
 ### Recipes
-* [[Spinach Frittata]]
+* [[Spinach Frittata]] --- 6 oz Swiss (grated)
