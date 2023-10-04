@@ -13,7 +13,7 @@ Preheat the oven to 450 degrees F.
 
 Heat 1 tablespoon olive oil in Instant Pot on Sauté. Add the scallion whites, ginger and garlic and cook, stirring occasionally, until softened, about 2 minutes. Stir in the carrots and season with salt and pepper. Add the coconut milk, beans with their liquid and 3 cups water. 15 minutes on Soup.  Depressurize naturally.
 
-Meanwhile, toss the squash, in olive oil and 1/4 teaspoon each salt and pepper.  Air fry 10 minutes @450.  Add broccoli for additional 5 minutes.
+Meanwhile, toss the squash, in olive oil and 1/4 teaspoon each salt and pepper.  Air fry 10 minutes 450&deg;F.  Add broccoli for additional 5 minutes.
 
 Puree the soup with an immersion blender (or transfer to a regular blender in batches and puree); season with salt and pepper. Divide the soup among bowls. Drizzle with olive oil and top with the vegetable-crouton mixture and scallion greens. Serve with bread.
 
