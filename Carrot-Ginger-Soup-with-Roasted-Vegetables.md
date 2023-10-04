@@ -1,9 +1,9 @@
 ## Ingredient
-* 5 [carrots](Carrots), chopped
-* 2 [scallions](Onion#scallion), sliced (white and green parts separated)
-* 2 tablespoons chopped peeled fresh [[ginger]]
-* 2 cloves garlic, smashed
-* Kosher salt and freshly [ground pepper](Pepper#black)
+* 1 lb [carrots](Carrots), chopped
+* 4 [scallions](Onion#scallion), sliced (white and green parts separated)
+* 1 oz chopped peeled fresh [[ginger]]
+* 2 cloves [[garlic]], smashed
+* 2 tsp Kosher salt and freshly [ground pepper](Pepper#black)
 * 1 14-ounce can [coconut milk](Coconut#milk)
 * 1 15-ounce can [cannellini beans](Beans#cannellini), undrained
 * 1/2 [acorn squash](Squash#acorn), seeded and chopped into 3/4-inch pieces
