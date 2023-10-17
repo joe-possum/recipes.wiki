@@ -2,18 +2,18 @@
 * 350&deg;F
 
 # Ingredients
-* 6-8 Anaheim peppers, depending on size
-* 1 pound ground turkey
-* ½ cup chopped onions
-* 1 tablespoon minced garlic
-* 1 teaspoon chili powder
-* 1 teaspoon cumin
-* ½ teaspoon oregano
-* ½ teaspoon cayenne pepper
-* ½ teaspoon onion powder
+* 8 [Anaheim peppers](Peppers#anaheim), depending on size
+* 1 pound [ground turkey](Turkey#ground)
+* ½ cup chopped [[onion]]
+* 1 tablespoon minced [[garlic]]
+* 1 teaspoon [[chili powder]]
+* 1 teaspoon [[cumin]]
+* ½ teaspoon [[oregano]]
+* ½ teaspoon [cayenne pepper](Peppers#cayenne)
+* ½ teaspoon [onion powder](Onions#powder)
 * salt and pepper to taste
-* 1 ½ cups diced tomatoes I used fresh tomatoes, but you can also use canned.
-* 2 cups grated jack cheese
+* 1 ½ cups diced [[tomatoes]] I used fresh tomatoes, but you can also use canned.
+* 2 cups grated [jack cheese](Cheese#Jack)
 
 # Procedure
 Half peppers lengthwise.
