@@ -32,6 +32,7 @@
 * [[Ghurma Aloo]]
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
 * [[Rustic Potato Leek Soup]]
+* [[Stuffed Anaheim Peppers]]
 
 ## Crushed Red Pepper Flakes
 ### Recipes
