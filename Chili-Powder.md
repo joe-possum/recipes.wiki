@@ -5,7 +5,7 @@
 * 1 tablespoon [[garlic]] powder
 * 1 tablespoon [[onion]] powder
 * ½ teaspoon salt
-* ¼ teaspoon cumin
+* ¼ teaspoon [[cumin]]
 
 # Procedure
 Blend together.
