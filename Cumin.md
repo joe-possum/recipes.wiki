@@ -6,6 +6,7 @@
 * [[Grilled Chicken Tikka Kebabs]]
 * [[Musaka]]
 * [[Saag Aloo]]
+* [[Stuffed Anaheim Peppers]]
 * [[Swedish Meatballs (Turkey)]]
 
 ## Seed
