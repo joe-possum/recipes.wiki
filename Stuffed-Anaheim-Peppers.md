@@ -4,7 +4,7 @@
 # Ingredients
 * 8 [Anaheim peppers](Peppers#anaheim), depending on size
 * 1 pound [ground turkey](Turkey#ground)
-* ½ cup chopped [[onion]]
+* ½ cup chopped [white onion](Onion#white)
 * 1 tablespoon minced [[garlic]]
 * 1 teaspoon [[chili powder]]
 * 1 teaspoon [[cumin]]
