@@ -1,0 +1,34 @@
+# Meta
+* 350&deg;F
+
+# Ingredients
+* 6-8 Anaheim peppers, depending on size
+* 1 pound ground turkey
+* ½ cup chopped onions
+* 1 tablespoon minced garlic
+* 1 teaspoon chili powder
+* 1 teaspoon cumin
+* ½ teaspoon oregano
+* ½ teaspoon cayenne pepper
+* ½ teaspoon onion powder
+* salt and pepper to taste
+* 1 ½ cups diced tomatoes I used fresh tomatoes, but you can also use canned.
+* 2 cups grated jack cheese
+
+# Procedure
+Half peppers lengthwise.
+
+Sauté onion and turkey until brown.
+
+Add garlic, tomatoes and spices.  Cook additional 10 minutes.
+
+Transfer to bowl and mix with half cheese.
+
+Stuff peppers and top with remaining cheese.
+
+Bake until cheese is golden brown.
+
+
+
+# Notes
+* [ref: A Red Spatula, Stuffed Anaheim Peppers](https://aredspatula.com/stuffed-anaheim-pepper-recipe/)
