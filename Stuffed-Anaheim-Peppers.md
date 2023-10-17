@@ -10,7 +10,7 @@
 * 1 teaspoon [[cumin]]
 * ½ teaspoon [[oregano]]
 * ½ teaspoon [cayenne pepper](Peppers#cayenne)
-* ½ teaspoon [onion powder](Onions#powder)
+* ½ teaspoon [onion powder](Onion#powder)
 * salt and pepper to taste
 * 1 ½ cups diced [[tomatoes]] I used fresh tomatoes, but you can also use canned.
 * 2 cups grated [jack cheese](Cheese#Jack)
