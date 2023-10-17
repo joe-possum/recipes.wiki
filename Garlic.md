@@ -16,6 +16,7 @@
 * [[Rajas con Queso]]
 * [[Saag Aloo]]
 * [[Sesame Chicken with Cashews]]
+* [[Stuffed Anaheim Peppers]]
 * [[Swedish Meatballs (Turkey)]]
 * [[Tzatziki Sauce]]
 * [[Thai Basil Shrimp]]
