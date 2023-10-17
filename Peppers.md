@@ -1,5 +1,7 @@
 ## Anaheim
 * [H-E-B fresh Anaheim](https://www.heb.com/product-detail/fresh-anaheim-peppers/585828)
+### Recipes
+* [[Stuffed Anaheim Peppers]]
 
 ## Ancho
 * [H-E-B dried Ancho](https://www.heb.com/product-detail/h-e-b-mi-tienda-dried-chile-ancho-peppers/5682023)
