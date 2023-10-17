@@ -15,6 +15,11 @@
 * [[Kolokythokeftedes]]
 * [[Tomatokeftedes]]
 
+## Monterey Jack
+* [H-E-B 8 oz shredded](https://www.heb.com/product-detail/h-e-b-monterey-jack-shredded-cheese-8-oz/126021)
+### Recipes
+* [[Stuffed Anaheim Peppers]]
+
 ## Neufchatel
 * [H-E-B](https://www.heb.com/product-detail/h-e-b-select-ingredients-neufchatel-cheese-8-oz/124488) (unripe)
 ### Recipes
