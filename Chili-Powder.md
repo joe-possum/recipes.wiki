@@ -2,8 +2,8 @@
 * 2 tablespoons [guajillo](Peppers#guajillo) powder
 * 2 tablespoons [ancho](Peppers#ancho) powder
 * 1 tablespoon [cayenne](Peppers#cayenne)
-* 1 tablespoon [garlic] powder
-* 1 tablespoon [onion] powder
+* 1 tablespoon [[garlic]] powder
+* 1 tablespoon [[onion]] powder
 * ½ teaspoon salt
 * ¼ teaspoon cumin
 
