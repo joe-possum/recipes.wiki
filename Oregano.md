@@ -7,4 +7,5 @@
 * [[Pickled Jalapeños]]
 * [[Roasted Potatoes, Carrots, Parsnips and Brussels Sprouts]]
 * [[Snapper Veracruz]]
+* [[Stuffed Anaheim Peppers]]
 * [[Tomatokeftedes]]
