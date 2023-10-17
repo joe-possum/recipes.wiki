@@ -2,6 +2,7 @@
 ### Recipes
 * [[Arroz de Tomates]]
 * [[Mexican Rice]]
+* [[Stuffed Anaheim Peppers]]
 * [[Thai Creamy Chickpea Curry]]
 
 ## Grape
