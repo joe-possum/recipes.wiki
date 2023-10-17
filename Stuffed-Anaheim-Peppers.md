@@ -13,7 +13,7 @@
 * ½ teaspoon [onion powder](Onion#powder)
 * salt and pepper to taste
 * 1 ½ cups diced [[tomatoes]] I used fresh tomatoes, but you can also use canned.
-* 2 cups grated [jack cheese](Cheese#Jack)
+* 2 cups grated [jack cheese](Cheese#monterey-jack)
 
 # Procedure
 Half peppers lengthwise.
