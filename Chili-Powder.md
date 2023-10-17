@@ -10,5 +10,9 @@
 # Procedure
 Blend together.
 
+### Recipes
+* [[Pumpkin and Red Lentil Soup]]
+* [[Stuffed Anaheim Peppers]]
+
 # Notes
 [ref: Chili Pepper Madness, Homemade Chili Powder](https://www.chilipeppermadness.com/recipes/chili-powder/)
