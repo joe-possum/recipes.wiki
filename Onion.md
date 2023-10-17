@@ -51,4 +51,5 @@
 * [[Creamy Shrimp Pasta]]
 * [[Rajas con Queso]]
 * [[Rustic Potato Leek Soup]]
+* [[Stuffed Anaheim Peppers]]
 * [[Swedish Meatballs (Turkey)]]
