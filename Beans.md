@@ -1,3 +1,8 @@
+# Black
+* [H-E-B](https://www.heb.com/search/?q=black+beans)
+### Recipes
+* [[Pumpkin and Red Lentil Soup]]
+
 ## Cannellini
 * [HEB](https://www.heb.com/search/?q=Cannellini%20Beans)
 ### Recipes
