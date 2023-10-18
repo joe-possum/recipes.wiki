@@ -13,6 +13,7 @@
 * [[Grilled Chicken Tikka Kebabs]]
 * [[Grilled Mushroom Kabobs]]
 * [[Mexican Rice]]
+* [[Pumpkin and Red Lentil Soup]]
 * [[Rajas con Queso]]
 * [[Saag Aloo]]
 * [[Sesame Chicken with Cashews]]
