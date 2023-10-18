@@ -3,7 +3,7 @@
 * 8 oz chopped [[onion]]
 * 1 oz minced [[garlic]]
 * 30 oz canned [black beans](Beans#black), drained
-* 30 oz canned [rotel]
+* 30 oz canned [[rotel]]
 * 1 cup dried [red lentils](Lentils#Red)
 * 12 oz [pumpkin puree](Pumpkin#puree)
 * 32 cups [vegetable stock](Stock#vegetable)
