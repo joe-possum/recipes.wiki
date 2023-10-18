@@ -4,6 +4,7 @@
 * [[Cabbage Rolls in Tomato Broth]]
 * [[Grilled Baked Potato]]
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
+* [[Pumpkin and Red Lentil Soup]]
 * [[Rosemary Citrus Cornish Hens]] Marinade
 * [[Spinach Frittata]]
 * [[Swedish Meatballs (Turkey)]]
