@@ -1,4 +1,4 @@
-# Black
+## Black
 * [H-E-B](https://www.heb.com/search/?q=black+beans)
 ### Recipes
 * [[Pumpkin and Red Lentil Soup]]
