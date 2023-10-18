@@ -5,6 +5,7 @@
 * [[Linguiça Sausage]]
 * [[Marinated Tuna Steak]]
 * [[Pickled Jalapeños]]
+* [[Pumpkin and Red Lentil Soup]]
 * [[Roasted Potatoes, Carrots, Parsnips and Brussels Sprouts]]
 * [[Snapper Veracruz]]
 * [[Stuffed Anaheim Peppers]]
