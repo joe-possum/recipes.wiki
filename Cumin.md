@@ -5,6 +5,7 @@
 * [[Chicken Vindaloo]]
 * [[Grilled Chicken Tikka Kebabs]]
 * [[Musaka]]
+* [[Pumpkin and Red Lentil Soup]]
 * [[Saag Aloo]]
 * [[Stuffed Anaheim Peppers]]
 * [[Swedish Meatballs (Turkey)]]
