@@ -6,6 +6,7 @@
 * [[Mexican Rice]]
 * [[Onion and Cheddar Biscuits]]
 * [[Onion Pie]]
+* [[Pumpkin and Red Lentil Soup]]
 * [[Thai Coconut Curry]]
 * [[Thai Creamy Chickpea Curry]]
 
