@@ -1,18 +1,19 @@
 ### Group
 
-| [[Eggs]] and [[Dairy]] | [[Fruit]] | [[Poultry]] | [[Rice]] & [[Pasta]] | [[Seafood]] |  [[Vegetables]] |
+|   |   |   |   |   |   |
 |---|---|---|---|---|---|
+| [[Eggs]] and [[Dairy]] | [[Fruit]] | [[Poultry]] | [[Rice]] & [[Pasta]] | [[Seafood]] |  [[Vegetables]] |
 | [[Bread and Biscuits]] | [[Cheese]] | [[Chili]] | [[Drinks]] | [[Gravy]] | [[Nuts]] |
 | [[Pickles]] and [[Dips]] | [[Salad]] | [[Salsa]] | [[Sides]] | [[Soup]] | [[Stuffing]] |
 | [[Rum]] | [[Wine]] |
 
  ### Regional
 
-||||||
-|---|---|---|---|---|
-| [[Balkan]] | [[Cajun]] | [[English]] | [[French]] | [[Greek]]  |
-| [[Indian]] | [[Italian]] |  [[Japanese]] | [[North African]] | [[Mexican]] |
-| [[Middle East]] | [[Portuguese]] | [[Spanish]] | [[Swedish]] | [[Thai]] | |
+|||||||
+|---|---|---|---|---|---|
+| [[Balkan]] | [[Cajun]] | [[Cuban]] | [[English]] | [[French]] | [[Greek]]  |
+| [[Indian]] | [[Italian]] |  [[Japanese]] | [[North African]] | [[Mexican]] ||
+| [[Middle East]] | [[Portuguese]] | [[Spanish]] | [[Swedish]] | [[Thai]] | ||
 
 ### Method 
 |   |   |   |   |   |
