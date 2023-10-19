@@ -1,3 +1,4 @@
+# Ingredients
 * 2 tablespoons olive oil
 * 8 oz chopped [[celery]]
 * 8 oz chopped [[onion]]
@@ -21,4 +22,7 @@ Add garlic 30 - 60 seconds
 
 Add other ingredients.  Cook 25-35 minutes.
 
+# Notes
 [ref: A Red Spatula, Pumpkin and Red Lentil Soup](https://aredspatula.com/southwestern-veggie-soup-with-pumpkin-and-lentils/)
+
+Groups: [[Soup]]
