@@ -5,19 +5,26 @@
 * 2 teaspoons minced [[garlic]]
 * 2 ripe [tomatoes](Tomato) cored and cut into large one inch chunks (save any juice from cutting)
 * 12 oz [vegetable stock](Vegetable%20Stock)
-* 1 cup [long-grain white rice](Rice#Long%20Grain)
+* 7 oz [long-grain white rice](Rice#Long%20Grain)
 * ¼ teaspoon [[salt]]
 * ¼ teaspoon freshly ground [black pepper](Pepper#Black)
 
 ## Procedure
-In a medium pot with a tight-fitting lid, melt bacon fat in the oil over medium high.
+In a 1-&frac12 Qt. pot, melt bacon fat in the oil over medium high.
 
 Add onions and garlic and cook for 2 minutes.
 
 Add tomatoes with their juice, cover and simmer for 30 minutes.
 
-Add stock, bring to a boil and add rice, salt and pepper.
+Bring stock to a boil in 2-&frac12 Qt. pot. 
+
+Add rice, salt and pepper and add onion-tomato sauce.
 
 Cover and after it comes to a boil, lower to a gentle simmer and cook 20 minutes covered.
 
 Remove from heat and fluff with fork before serving.
+
+# Notes
+Group: [[Portuguese]]
+
+* 10/19/2023 surprisingly sweet.  Good reviews.
