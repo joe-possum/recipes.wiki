@@ -10,13 +10,13 @@
 * ¼ teaspoon freshly ground [black pepper](Pepper#Black)
 
 ## Procedure
-In a 1-&frac12 Qt. pot, melt bacon fat in the oil over medium high.
+In a 1-&frac12; Qt. pot, melt bacon fat in the oil over medium high.
 
 Add onions and garlic and cook for 2 minutes.
 
 Add tomatoes with their juice, cover and simmer for 30 minutes.
 
-Bring stock to a boil in 2-&frac12 Qt. pot. 
+Bring stock to a boil in 2-&frac12; Qt. pot. 
 
 Add rice, salt and pepper and add onion-tomato sauce.
 
