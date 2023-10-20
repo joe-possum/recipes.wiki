@@ -1,4 +1,4 @@
-## ingredients
+## Ingredients
 * 2 tablespoons extra virgin [olive oil](Olive#Oil)
 * 1 tablespoon [pork lard](Pork#Lard)
 * 2 [yellow onion](Onion#Yellow)
@@ -24,7 +24,7 @@ Cover and after it comes to a boil, lower to a gentle simmer and cook 20 minutes
 
 Remove from heat and fluff with fork before serving.
 
-# Notes
+## Notes
 Group: [[Portuguese]]
 
 * 10/19/2023 surprisingly sweet.  Good reviews.
