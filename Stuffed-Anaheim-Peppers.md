@@ -16,13 +16,13 @@
 * 2 cups grated [jack cheese](Cheese#monterey-jack)
 
 # Procedure
-Half peppers lengthwise.
-
 Sauté onion and turkey until brown.
 
 Add garlic, tomatoes and spices.  Cook additional 10 minutes.
 
 Transfer to bowl and mix with half cheese.
+
+Half peppers lengthwise.
 
 Stuff peppers and top with remaining cheese.
 
@@ -32,3 +32,5 @@ Bake until cheese is golden brown.
 
 # Notes
 * [ref: A Red Spatula, Stuffed Anaheim Peppers](https://aredspatula.com/stuffed-anaheim-pepper-recipe/)
+
+* 10/20/2023 Cooking time in oven probably around 25-30 minutes for peppers to soften a little. 
