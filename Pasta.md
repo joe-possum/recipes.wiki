@@ -8,6 +8,11 @@
 ### Recipes
 * [[Creamy Shrimp Pasta]]
 
+## Linguine
+* [H-E-B](https://www.heb.com/search/?q=linguine)
+### Recipes
+* [[Chard and Bacon Linguine]]
+
 ## Rotini
 * [HEB](https://www.heb.com/search/?q=rotini)
 ### Recipes
