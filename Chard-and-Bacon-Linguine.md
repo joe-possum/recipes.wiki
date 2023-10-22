@@ -4,7 +4,7 @@
 * 4 [bacon](Pork#bacon) strips, chopped
 * 4 [[garlic]] cloves, minced
 * 4 oz cup [chicken stock](Stock#chicken)
-* 4 oz cup dry white [wine](Wine#dry)
+* 4 oz cup dry white [wine](Wine#white-dry)
 * 1/4 teaspoon salt
 * 6 cups chopped [[Swiss chard]] (about 6 ounces)
 * 1/3 cup shredded [Parmesan cheese](Cheese#parmesan)
