@@ -34,6 +34,7 @@
 * [H-E-B](https://www.heb.com/search/?q=Parmesan%20Cheese)
 ### Recipes
 * [[Artichoke, Jalapeño and Parmesan Dip]]
+* [[Chard and Bacon Linguine]]
 * [[Onion Pie]]
 * [[Rotini with Spinach and Asiago Cheese]]
 
