@@ -4,6 +4,7 @@
 * [[Artichoke and Sun Dried Tomato Pasta]]
 * [[Blackened Shrimp]]
 * [[Cabbage Rolls in Tomato Broth]]
+* [[Chard and Bacon Linguine]]
 * [[Chicken Saag]]
 * [[Chicken Vindaloo]]
 * [[Chile Verde]]
