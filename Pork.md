@@ -1,4 +1,5 @@
 ## Bacon
+* [H-E-B](https://www.heb.com/search/?q=bacon)
 ### Recipes
 * [[Bacon Wrapped Lil' Smokies]]
 * [[Chard and Bacon Linguine]]
