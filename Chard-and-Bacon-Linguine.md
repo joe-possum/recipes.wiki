@@ -2,7 +2,7 @@
 
 * 8 ounces uncooked whole wheat [linguine](Pasta#linguine)
 * 4 [bacon](Pork#bacon) strips, chopped
-* 4 [garlic] cloves, minced
+* 4 [[garlic]] cloves, minced
 * 4 oz cup [chicken stock](Stock#chicken)
 * 4 oz cup dry white [wine](Wine#dry)
 * 1/4 teaspoon salt
