@@ -1,6 +1,7 @@
 ## Bacon
 ### Recipes
 * [[Bacon Wrapped Lil' Smokies]]
+* [[Chard and Bacon Linguine]]
 * [[Chicken Pot Pie]]
 
 ## Shoulder
