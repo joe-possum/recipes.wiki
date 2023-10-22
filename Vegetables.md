@@ -16,4 +16,5 @@
 * [[Potatoes]]
 * [[Spinach]]
 * [[Squash]]
+* [[Swiss Chard]]
 * [[Tomatoes]]
