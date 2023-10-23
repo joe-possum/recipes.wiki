@@ -51,6 +51,7 @@
 * [[1406 Pork Tenderloin Chili]]
 * [[Chicken Saag]]
 * [[Chile Verde]]
+* [[Honey Jalapeño Chicken Thighs]]
 * [[Thai Basil Coconut Rice]]
 
 ## Kashmiri
