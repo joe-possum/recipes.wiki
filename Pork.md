@@ -7,6 +7,9 @@
 
 ## Boston Butt
 * [H-E-B Bone-In](https://www.heb.com/product-detail/h-e-b-pork-butt-roast-bone-in-avg-4-16-lbs/372765)
+### Recipes
+* [[Cuban Smoked Pork]]
+
 ## Shoulder
 * [H-E-B](https://www.heb.com/search/?q=Pork%20Shoulder)
 
