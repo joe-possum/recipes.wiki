@@ -42,6 +42,7 @@
 * [HEB](https://www.heb.com/search/?q=scallions)
 ### Recipes
 * [[Carrot Ginger Soup with Roasted Vegetables]]
+* [[Honey Jalapeño Chicken Thighs]]
 * [[Thai Basil Coconut Rice]]
 * [[Thai Green Curry Chicken]]
 
