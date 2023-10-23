@@ -14,6 +14,7 @@
 * [[Grilled Chicken]]
 * [[Grilled Chicken Tikka Kebabs]]
 * [[Grilled Mushroom Kabobs]]
+* [[Honey Jalapeño Chicken Thighs]]
 * [[Mexican Rice]]
 * [[Pumpkin and Red Lentil Soup]]
 * [[Rajas con Queso]]
