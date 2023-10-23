@@ -9,6 +9,7 @@
 * [[Chicken Vindaloo]]
 * [[Chile Verde]]
 * [[Creamy Shrimp Pasta]]
+* [[Cuban Smoked Pork]]
 * [[Grilled Baked Potato]]
 * [[Grilled Chicken]]
 * [[Grilled Chicken Tikka Kebabs]]
