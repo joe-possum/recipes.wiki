@@ -21,3 +21,6 @@ Blend marinade ingredients.
 Place pork in large ziplock, add marinade.  Marinate at least 8 hours.
 
 Grill pork at 200&deg;F for at least 1-&frac; hours / pound.
+
+# Notes
+[ref: H-E-B Cuban Smoked Pork Tacos](https://www.heb.com/recipe/recipe-item/cuban-smoked-pork-tacos/1398803582394)
