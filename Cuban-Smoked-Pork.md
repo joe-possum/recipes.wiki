@@ -4,7 +4,7 @@
 
 # Ingredients
 
-* Boston Butt Pork Roast Bone-In 
+* Bone-In [Boston Butt](Pork#boston-butt) Pork Roast  
 ## Marinade
 * 3 oz [lime juice](Lime#juice) 
 * 4 oz [[garlic]]  
@@ -20,7 +20,7 @@ Blend marinade ingredients.
 
 Place pork in large ziplock, add marinade.  Marinate at least 8 hours.
 
-Grill pork at 200&deg;F for at least 1-&frac; hours / pound.
+Grill pork at 200&deg;F for at least 1-&frac12; hours / pound.
 
 # Notes
 [ref: H-E-B Cuban Smoked Pork Tacos](https://www.heb.com/recipe/recipe-item/cuban-smoked-pork-tacos/1398803582394)
