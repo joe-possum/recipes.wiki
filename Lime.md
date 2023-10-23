@@ -3,5 +3,5 @@
 ### Recipes
 * [[Chile Verde]]
 * [[Grilled Chicken Tikka Kebabs]]
-* [[Thai Basil Shrimp]]
 * [[Cuban Smoked Pork]]
+* [[Thai Basil Shrimp]]
