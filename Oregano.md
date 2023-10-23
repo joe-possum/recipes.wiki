@@ -1,6 +1,7 @@
 ### Recipes
 * [[1406 Pork Tenderloin Chili]]
 * [[Blackened Shrimp]]
+* [[Cuban Smoked Pork]]
 * [[Kolokythokeftedes]]
 * [[Linguiça Sausage]]
 * [[Marinated Tuna Steak]]
