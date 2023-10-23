@@ -1,15 +1,20 @@
+## Meta
+* 25 minutes @ 400&deg;F
+ 
+## Ingredients
+
 * 1 cup all-purpose flour
 * 1 cup yellow cornmeal
-* ⅔ cup granulated sugar
+* 3 oz granulated sugar
 * 1 teaspoon salt
 * 3 ½ teaspoons baking powder
-* ⅓ cup neutral oil or melted butter
+* 5 tbsp melted butter
 * 1 large egg
 * 1 cup milk
 
 ## Procedure
 
-Grease a 9-inch round cake pan or cast iron skillet well and set aside. Preheat the oven to 400 degrees.
+Grease a 1&frac12; Qt loaf dish with bacon lard and set aside. Preheat the oven to 400 degrees.
 
 In a medium mixing bowl, add the flour, cornmeal, sugar, salt, and baking powder. Whisk to combine well.
 
