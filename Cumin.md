@@ -3,6 +3,7 @@
 * [[Blackened Shrimp]]
 * [[Chicken Saag]]
 * [[Chicken Vindaloo]]
+* [[Cuban Smoked Pork]]
 * [[Grilled Chicken Tikka Kebabs]]
 * [[Musaka]]
 * [[Pumpkin and Red Lentil Soup]]
