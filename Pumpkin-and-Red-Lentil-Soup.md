@@ -16,11 +16,12 @@
 * 1 cup chopped [[cilantro]] plus extra for topping
 
 # Procedure
-Sauté onions and celery 3-5 minutes
+
+InstantPot: Sauté onions and celery 3-5 minutes
 
 Add garlic 30 - 60 seconds
 
-Add other ingredients.  Cook 25-35 minutes.
+Add other ingredients.  Soup program for 5 minutes.  Allow to natural decompress, 20-30 minutes.
 
 # Notes
 [ref: A Red Spatula, Pumpkin and Red Lentil Soup](https://aredspatula.com/southwestern-veggie-soup-with-pumpkin-and-lentils/)
