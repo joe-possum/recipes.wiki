@@ -4,6 +4,7 @@
 * [[Carrots]]
 * [[Cauliflower]]
 * [[Celery]]
+* [[Collard Greens]]
 * [[Corn]]
 * [[Cucumber]]
 * [[Eggplant]]
