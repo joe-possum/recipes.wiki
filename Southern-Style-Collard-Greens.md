@@ -1,7 +1,7 @@
 # Ingredients
 
 * 6 oz hickory-smoked [bacon](Pork#bacon) slices, finely chopped
-* 1 medium-size sweet onions, finely chopped
+* 1 medium-size sweet [onions](Onion#sweet), finely chopped
 * 6 oz [smoked ham](Pork#ham), chopped
 * 3 [[garlic]] cloves, finely chopped
 * 48 oz [chicken broth](Chicken#broth) (1 oz Better Than Boullion)
