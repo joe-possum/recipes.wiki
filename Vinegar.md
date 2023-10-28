@@ -1,3 +1,8 @@
+## Apple Cider
+* [H-E-B 32 oz](https://www.heb.com/product-detail/bragg-organic-apple-cider-vinegar-32-oz/184256)
+### Recipes
+* [[Southern-Style Collard Greens]]
+
 ## Red Wine
 * [HEB](https://www.heb.com/search/?q=Red%20Wine%20Vinegar)
 ### Recipes
