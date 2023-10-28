@@ -6,7 +6,7 @@
 * 3 [[garlic]] cloves, finely chopped
 * 48 oz [chicken broth](Chicken#broth) (1 oz Better Than Boullion)
 * 2x 12 oz bunches fresh [[collard greens]], washed and trimmed
-* 1-&frac12; oz apple cider vinegar
+* 1-&frac12; oz [apple cider vinegar](Vinegar#apple-cider)
 * 1 tsp. table salt
 * &frac12; tsp. pepper
 
