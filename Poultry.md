@@ -1,4 +1,4 @@
-## Ingredients
+* [[Chicken]]
 ### Whole
 * [[Rosemary Citrus Cornish Hens]]
 * [[Brine for 6 lb chicken]]
