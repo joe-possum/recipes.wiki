@@ -1,15 +1,14 @@
 # Ingredients
 
-* 12 hickory-smoked bacon slices, finely chopped
-* 2 medium-size sweet onions, finely chopped
-* 3/4 lb. smoked ham, chopped
-* 6 garlic cloves, finely chopped
-* 3 (32-oz.) containers chicken broth
-* 3 (1-lb.) packages fresh collard greens, washed and trimmed
-* 1/3 cup apple cider vinegar
-* 1 Tbsp. sugar
+* 6 oz hickory-smoked [bacon](Pork#bacon) slices, finely chopped
+* 1 medium-size sweet onions, finely chopped
+* 6 oz [smoked ham](Pork#ham), chopped
+* 3 [[garlic]] cloves, finely chopped
+* 48 oz [chicken broth](Chicken#broth) (1 oz Better Than Boullion)
+* 2x 12 oz bunches fresh [[collard greens]], washed and trimmed
+* 1-&frac12; oz apple cider vinegar
 * 1 tsp. table salt
-* 3/4 tsp. pepper
+* &frac12; tsp. pepper
 
 # Procedure
 
