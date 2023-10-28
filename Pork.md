@@ -10,6 +10,8 @@
 ### Recipes
 * [[Cuban Smoked Pork]]
 
+## Ham
+
 ## Shoulder
 * [H-E-B](https://www.heb.com/search/?q=Pork%20Shoulder)
 
