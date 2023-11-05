@@ -14,6 +14,7 @@
 * [H‑E‑B Medium Grain White Enriched Rice 32 oz](https://www.heb.com/product-detail/h-e-b-medium-grain-white-enriched-rice-2-lb/126860) (7 oz / cup)
 ### Recipes
 * [[Cabbage Rolls in Tomato Broth]]
+* [[Lebanese Rice]]
 
 # Short Grain
 ## Arborio
