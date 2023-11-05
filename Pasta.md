@@ -21,3 +21,8 @@
 ## Macaroni
 ### Recipes
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
+
+## Vermicelli
+* [H-E-B](https://www.heb.com/search/?q=Vermicelli)
+### Recipes
+* [[Lebanese Rice]]
