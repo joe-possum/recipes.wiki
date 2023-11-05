@@ -1,14 +1,20 @@
 # Instructions
-* 1 teaspoon vegetable oil
-* 1 (5-ounce) box [Q and Q Fideo](Pasta#Vermicelli)
-* 1 pound [ground turkey](Turkey#ground)
+* 4 cups cooked pinto beans plus the broth
+* 7 oz [vermicelli noodles](Pasta#Vermicelli)
+* 1 lb [ground turkey](Turkey#ground)
+* 3 [gold potatoes](Potatoes#gold)
 * 4 ounces [tomato sauce](Tomatoes#sauce)
+* 1/4 piece of a white onion
+* 2 garlic cloves peeled
+* 1 bay leaf
 * 1 tablespoon [onion powder](Onion#powder)
 * 1 teaspoon [garlic powder](Garlic#powder)
-* 12 oz water
-* 12 oz chicken stock (&frac13; oz [Better Than Boullion](Chicken#broth))
-* 2 cups [pinto beans](Beans#pinto), freshly cooked or, if canned, drained and rinsed
-* Salt and pepper to taste
+* 1 tsp ground [[cumin]]
+* &frac12; oz [Better Than Boullion](Chicken#broth)
+* salt to taste
+* black pepper to taste
+* 1 tbs vegetable oil
+* 4 1/2 cups water
 
 # Procedure
 Brown turkey.  Add potatoes.
@@ -18,3 +24,6 @@ Sauté vermicelli to golden brown.
 Add tomato sauce, water, stock, and spices.  Bring to boil.  Simmer 10 minutes.
 
 Add beans.
+
+# Notes
+[ref: Trift and Spice: Fideo Loco Recipe](https://thriftandspice.com/fideo-loco/)
