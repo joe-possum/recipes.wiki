@@ -1,5 +1,5 @@
 # Instructions
-* 4 cups cooked pinto beans plus the broth
+* 4 cups cooked [pinto beans](Beans#pinto) plus the broth
 * 7 oz [vermicelli noodles](Pasta#Vermicelli)
 * 1 lb [ground turkey](Turkey#ground)
 * 3 [gold potatoes](Potatoes#gold)
