@@ -3,7 +3,7 @@
 * 7 oz [vermicelli noodles](Pasta#Vermicelli)
 * 1 lb [ground turkey](Turkey#ground)
 * 3 [gold potatoes](Potatoes#yukon-gold)
-* 4 ounces [tomato sauce](Tomatoes#sauce)
+* 8 ounces [tomato sauce](Tomatoes#sauce)
 * 1/4 piece of a white onion
 * 2 garlic cloves peeled
 * 1 bay leaf
@@ -17,13 +17,15 @@
 * 4 1/2 cups water
 
 # Procedure
-Brown turkey.  Add potatoes.
+Brown turkey.
+
+Add potatoes, salt and pepper.
+
+Blend tomatoes/sauce with garlic, onion, boullion and spices.
 
 Sauté vermicelli to golden brown.
 
-Add tomato sauce, water, stock, and spices.  Bring to boil.  Simmer 10 minutes.
-
-Add beans.
+Add tomato blend, turkey and potatoes, bean, water, and spices.  Bring to boil.  Simmer 10 minutes.
 
 # Notes
 [ref: Trift and Spice: Fideo Loco Recipe](https://thriftandspice.com/fideo-loco/)
