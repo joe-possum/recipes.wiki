@@ -25,4 +25,5 @@
 ## Vermicelli
 * [H-E-B](https://www.heb.com/search/?q=Vermicelli)
 ### Recipes
+* [[Fideo Loco]]
 * [[Lebanese Rice]]
