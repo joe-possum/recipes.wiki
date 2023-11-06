@@ -2,7 +2,7 @@
 * 4 cups cooked [pinto beans](Beans#pinto) plus the broth
 * 7 oz [vermicelli noodles](Pasta#Vermicelli)
 * 1 lb [ground turkey](Turkey#ground)
-* 3 [gold potatoes](Potatoes#gold)
+* 3 [gold potatoes](Potatoes#yukon-gold)
 * 4 ounces [tomato sauce](Tomatoes#sauce)
 * 1/4 piece of a white onion
 * 2 garlic cloves peeled
