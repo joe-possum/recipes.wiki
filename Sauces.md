@@ -16,6 +16,11 @@
 ### Recipes
 * [[Thai Stir Fried Spinach With Garlic and Peanuts]]
 
+## Teriyaki
+* [H-E-B Kikkoman Teriyaki Marinade and Sauce 10 oz](https://www.heb.com/product-detail/kikkoman-teriyaki-marinade-and-sauce-10-oz/129452)
+### Recipes
+* [[Sautéd Mushrooms]]
+
 ## Worcestershire
 * [H-E-B](https://www.heb.com/search/?q=Worcestershire%20Sauce)
 ### Recipes
