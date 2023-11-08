@@ -5,3 +5,4 @@
 * [[Chicken Pot Pie]]
 * [[Creamed Spinach and Mushrooms]]
 * [[Grilled Mushroom Kabobs]]
+* [[Sautéd Mushrooms]]
