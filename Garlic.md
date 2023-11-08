@@ -19,6 +19,7 @@
 * [[Pumpkin and Red Lentil Soup]]
 * [[Rajas con Queso]]
 * [[Saag Aloo]]
+* [[Sautéd Mushrooms]]
 * [[Sesame Chicken with Cashews]]
 * [[Stuffed Anaheim Peppers]]
 * [[Swedish Meatballs (Turkey)]]
@@ -30,3 +31,8 @@
 * [H-E-B](https://www.heb.com/search/?q=Garlic%20Powder)
 ### Recipes
 * [[Swedish Meatballs (Turkey)]]
+
+## Salt
+* [H-E-B](https://www.heb.com/search/?q=garlic%20salt)
+### Recipes
+* [[Sautéd Mushrooms]]
