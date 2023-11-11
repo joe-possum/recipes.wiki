@@ -8,7 +8,7 @@
 * &frac16; oz [sesame oil](Sesame#oil)
 * &frac12; teaspoon grated [ginger](Ginger#fresh)
 * 2 oz water
-* 1 Tablespoon [[cornstarch]]
+* 1 Tablespoon [cornstarch](Flour#cornstarch)
 * salt and pepper
 * Sesame seeds and green onions for garnish
 
