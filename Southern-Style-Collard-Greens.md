@@ -18,6 +18,8 @@ Fry diced bacon to near crispness in skillet.  10 minutes.
 
 Add ham and onion and sauté for 10 minutes.
 
+Add garlic and briefly sauté.
+
 Dump skillet into pot of chicken broth.  Add remaining ingredients.
 
 Simmer for 2 hours.
