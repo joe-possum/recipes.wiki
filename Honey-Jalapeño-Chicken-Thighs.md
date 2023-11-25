@@ -3,7 +3,7 @@
 ## Marinade
 * 3 oz cup [[honey]]
 * 2 oz [soy sauce](Sauces#soy)
-* 1 oz extra virgin [olive oil](Olive#oil)
+* 1 oz extra virgin [olive oil](Olives#oil)
 * 3 [[garlic]] cloves pressed
 * 2 [green onion](Onion#scallion), thinly sliced (tops included) reserve some for garnish (optional)
 * 4 large [jalapeño peppers](Peppers#jalapeño) seeds and core removed and thinly sliced or minced
