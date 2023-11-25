@@ -2,7 +2,7 @@
 * 4 [dried pasilla chilies](Peppers#Pasilla), seeds and stems removed 
 * 3 [garlic] 
 * 12 oz [frozen orange juice](Orange#Juice) 
-* 3 Tbsp [olive oil](Olive#Oil) 
+* 3 Tbsp [olive oil](Olives#Oil) 
 * 1/2 Tsp salt 
 * 4 oz water 
 * 10 bamboo skewers 
