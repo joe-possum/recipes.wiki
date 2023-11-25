@@ -7,6 +7,7 @@
 ## Soy
 * [H-E-B Kikkoman Soy Sauce](https://www.heb.com/product-detail/kikkoman-soy-sauce-10-oz/129450)
 ### Recipes
+* [[Brussels Sprouts with Garlic, Balsamic and Soy]]
 * [[Honey Jalapeño Chicken Thighs]]
 * [[Okra with Ginger Soy Sauce]]
 * [[Thai Creamy Chickpea Curry]]
