@@ -12,6 +12,6 @@
 ## Balsamic
 * [H-E-B 500mL](https://www.heb.com/product-detail/h-e-b-organics-balsamic-vinegar-of-modena-3-leaf-16-9-oz/1786741)
 ### Recipes
-* [[Brussels Sprouts With Garlic, Balsamic and Soy]]
+* [[Brussels Sprouts with Garlic, Balsamic and Soy]]
 * [[Grilled Mushroom Kabobs]]
 
