@@ -8,7 +8,7 @@
 * &frac12; teaspoon [[salt]]
 * &frac14; teaspoon [pepper](Pepper#Black)
 * 16 oz [shrimp](Seafood#Shrimp) (uncooked, peeled)
-* &frac12; tablespoon [olive oil](Olive#Oil)
+* &frac12; tablespoon [olive oil](Olives#Oil)
 * 2 cloves [garlic](Garlic#Fresh) (minced)
 ### Optional garnish
 * [[cilantro]] (fresh, chopped)
