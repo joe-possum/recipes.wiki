@@ -2,7 +2,7 @@
 * 90 minutes
 ## Ingredients
 * 4 [russet potatoes](Potatoes#Russet) (about 8 oz. each)
-* 1 tablespoon extra-virgin [olive oil](Olive#Oil)
+* 1 tablespoon extra-virgin [olive oil](Olives#Oil)
 * ½ teaspoon [ground pepper](Pepper#Black)
 * ½ teaspoon [garlic powder](Garlic#Powder)
 * ½ teaspoon [paprika](Peppers#Paprika)
