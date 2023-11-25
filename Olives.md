@@ -4,6 +4,7 @@
 * [[Artichoke and Sun Dried Tomato Pasta]]
 
 ## Oil
+* [H-E-B 16.9 oz Spanish Extra-Virgin](https://www.heb.com/product-detail/central-market-cold-pressed-spanish-extra-virgin-olive-oil/1820408)
 ### Recipes
 * [[Blackened Shrimp]]
 * [[Brussels Sprouts with Garlic, Balsamic and Soy]]
