@@ -3,7 +3,7 @@
 
 ## Ingredients
 * 2 oz fresh [lime juice](Lime#juice) (from about 3 limes), plus wedges for serving
-* 2 oz [olive oil](Olive#oil), plus more for the grill
+* 2 oz [olive oil](Olives#oil), plus more for the grill
 * 1-&frac12; oz [Thai red curry paste](Thai%20Curry%20Paste#red)
 * 1 oz [fish sauce](Sauces#fish)
 * 2 cups fresh [[basil]]
