@@ -3,7 +3,7 @@
 * Tablespoon [olive oil](Olive#oil)
 * 4 oz [soy sauce](Sauces#soy)
 * 2 oz [brown sugar](Sugar#brown)
-* &frac12; [Apple Cider Vinegar](Vinegar#apple-cider)
+* &frac12; oz [Apple Cider Vinegar](Vinegar#apple-cider)
 * 1 [[garlic]] clove minced
 * &frac16; oz [sesame oil](Sesame#oil)
 * &frac12; teaspoon grated [ginger](Ginger#fresh)
