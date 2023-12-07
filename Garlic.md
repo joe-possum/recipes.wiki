@@ -32,6 +32,7 @@
 * [H-E-B](https://www.heb.com/search/?q=Garlic%20Powder)
 ### Recipes
 * [[Swedish Meatballs (Turkey)]]
+* [[Turkey Sausage]]
 
 ## Salt
 * [H-E-B](https://www.heb.com/search/?q=garlic%20salt)
