@@ -3,3 +3,4 @@
 ### Recipes
 * [[Fideo Loco]] 16 oz
 * [[Stuffed Anaheim Peppers]] 16 oz
+* [[Turkey Sausage]] 16 oz
