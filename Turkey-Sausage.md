@@ -1,0 +1,17 @@
+# Ingredients
+* 16 oz [[turkey]] chopped
+* 1 tsp [rubbed sage](Sage#rubbed)
+* &frac12; teaspoon of thyme
+* &frac12; teaspoon of garlic powder
+* &frac12; teaspoon of onion powder
+* &frac12; teaspoon of ground ginger
+* &frac12; teaspoon of salt
+* &frac12; teaspoon of black pepper
+* Pinch of cayenne pepper (optional)
+
+# Procedure
+Blend spices together.
+
+Coat chopped turkey with spice blend.
+
+Pass through grinder.
