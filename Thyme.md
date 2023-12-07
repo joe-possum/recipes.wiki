@@ -2,6 +2,7 @@
 * [H-E-B 0.7 oz](https://www.heb.com/product-detail/h-e-b-thyme-whole/1622321)
 ### Recipes
 * [[Catfish Fillets With Mushroom Sauce]]
+* [[Turkey Sausage]]
 
 ## Fresh
 * [H-E-B](https://www.heb.com/search/?q=thyme)
