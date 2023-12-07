@@ -15,3 +15,6 @@ Blend spices together.
 Coat chopped turkey with spice blend.
 
 Pass through grinder.
+
+# Notes
+[ref Southern Home Express, Best Easy Homemade Turkey Sausage Recipe](https://southernhomeexpress.com/turkey-sausage/)
