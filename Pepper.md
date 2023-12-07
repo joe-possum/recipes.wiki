@@ -10,6 +10,7 @@
 * [[Sautéd Mushrooms]]
 * [[Spinach Frittata]]
 * [[Swedish Meatballs (Turkey)]]
+* [[Turkey Sausage]]
 
 ## White
 * [H-E-B 2.11 oz ground](https://www.heb.com/product-detail/central-market-organics-ground-white-pepper/977554)
