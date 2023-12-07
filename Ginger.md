@@ -12,3 +12,7 @@
 * [[Thai Coconut Curry]]
 * [[Thai Coconut Rice]]
 * [[Thai Green Curry Chicken]]
+
+## Ground
+### Recipes
+* [[Turkey Sausage]]
