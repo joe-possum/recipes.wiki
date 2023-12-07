@@ -19,6 +19,7 @@
 ### Recipes
 * [[Grilled Chicken]]
 * [[Stuffed Anaheim Peppers]]
+* [[Turkey Sausage]]
 
 ## Red
 * [HEB](https://www.heb.com/product-detail/h-e-b-texas-roots-fresh-red-onions/2051110)
