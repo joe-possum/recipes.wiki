@@ -1,5 +1,3 @@
-* [[Panroasted Couliflower and Olives]]
-
 # Ingredients
 * 1 head of [[cauliflower]], cut into florets
 * 3 tablespoons Olive Oil
@@ -21,3 +19,5 @@ Add olives to cauliflower, air fry additional 15 minutes.
 
 Plate, sprinkle pine nuts and orange zest.
 
+# Notes
+[ref: Delallo, Pan-Roasted Cauliflower And Olives](https://www.delallo.com/recipe/panroasted-cauliflower-and-olives/)
