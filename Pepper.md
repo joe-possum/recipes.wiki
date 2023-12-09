@@ -5,6 +5,7 @@
 * [[Cuban Smoked Pork]]
 * [[Grilled Baked Potato]]
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
+* [[Pan Roasted Couliflower and Olives]]
 * [[Pumpkin and Red Lentil Soup]]
 * [[Rosemary Citrus Cornish Hens]] Marinade
 * [[Sautéd Mushrooms]]
