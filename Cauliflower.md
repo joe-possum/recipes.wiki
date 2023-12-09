@@ -1,3 +1,3 @@
 * [[Aloo Gobi]]
 * [[Cavolfiore Colla Balsamella]]
-* [[Pan-Roasted Couliflower and Olives]]
+* [[Pan%2dRoasted Couliflower and Olives]]
