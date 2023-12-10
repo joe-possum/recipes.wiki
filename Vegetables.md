@@ -17,5 +17,6 @@
 * [[Potatoes]]
 * [[Spinach]]
 * [[Squash]]
+* [String Beans](Beans#string-beans)
 * [[Swiss Chard]]
 * [[Tomatoes]]
