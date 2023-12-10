@@ -25,6 +25,6 @@
 * [[Fideo Loco]]
 
 ## String
-* [H-E-B]()
+* [H-E-B](https://www.heb.com/search/?q=string%20beans)
 ### Recipes
-* [[String Beans with Shallots]]
+* [[String Beans with Shallots]] 12 oz
