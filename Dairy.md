@@ -15,6 +15,7 @@
 * [[Grilled Mushroom Kabobs]]
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
 * [[Spinach Frittata]]
+* [[String Beans with Shallots]]
 * [[Swedish Meatballs (Turkey)]]
 * [[Thai Basil Coconut Rice]]
 
