@@ -5,7 +5,6 @@
 * 12 oz [string beans](Beans#string), trimmed
 * ½ teaspoon salt
 * ¼ teaspoon freshly ground [black pepper](Pepper#black)
-* Pinch sugar
 
 # Procedure
 Sauté shallots in large skillet, stirring frequently, until soft and translucent, about 8 minutes. Do not brown.
