@@ -1,3 +1,6 @@
+# Meta
+375&deg;F
+
 # Ingredients
 * 6 large [yellow onions](Onion#yellow), peeled
 * 2 oz cup extra virgin [olive oil](Olives#oil)
@@ -18,4 +21,5 @@ Arrange the onions on a serving dish; discard the cloves and sprinkle the capers
 
 # Notes
 [ref: Neapolitan Style Onions/Cipolle di Napoli](https://www.ciaoitalia.com/recipes/neapolitan-style-onions-cipolle-di-napoli)
+
 Groups: [[Italian]], [[Onion]], [Marsala](Wines#marsala)
