@@ -2,7 +2,7 @@
 * 6 large [yellow onions](Onion#yellow), peeled
 * 2 oz cup extra virgin [olive oil](Olives#oil)
 * 2 sprigs fresh [[thyme]]
-* 4 tablespoons [sweet Marsala wine](Wines#fortified)
+* 4 tablespoons [sweet Marsala wine](Wines#marsala)
 * 2 teaspoons [[capers]] in salt, well rinsed
 
 # Procedure
@@ -18,3 +18,4 @@ Arrange the onions on a serving dish; discard the cloves and sprinkle the capers
 
 # Notes
 [ref: Neapolitan Style Onions/Cipolle di Napoli](https://www.ciaoitalia.com/recipes/neapolitan-style-onions-cipolle-di-napoli)
+Groups: [[Italian]], [[Onion]], [Marsala](Wines#marsala)
