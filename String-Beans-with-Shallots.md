@@ -1,6 +1,6 @@
 # Ingredients
-* 2 tablespoons unsalted [[butter]]
-* 2 large [shallots](Onion#shallots), thinly sliced
+* 2 tablespoons [unsalted butter](Dairy#butter)
+* 2 large [[shallots]], thinly sliced
 * ½ cup water
 * 12 oz [string beans](Beans#string), trimmed
 * ½ teaspoon salt
