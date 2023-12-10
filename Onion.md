@@ -35,6 +35,7 @@
 * [[1406 Pork Tenderloin Chili]]
 * [[Chicken Vindaloo]]
 * [[Grilled Chicken]]
+* [[Neapolitan Style Onion]]
 * [[Saag Aloo]]
 * [[Spinach Frittata]]
 * [[Spinach and Potatoes Andalucia]]
