@@ -28,3 +28,5 @@ Plate brussels sprouts.  Drizzle dressing over.
 
 # Notes
 [ref: NY Times, Air-Fryer Brussels Sprouts With Garlic, Balsamic and Soy](https://cooking.nytimes.com/recipes/1020126-air-fryer-brussels-sprouts-with-garlic-balsamic-and-soy)
+
+Groups: [[Sides]]
