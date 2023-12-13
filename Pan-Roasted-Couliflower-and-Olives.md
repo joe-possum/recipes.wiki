@@ -21,3 +21,5 @@ Plate, sprinkle pine nuts and orange zest.
 
 # Notes
 [ref: Delallo, Pan-Roasted Cauliflower And Olives](https://www.delallo.com/recipe/panroasted-cauliflower-and-olives/)
+
+Groups: [[Sides]], [[Italian]]
