@@ -15,3 +15,5 @@ Remove the lid and increase the heat. Cook, stirring frequently, until the liqui
 
 # Notes
 [ref Once Upon a Chef, French Green Beans with Shallots](https://www.onceuponachef.com/recipes/french-string-beans-with-shallots.html)
+
+Groups: [[Sides]]
