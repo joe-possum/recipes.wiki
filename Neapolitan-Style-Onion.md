@@ -22,4 +22,4 @@ Arrange the onions on a serving dish; discard the cloves and sprinkle the capers
 # Notes
 [ref: Neapolitan Style Onions/Cipolle di Napoli](https://www.ciaoitalia.com/recipes/neapolitan-style-onions-cipolle-di-napoli)
 
-Groups: [[Italian]], [[Onion]], [Marsala](Wines#marsala)
+Groups: [[Italian]], [[Onion]], [Marsala](Wines#marsala), [[Sides]]
