@@ -16,5 +16,5 @@
 * [[Grilled Baked Potato]]
 * [[Grilled Shrimp with Ancho Pasilla Sauce]]
 * [[Honey Jalapeño Chicken Thighs]]
-* [[Pan Roasted Couliflower and Olives]]
+* [[Pan Roasted Cauliflower and Olives]]
 * [[Thai Basil Shrimp]]
