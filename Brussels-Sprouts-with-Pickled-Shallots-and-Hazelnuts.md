@@ -1,14 +1,14 @@
 ## INGREDIENTS
-* 2 oz red wine vinegar
-* 1 oz honey
-* 2 sprigs thyme, plus 1 tablespoon leaves
-* 3 shallots (2 thinly sliced and 1 chopped), divided
-* 6 tbsp.  olive oil, divided
-* 2 lb. Brussels sprouts, halved
-* 1 garlic clove, chopped
+* 2 oz red wine [vinegar](Vinegar#wine)
+* 1 oz [[honey]]
+* 2 sprigs [[thyme]], plus 1 tablespoon leaves
+* 3 [[shallots]] (2 thinly sliced and 1 chopped), divided
+* 6 tbsp.  [olive oil](Olives#oil), divided
+* 2 lb. [[Brussels sprouts]], halved
+* 1 [[garlic]] clove, chopped
 * Kosher salt and freshly ground black pepper
-* 1 tbsp. unsalted butter
-* 4 oz toasted hazelnuts
+* 1 tbsp. unsalted [butter](Dairy#butter)
+* 4 oz toasted [hazelnuts](Nuts#hazelnuts)
 
 ## DIRECTIONS
 
