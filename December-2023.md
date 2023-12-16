@@ -22,7 +22,7 @@
 ## <a name=14>Thursday, December 14</a>
 ## <a name=15>Friday, December 15</a>
 ## <a name=16>Saturday, December 16</a>
-[[Creamy Shrimp Pasta]] with [[Pan Roasted Cauliflower and Olives]]
+[[Creamy Shrimp Pasta]]+mushrooms with [[Pan Roasted Cauliflower and Olives]]
 ## <a name=17>Sunday, December 17</a>
 [[Thai Coconut Curry]] with [[Neapolitan Style Onion]]
 ## <a name=18>Monday, December 18</a>
