@@ -22,12 +22,13 @@
 ## <a name=14>Thursday, December 14</a>
 ## <a name=15>Friday, December 15</a>
 ## <a name=16>Saturday, December 16</a>
-[[Creamy Shrimp Pasta]]
+[[Creamy Shrimp Pasta]] with [[Pan Roasted Cauliflower and Olives]]
 ## <a name=17>Sunday, December 17</a>
-[[Thai Coconut Curry]]
+[[Thai Coconut Curry]] with [[Neapolitan Style Onion]]
 ## <a name=18>Monday, December 18</a>
 Fish with [[String Beans with Shallots]]
 ## <a name=19>Tuesday, December 19</a>
+[[Spaghetti with Tuna, Capers and Lemon]] with [[Brussels Sprouts with Pickled Shallots and Hazelnuts]]
 ## <a name=20>Wednesday, December 20</a>
 ## <a name=21>Thursday, December 21</a>
 ## <a name=22>Friday, December 22</a>
