@@ -27,7 +27,7 @@
 * [H-E-B Taylor Dry Sherry](https://www.heb.com/product-detail/taylor-dry-sherry-wine-750-ml/221271)
 ### Recipes
 * [[Chicken Alfredo]]
-## Masala
+## Marsala
 * [H-E-B Taylor Marsala](https://www.heb.com/product-detail/taylor-marsala-750-ml/1702057)
 ### Recipes
 * [[Neapolitan Style Onion]]
