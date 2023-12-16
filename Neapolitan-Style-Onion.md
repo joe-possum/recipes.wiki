@@ -5,7 +5,7 @@
 * 6 large [yellow onions](Onion#yellow), peeled
 * 2 oz cup extra virgin [olive oil](Olives#oil)
 * 2 sprigs fresh [[thyme]]
-* 4 tablespoons [sweet Marsala wine](Wines#marsala)
+* 4 tablespoons [sweet Marsala wine](Wine#marsala)
 * 2 teaspoons [[capers]] in salt, well rinsed
 
 # Procedure
