@@ -2,5 +2,5 @@
 * [[Brussels Sprouts with Pancetta and Chestnuts]]
 * [[Creamed Spinach and Mushrooms]]
 * [[Neapolitan Style Onion]]
-* [[Pan Roasted Couliflower and Olives]]
+* [[Pan Roasted Cauliflower and Olives]]
 * [[String Beans with Shallots]]
