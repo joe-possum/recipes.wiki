@@ -1,5 +1,5 @@
 ## INGREDIENTS
-* 2 oz red wine [vinegar](Vinegar#wine)
+* 2 oz red wine [vinegar](Vinegar#red-wine)
 * 1 oz [[honey]]
 * 2 sprigs [[thyme]], plus 1 tablespoon leaves
 * 3 [[shallots]] (2 thinly sliced and 1 chopped), divided
@@ -19,3 +19,6 @@ Preheat oven to 425°F. Toss together Brussels sprouts, garlic, chopped shallot,
 Melt butter in a small sauce-pan over medium heat. Cook, stirring occasionally, until light golden brown, 1 to 2 minutes. Add hazelnuts and toss to coat. Season with salt. 
 
 Serve Brussels sprouts topped with pickled shallots and hazelnuts.
+
+# Notes
+[ref: Country Living](https://www.countryliving.com/food-drinks/a29626519/brussels-sprouts-with-pickled-shallots-and-hazelnuts-recipe/)
