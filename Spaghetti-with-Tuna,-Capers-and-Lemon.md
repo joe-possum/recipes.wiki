@@ -10,7 +10,7 @@
 * Grinding coarse [black pepper](Pepper#black)
 * 2 oz fresh [lemon juice](Lemon#juice)
 * 5-&frac13; oz [spaghetti](Pasta#spaghetti)
-* 2 tablespoons minced [parsley]
+* 2 tablespoons minced [[parsley]]
 
 # Procedure
 Mince onion, garlic and capers together finely.
