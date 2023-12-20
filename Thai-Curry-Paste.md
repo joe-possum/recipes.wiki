@@ -2,7 +2,7 @@
 ### Recipes
 * [[Thai Green Curry Chicken]]
 
-## Red
+## Red 0.68 oz / tablespoon
 ### Recipes
 * [[Thai Coconut Curry]]
 * [[Thai Creamy Chickpea Curry]]
