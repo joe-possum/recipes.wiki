@@ -38,6 +38,7 @@ Fish with [[String Beans with Shallots]]
 * [[Jean Pierre's Cornbread Stuffing]]
 * [[Bacon Wrapped Lil' Smokies]]
 * [[Brussels Sprouts with Pickled Shallots and Hazelnuts]]
+* [[Spiced Cranberry Sauce with Orange and Star Anise]]
 ## <a name=25>Monday, December 25</a>
 ## <a name=26>Tuesday, December 26</a>
 ## <a name=27>Wednesday, December 27</a>
