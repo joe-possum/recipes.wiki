@@ -1,10 +1,10 @@
 ## INGREDIENTS
-* 4 whole allspice berries
-* 2 whole star anise
+* 4 whole [[allspice]] berries
+* 2 whole [[star anise]]
 * 6 oz sugar
 * 2 oz orange juice
-* 12 oz. fresh cranberries
-* Zest strips from 1/2 orange
+* 12 oz. fresh [[cranberries]]
+* Zest strips from 1/2 [[orange]]
 
 ## DIRECTIONS
 
