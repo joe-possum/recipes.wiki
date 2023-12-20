@@ -1,11 +1,11 @@
 ## INGREDIENTS
-* 6 tbsp. unsalted butter, at room temperature, divided, plus more for dish
-* 6 sweet potatoes (4 pounds)
+* 6 tbsp. [unsalted butter](Dairy#butter), at room temperature, divided, plus more for dish
+* 6 [[sweet potatoes]] (4 pounds)
 * 2 oz bourbon or whiskey
-* 4 tbsp. brown sugar
+* 4 tbsp. [brown sugar](Sugar#brown)
 * Kosher salt
-* 1 c. pecans, chopped
-* &frac34; tsp. ground cinnamon
+* 1 c. [pecans](Nuts#pecans), chopped
+* &frac34; tsp. ground [[cinnamon]]
 
 ## DIRECTIONS
 Preheat oven to 400°F. Lightly butter a 2-quart baking dish. 
