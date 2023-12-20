@@ -36,6 +36,7 @@ Fish with [[String Beans with Shallots]]
 ## <a name=24>Sunday, December 24</a>
 * [[Bourbon Yams]]
 * [[Jean Pierre's Cornbread Stuffing]]
+* [[Bacon Wrapped Lil' Smokies]]
 ## <a name=25>Monday, December 25</a>
 ## <a name=26>Tuesday, December 26</a>
 ## <a name=27>Wednesday, December 27</a>
