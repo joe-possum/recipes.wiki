@@ -1,18 +1,18 @@
 # Ingredients
-* 2/3 cup packed dark brown sugar
-* 2/3 cup molasses or sorghum syrup
+* 2/3 cup packed [dark brown sugar](Sugar#dark-brown)
+* 2/3 cup [[molasses]] or sorghum syrup
 * 2/3 cup boiling water
-* 1/4 cup cold unsalted butter, cubed
-* 1 tsp. baking soda
+* 1/4 cup cold unsalted [butter](Dairy#butter), cubed
+* 1 tsp. [[baking soda]]
 * 1/2 tsp. kosher salt
-* 1 large egg
-* 1 1/2 cups all-purpose flour, plus more for pan
-* 2 tsp. ground ginger
-* 1 tsp. ground cinnamon
-* 1/4 tsp. ground nutmeg
-* 1/4 tsp. ground allspice
-* 1/4 tsp. ground cloves
-* 1/4 tsp. black pepper
+* 1 large [egg](Eggs)
+* 1 1/2 cups all-purpose [flour](Wheat#flour), plus more for pan
+* 2 tsp. ground [[ginger]]
+* 1 tsp. ground [[cinnamon]]
+* 1/4 tsp. ground [[nutmeg]]
+* 1/4 tsp. ground [[allspice]]
+* 1/4 tsp. ground [[cloves]]
+* 1/4 tsp. [black pepper](Pepper#black)
 
 # Procedure
 Preheat oven to 350°F.
