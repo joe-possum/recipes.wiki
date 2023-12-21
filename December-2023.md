@@ -31,7 +31,9 @@ Fish with [[String Beans with Shallots]]
 [[Spaghetti with Tuna, Capers and Lemon]] with [[Brussels Sprouts with Pickled Shallots and Hazelnuts]]
 ## <a name=20>Wednesday, December 20</a>
 ## <a name=21>Thursday, December 21</a>
+* [[Carrot Ginger Soup with Roasted Vegetables]]
 ## <a name=22>Friday, December 22</a>
+Fish and potato
 ## <a name=23>Saturday, December 23</a>
 ## <a name=24>Sunday, December 24</a>
 * [[Bourbon Yams]]
