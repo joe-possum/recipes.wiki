@@ -8,4 +8,7 @@
 * [[Bourbon Yams]]
 
 ## Walnuts
+* [H‑E‑B Walnut Halves 16 oz](https://www.heb.com/product-detail/h-e-b-walnut-halves/4235562)
+### Recipes
 * [[Cranberry Bread]]
+* [[Jean Pierre's Cornbread Stuffing]]
