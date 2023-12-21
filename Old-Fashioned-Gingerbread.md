@@ -6,7 +6,7 @@
 * 1 tsp. [[baking soda]]
 * 1/2 tsp. kosher salt
 * 1 large [egg](Eggs)
-* 1 1/2 cups all-purpose [flour](Wheat#flour), plus more for pan
+* 1 1/2 cups all-purpose [[flour]], plus more for pan
 * 2 tsp. ground [[ginger]]
 * 1 tsp. ground [[cinnamon]]
 * 1/4 tsp. ground [[nutmeg]]
