@@ -1,5 +1,5 @@
 * 2 tablespoons butter
-* 8 oz sliced mushrooms
+* 8 oz sliced [[mushrooms]]
 * 2 tablespoons all-purpose flour, or as needed
 * 16 oz [chicken stock](Chicken%20Stock)
 * 1 pinch ground black pepper to taste
