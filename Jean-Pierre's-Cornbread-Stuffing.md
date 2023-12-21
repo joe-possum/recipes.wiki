@@ -5,7 +5,7 @@
 
 ## Ingredients
 
-* 1 lb [ground turkey](Poultry#Ground-Turkey) or [[Spicy Italian Sausage]]
+* 1 lb ground [[turkey]] or [[Spicy Italian Sausage]]
 * 1 medium [[Onion]] finely diced
 * &frac34; cups [[carrots]] small dice
 * &frac34; cups [[celery]] small dice
