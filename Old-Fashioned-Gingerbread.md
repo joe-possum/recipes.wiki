@@ -1,7 +1,7 @@
 # Ingredients
-* 2/3 cup packed [dark brown sugar](Sugar#dark-brown)
-* 2/3 cup [[molasses]] or sorghum syrup
-* 2/3 cup boiling water
+* 4-&frac13; oz (2/3 cup) packed [dark brown sugar](Sugar#dark-brown)
+* 8 oz (2/3 cup) [[molasses]] or sorghum syrup
+* 5-&frac13; oz (2/3 cup) boiling water
 * 1/4 cup cold unsalted [butter](Dairy#butter), cubed
 * 1 tsp. [[baking soda]]
 * 1/2 tsp. kosher salt
