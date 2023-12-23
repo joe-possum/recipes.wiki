@@ -8,7 +8,7 @@
 * 3 tablespoons unsalted [butter](Dairy#butter)
 * 1/2 teaspoon [[cumin]] seeds
 * 1/2 teaspoon brown [[mustard]] seeds
-* 1 pound split orange lentils (masoor dal), picked through and rinsed (about 2 1/4 cups)
+* 1 pound split [orange lentils](Lentils#orange) (masoor dal), picked through and rinsed (about 2 1/4 cups)
 * 1 medium [tomato](Tomatoes), chopped
 * 3 cloves [[garlic]], thinly sliced
 
