@@ -22,6 +22,7 @@
 * [[Saag Aloo]]
 * [[Sautéd Mushrooms]]
 * [[Sesame Chicken with Cashews]]
+* [[Spinach and Garlic Lentils]]
 * [[Stuffed Anaheim Peppers]]
 * [[Swedish Meatballs (Turkey)]]
 * [[Tzatziki Sauce]]
