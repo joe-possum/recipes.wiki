@@ -2,6 +2,9 @@
 * [[Chicken Vindaloo]]
 
 ## Brown Seeds
+### Recipes
+* [[Spinach and Garlic Lentils]]
+
 
 ## Dijon
 * [H-E-B](https://www.heb.com/search/?q=dijon)
