@@ -2,6 +2,7 @@
 ### Recipes
 * [[Arroz de Tomates]]
 * [[Mexican Rice]]
+* [[Spinach and Garlic Lentils]]
 * [[Stuffed Anaheim Peppers]]
 * [[Thai Creamy Chickpea Curry]]
 
