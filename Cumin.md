@@ -8,6 +8,7 @@
 * [[Musaka]]
 * [[Pumpkin and Red Lentil Soup]]
 * [[Saag Aloo]]
+* [[Spinach and Garlic Lentils]]
 * [[Stuffed Anaheim Peppers]]
 * [[Swedish Meatballs (Turkey)]]
 
