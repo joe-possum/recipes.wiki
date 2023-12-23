@@ -2,4 +2,5 @@
 * [[Chicken Vindaloo]]
 * [[Ghurma Aloo]]
 * [[Saag Aloo]]
+* [[Spinach and Garlic Lentils]]
 * [[Thai Coconut Rice]]
