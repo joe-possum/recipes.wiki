@@ -3,8 +3,8 @@
  
 ## Ingredients
 
-* 1 cup all-purpose flour
-* 1 cup yellow cornmeal
+* 5-&frac12; oz (1 cup) all-purpose flour
+* 5 oz (1 cup) yellow cornmeal
 * 3 oz granulated sugar
 * 1 teaspoon salt
 * 3 ½ teaspoons baking powder
