@@ -9,6 +9,7 @@
 * [[Okra with Ginger Soy Sauce]]
 * [[Saag Aloo]]
 * [[Sesame Chicken with Cashews]]
+* [[Spinach and Garlic Lentils]]
 * [[Thai Coconut Curry]]
 * [[Thai Coconut Rice]]
 * [[Thai Green Curry Chicken]]
