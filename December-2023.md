@@ -37,7 +37,7 @@ Fish and potato
 ## <a name=23>Saturday, December 23</a>
 ## <a name=24>Sunday, December 24</a>
 * [[Bourbon Yams]] 40m @375&deg;F
-* [[Jean Pierre's Cornbread Stuffing]]
+* [[Jean Pierre's Cornbread Stuffing]] 45m @375&deg;F
 * [[Bacon Wrapped Lil' Smokies]]
 * [[Brussels Sprouts with Pickled Shallots and Hazelnuts]]
 * [[Spiced Cranberry Sauce with Orange and Star Anise]]
