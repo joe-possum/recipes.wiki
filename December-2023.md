@@ -39,7 +39,7 @@ Fish and potato
 * [[Bourbon Yams]] 40m @375&deg;F
 * [[Jean Pierre's Cornbread Stuffing]] 45m @375&deg;F
 * [[Bacon Wrapped Lil' Smokies]]
-* [[Brussels Sprouts with Pickled Shallots and Hazelnuts]]
+* [[Brussels Sprouts with Pickled Shallots and Hazelnuts]] 15m @425&deg;F
 * [[Spiced Cranberry Sauce with Orange and Star Anise]]
 * [[Mushroom Gravy]]
 * [[Yorkshire Pudding]] 20m @450&deg;F
