@@ -36,7 +36,7 @@ Fish with [[String Beans with Shallots]]
 Fish and potato
 ## <a name=23>Saturday, December 23</a>
 ## <a name=24>Sunday, December 24</a>
-* [[Bourbon Yams]]
+* [[Bourbon Yams]] 40m @375&deg;F
 * [[Jean Pierre's Cornbread Stuffing]]
 * [[Bacon Wrapped Lil' Smokies]]
 * [[Brussels Sprouts with Pickled Shallots and Hazelnuts]]
