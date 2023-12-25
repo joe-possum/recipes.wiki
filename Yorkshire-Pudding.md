@@ -17,4 +17,4 @@ Quickly fill each cup &frac13; and return to oven.
 
 Bake 20 minutes until golden brown.
 
-[ref The Spruce Eats, Traditional Yorkshire Pudding](https://www.thespruceeats.com/foolproof-yorkshire-pudding-recipe-435801)
+[ref: The Spruce Eats, Traditional Yorkshire Pudding](https://www.thespruceeats.com/foolproof-yorkshire-pudding-recipe-435801)
