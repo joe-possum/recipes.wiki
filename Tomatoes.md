@@ -1,3 +1,8 @@
+## Diced
+* [H-E-B](https://www.heb.com/search/?q=tomatoes%20diced)
+### Recipes
+* [[Shrimp and Okra Gumbo]]
+
 ## Fresh
 ### Recipes
 * [[Arroz de Tomates]]
