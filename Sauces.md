@@ -4,6 +4,11 @@
 * [[Thai Basil Shrimp]]
 * [[Thai Stir Fried Spinach With Garlic and Peanuts]]
 
+## Hot
+* [H-E-B](https://www.heb.com/search/?q=hot+sauce)
+### Recipes
+* [[Shrimp and Okra Gumbo]]
+
 ## Soy
 * [H-E-B Kikkoman Soy Sauce](https://www.heb.com/product-detail/kikkoman-soy-sauce-10-oz/129450)
 ### Recipes
