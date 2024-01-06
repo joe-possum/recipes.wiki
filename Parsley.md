@@ -6,7 +6,7 @@
 
 ## Fresh
 * [HEB](https://www.heb.com/product-detail/fresh-organic-italian-parsley-each/320097) Italian / flat leaf
-* [HEB](https://www.heb.com/product-detail/fresh-organic-curly-leaf-parsley-each/320103) Curly leaf
+* [HEB](https://www.heb.com/product-detail/fresh-curly-leaf-parsley-each/319481) Curly leaf
 
 ## Recipes
 * [[Chicken Ginger Noodle Soup]]
