@@ -45,6 +45,7 @@
 ### Recipes
 * [[Carrot Ginger Soup with Roasted Vegetables]]
 * [[Honey Jalapeño Chicken Thighs]]
+* [[Shrimp and Okra Gumbo]]
 * [[Thai Basil Coconut Rice]]
 * [[Thai Green Curry Chicken]]
 
