@@ -1,3 +1,7 @@
+# Meta
+* Yield: 75 oz
+* 90 minutes
+
 ## Ingredients
 
 ### Roux
