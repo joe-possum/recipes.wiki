@@ -16,7 +16,7 @@
 * ¼ teaspoon [cayenne](Peppers#cayenne)
 * ¼ teaspoon [dried oregano](Oregano)
 * ¼ teaspoon [dried thyme](Thyme)
-* 2 [bay leaves](Bay Leaves)
+* 2 [bay leaves](Bay-Leaves)
 ### Garnish
 * ½ cup chopped green onion
 * ¼ cup fresh chopped parsley
