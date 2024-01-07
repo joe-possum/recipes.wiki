@@ -3,6 +3,12 @@
 ### Recipes
 * [[Arroz de Tomates]]
 * [[Mexican Rice]]
+
+## Basmati
+* [H‑E‑B Basmati Long Grain Rice](https://www.heb.com/product-detail/h-e-b-basmati-long-grain-rice-2-lb/2057447)
+### Recipes
+* [[Dirty Rice]]
+
 ## Jasmine
 * [H-E-B Jasmine Thai Hom Mali Rice 32 oz](https://www.heb.com/product-detail/h-e-b-jasmine-thai-hom-mali-rice/2057455) (6.8 oz / cup)
 ### Recipes
