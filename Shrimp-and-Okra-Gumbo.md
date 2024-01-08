@@ -44,4 +44,7 @@ Add the diced tomatoes, chicken broth, Worcestershire sauce, bay leaves, salt, b
 
 Add the parsley and shrimp and cook for another 4 to 5 minutes, until opaque and cooked through. Remove the bay leaves. Serve immediately with rice and garnish with sliced scallions.
 
+# Notes
 [ref](https://www.tastingtable.com/720969/shrimp-and-okra-gumbo-recipe/)
+
+Groups: [[Cajun]]
