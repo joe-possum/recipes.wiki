@@ -37,4 +37,4 @@ Add boiling water and simmer for 20 minutes.
 # Notes
 [ref: Tastes Better from Scratch](https://tastesbetterfromscratch.com/dirty-rice/)
 
-Groups: [[Rice]], [[Sides]]
+Groups: [[Rice]], [[Sides]], [[Cajun]]
