@@ -1,6 +1,7 @@
 * [[Brussels Sprouts with Garlic, Balsamic and Soy]]
 * [[Brussels Sprouts with Pancetta and Chestnuts]]
 * [[Creamed Spinach and Mushrooms]]
+* [[Dirty Rice]]
 * [[Neapolitan Style Onion]]
 * [[Pan Roasted Cauliflower and Olives]]
 * [[String Beans with Shallots]]
