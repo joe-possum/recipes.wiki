@@ -16,6 +16,10 @@
 ### Recipes
 * [[Chard and Bacon Linguine]]
 
+## Macaroni
+### Recipes
+* [[Mac and Cheddar Cheese with Chicken and Broccoli]]
+
 ## Rotini
 * [H-E-B Barilla Tri-Color Rotini Pasta 12 oz](https://www.heb.com/product-detail/barilla-tri-color-rotini-pasta-12-oz/296604) 1x (x5/17/23)
 * [H-E-B Barilla Rotini Pasta 16 oz](https://www.heb.com/product-detail/barilla-rotini-pasta-16-oz/199202) 1x (x 1/23/26)
@@ -26,10 +30,7 @@
 * [[Rotini with Spinach and Asiago Cheese]]
 
 ## Shells
-* [](https://www.heb.com/product-detail/h-e-b-small-shells-16-oz/125451) 1x (11/8/25)
-## Macaroni
-### Recipes
-* [[Mac and Cheddar Cheese with Chicken and Broccoli]]
+* [H‑E‑B Medium Shells 16 oz](https://www.heb.com/product-detail/h-e-b-medium-shells-16-oz/123896) 1x (11/8/25)
 
 ## Spaghetti
 * [Sprout's Spaghetti 16oz](https://shop.sprouts.com/search?search_term=spaghetti%20durum%20wheat&search_is_autocomplete=false) 2x (x10/17/23)
