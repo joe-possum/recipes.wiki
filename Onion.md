@@ -1,6 +1,7 @@
 * [[16 Bean Soup]]
 * [[Boulangère Potatoes]]
 * [[Chicken Saag]]
+* [[Corba]] Cauliflower Soup (Serbia)
 * [[Falafel]]
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
 * [[Mexican Rice]]
