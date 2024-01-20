@@ -1,5 +1,5 @@
 ## Ingredients
-* 2 lb Boneless Skinless [chicken thighs](Poultry#Thigh)
+* 2 lb Boneless Skinless [chicken thighs](Chicken#thigh)
 
 ### Spice Mix
 * 1 tsp [paprika](Paprika)
