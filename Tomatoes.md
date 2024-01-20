@@ -6,6 +6,7 @@
 ## Fresh
 ### Recipes
 * [[Arroz de Tomates]]
+* [[Corba]] Cauliflower Soup (Serbia)
 * [[Mexican Rice]]
 * [[Spinach and Garlic Lentils]]
 * [[Stuffed Anaheim Peppers]]
