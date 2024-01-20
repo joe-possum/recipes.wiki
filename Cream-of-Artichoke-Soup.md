@@ -23,4 +23,8 @@ Whirl the artichokes with the broth until very smooth. You will need to let the 
 
 Transfer the artichoke mixture to a large saucepan. Bring the puree to a boil. Reduce the heat to maintain a steady simmer. Add the cream, and salt and pepper to taste. Cook just to heat the added cream.
 
+# Notes
+
 [Ref: Spruce Eats, Cream of Artichoke Soup](https://www.thespruceeats.com/cream-of-artichoke-soup-2217473)
+
+"What was that thing that you made that took so long?" "Artichoke soup?" "Yeah, and it wasn't even that good."
