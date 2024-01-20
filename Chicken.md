@@ -24,6 +24,7 @@
 * [[Tuscan Chicken]]
 
 ## Thigh
+* [H-E-B](https://www.heb.com/search/?q=Chicken%20Thighs)
 ### Recipes
 * [[Sesame Chicken with Cashews]]
 * [[Chicken Alfredo]]
