@@ -30,3 +30,5 @@ Mix roux in to soup and cook 10 minutes.
 
 # Notes
 [ref: Balkan Recipes](https://balkanrecipes.com/cauliflower-soup-aka-corba/)
+
+Groups: [[Balkan]] [[Soup]]
