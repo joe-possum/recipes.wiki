@@ -29,3 +29,6 @@ Slowly blend in dry mixture.  Cover tightly and allow to rest for 1-24 hours.
 
 # Notes
 [ref: Sally's Baking Recipes](https://sallysbakingaddiction.com/soft-molasses-cookies/)
+
+Groups: [[Desserts]]
+
