@@ -30,4 +30,6 @@ Pour into a generously greased (with butter or cooking spray) and floured 9-inch
 Bake in preheated oven until a toothpick inserted in center comes out clean, 20 to 25 minutes. Cool in pan 10 minutes. Transfer gingerbread to a wire rack, and cool completely, about 1 hour. (For the best texture, wrap tightly in plastic wrap or place in an airtight container, and let stand at room temperature overnight before serving.) Store in an airtight container up to 3 days.
 
 # Notes
-[ref Old Fashioned Gingerbread recipe](https://www.southernliving.com/recipes/old-fashioned-gingerbread)
+[ref Southern Living](https://www.southernliving.com/recipes/old-fashioned-gingerbread)
+
+Groups: [[Desserts]]
