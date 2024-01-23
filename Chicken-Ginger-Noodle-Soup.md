@@ -1,6 +1,6 @@
 ## Ingredients
 ### Meat
-* 2 pounds boneless skinless [chicken breast](Poultry#Breast), cut into 1-inch cubes
+* 2 pounds boneless skinless [chicken breast](Chicken#breast), cut into 1-inch cubes
 * 2 teaspoons [pepper](Pepper#Black)
 * 1/2 teaspoon [[salt]]
 ### Soup Base
