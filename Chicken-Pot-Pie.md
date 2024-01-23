@@ -4,7 +4,7 @@
 ## Ingredients
 ### For the Pie:
 * 6 oz [bacon](Pork#Bacon) sliced
-* 1 lb boneless and skinless [chicken breast](Poultry#Breast) cut into bite size
+* 1 lb boneless and skinless [chicken breast](Chicken#breast) cut into bite size
 * 6 ounces [mushrooms](Mushrooms) sliced
 * 1 tablespoons [fresh sage](Sage#Fresh) chopped, ½ if dried
 * 1 tablespoons [fresh thyme](Thyme#Fresh) chopped, ½ if dried
