@@ -8,7 +8,7 @@
 * 16 cups water
 
 ### For Chicken
-* 1 (3-5-pound) [whole chicken](Poultry#Whole)
+* 1 (3-5-pound) [whole chicken](Chicken#whole)
 * 1 tablespoon crushed [garlic](Garlic#Fresh)
 * 1 teaspoon [onion powder](Onion#Powder)
 * [[Salt]] and freshly ground [black pepper](Pepper#Black), to taste 
