@@ -10,7 +10,7 @@
 * 1 tsp. ground [cumin](Cumin)
 * 1 tsp. Indian red chile powder, or substitute cayenne
 * 6 tbsp. fresh lime juice (from 2 limes)
-* 5 lb. boneless, skinless [chicken breasts](Poultry#Breast), cut on the bias, against the grain, into ½-inch-thick strips
+* 5 lb. boneless, skinless [chicken breasts](Chicken#breast), cut on the bias, against the grain, into ½-inch-thick strips
 
 
 Marinade: In a large bowl, mix ingredients except chicken until completely smooth. 
