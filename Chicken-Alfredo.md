@@ -1,4 +1,4 @@
-* 16 oz boneless skinless [chicken thighs](Poultry#Thigh)
+* 16 oz boneless skinless [chicken thighs](Chicken#thigh)
 * 8 oz [mushrooms](Mushrooms)
 * 2 red [bell pepper](Peppers#Bell)
 * 2 tablespoons [dry sherry](Wine#Dry%20Sherry)
