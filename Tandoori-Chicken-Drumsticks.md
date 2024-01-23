@@ -1,5 +1,5 @@
 ## Ingredients
-* 3 lb. [chicken drumsticks](Poultry#Drumstick) (about 10 pieces)
+* 3 lb. [chicken drumsticks](Chicken#drumstick) (about 10 pieces)
 * 1 teaspoon [[salt]]
 * ½ teaspoon ground [black pepper](Pepper#Black)
 * 1 teaspoon [garlic powder](Garlic#Powder)
