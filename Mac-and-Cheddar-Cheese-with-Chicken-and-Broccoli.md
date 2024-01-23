@@ -1,6 +1,6 @@
 ## Ingredients
 ### Chicken
-* 16 oz [chicken breast](Poultry#Breast)
+* 16 oz [chicken breast](Chicken#breast)
 * 1 [onion](Onion)
 ### Pasta
 * 10 &frac23; oz [macaroni](Pasta#Macaroni)
