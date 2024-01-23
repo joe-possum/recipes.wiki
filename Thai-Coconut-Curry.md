@@ -2,7 +2,7 @@ Combine with [[Jasmine Rice]].
 
 ## Ingredients
 
-* 1.5 lb [chicken breast](Poultry#Breast)
+* 1.5 lb [chicken breast](Chicken#breast)
 
 ### Marinade
 * 2 oz [Thai red curry paste](Thai%20Curry%20Paste#Red)
