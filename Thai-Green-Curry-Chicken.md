@@ -1,7 +1,7 @@
 ## Ingredients
 * 1 tablespoon [dark soy sauce](Sauces#Soy)
 * 1 tablespoon all-purpose [flour](Wheat#Flour)
-* 1 pound skinless, boneless [chicken breast](Poultry#Breast) - cut into 1 inch cubes
+* 1 pound skinless, boneless [chicken breast](Chicken#breast) - cut into 1 inch cubes
 * 2 tablespoons [green curry paste](Thai%20Curry%20Paste#Green)
 * 2 [scallions](Onion#Scallion) with tops, chopped
 * 3 cloves [[garlic]], peeled and chopped
