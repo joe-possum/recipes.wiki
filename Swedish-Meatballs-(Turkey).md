@@ -1,6 +1,6 @@
 ## Ingredients
 ### Meatballs:
-* 1 lb [ground turkey](Poultry#Ground-Turkey)
+* 1 lb [ground turkey](Turkey#ground)
 * 2 [[eggs]]
 * 2 Tbsp [[garlic]] mince
 * 2 Tbsp [whole milk](Dairy#Milk)
