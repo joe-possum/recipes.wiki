@@ -17,7 +17,7 @@
 * &frac14; teaspoon salt
 
 # Procedure
-Whisk together flour, backing soda and spices.  Set aside.
+Whisk together flour, baking soda and spices.  Set aside.
 
 Combine sugars with butter.
 
