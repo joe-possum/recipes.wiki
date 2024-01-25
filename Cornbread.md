@@ -3,14 +3,14 @@
  
 ## Ingredients
 
-* 5-&frac12; oz (1 cup) all-purpose flour
-* 5.1 oz (1 cup) yellow cornmeal
-* 3 oz granulated sugar
+* 5&frac12; oz (1 cup) [all-purpose flour](Flour#all-purpose)
+* 5.1 oz (1 cup) [yellow cornmeal](Flour#cornmeal)
+* 3 oz granulated [[sugar]]
 * 1 teaspoon salt
-* 3 ½ teaspoons baking powder
-* 5 tbsp melted butter
-* 1 large egg
-* 1 cup milk
+* 3 ½ teaspoons [[baking powder]]
+* 5 tbsp melted [butter](Dairy#butter)
+* 1 large [egg](Eggs)
+* 1 cup [milk](Dairy#milk)
 
 ## Procedure
 
