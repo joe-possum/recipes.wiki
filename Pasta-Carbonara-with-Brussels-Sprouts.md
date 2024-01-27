@@ -4,7 +4,7 @@
 * 8 oz [[Brussels sprouts]]
 * 1 tablespoons olive oil or butter
 * 1 cloves [[garlic]] (minced)
-* &frac18; teaspoon [red chili flakes](Peppers#flakes)
+* &frac18; teaspoon [red chili flakes](Peppers#crushed-red-pepper-flakes)
 * 1 large [egg](Eggs)
 * 1/2 cup grated [Pecorino cheese](Cheese#pecorino)
 
