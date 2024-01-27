@@ -41,6 +41,11 @@
 * [[Onion Pie]]
 * [[Rotini with Spinach and Asiago Cheese]]
 
+## Pecorino
+* [H-E-B Locatelli Pecorino Romano](https://www.heb.com/product-detail/locatelli-pecorino-romano/2052837)
+### Recipes
+* [[Pasta Carbonara with Brussels Sprouts]]
+
 ## Swiss
 * [H-E-B](https://www.heb.com/search/?q=Swiss%20Cheese)
 ### Recipes
