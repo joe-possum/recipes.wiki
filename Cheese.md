@@ -20,6 +20,9 @@
 ### Recipes
 * [[Stuffed Anaheim Peppers]]
 
+## Mozzarella
+* [H‑E‑B Low Moisture Part-Skim Mozzarella Shredded Cheese, Thick Cut 8 oz](https://www.heb.com/product-detail/h-e-b-low-moisture-part-skim-mozzarella-shredded-cheese-thick-cut/2197061)
+
 ## Neufchatel
 * [H-E-B](https://www.heb.com/product-detail/h-e-b-select-ingredients-neufchatel-cheese-8-oz/124488) (unripe)
 ### Recipes
