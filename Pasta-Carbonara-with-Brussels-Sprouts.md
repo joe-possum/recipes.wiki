@@ -23,4 +23,8 @@ Drain pasta.  Add pasta to egg cheese mixture.  Toss to coat.
 
 Add Brussels sprout mixture.
 
+# Notes
+[ref: Spruce Eats](https://www.thespruceeats.com/brussels-sprouts-pasta-2217723)
+
+Groups: [[Italian]]
 
