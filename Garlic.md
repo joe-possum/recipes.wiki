@@ -17,6 +17,7 @@
 * [[Grilled Mushroom Kabobs]]
 * [[Honey Jalapeño Chicken Thighs]]
 * [[Mexican Rice]]
+* [[Pasta Carbonara with Brussels Sprouts]]
 * [[Pumpkin and Red Lentil Soup]]
 * [[Rajas con Queso]]
 * [[Saag Aloo]]
