@@ -20,6 +20,11 @@
 ### Recipes
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
 
+## Penne
+* [H‑E‑B Organics Penne Rigate 16 oz](https://www.heb.com/product-detail/h-e-b-organics-penne-rigate-16-oz/1739769)
+### Recipes
+* [[Pasta Carbonara with Brussels Sprouts]]
+
 ## Rotini
 * [H-E-B Barilla Tri-Color Rotini Pasta 12 oz](https://www.heb.com/product-detail/barilla-tri-color-rotini-pasta-12-oz/296604) 1x (x5/17/23)
 * [H-E-B Barilla Rotini Pasta 16 oz](https://www.heb.com/product-detail/barilla-rotini-pasta-16-oz/199202) 1x (x 1/23/26)
