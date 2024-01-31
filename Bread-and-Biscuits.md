@@ -1,4 +1,5 @@
 * [[Cranberry Bread]]
+* [[Montreal Bagels]]
 * [[Naan Bread]]
 * [[Onion and Cheddar Biscuits]]
 * [[Skillet Pita]]
