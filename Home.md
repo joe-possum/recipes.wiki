@@ -1,11 +1,11 @@
 ### Group
 
-|   |   |   |   |   |   |
-|---|---|---|---|---|---|
-| [[Eggs]] and [[Dairy]] | [[Fruit]] | [[Poultry]] | [[Rice]] & [[Pasta]] | [[Seafood]] |  [[Vegetables]] |
-| [[Bread and Biscuits]] | [[Cheese]] | [[Chili]] | [[Drinks]] | [[Gravy]] | [[Nuts]] |
+|                          |   |   |   |   |   |
+|--------------------------|---|---|---|---|---|
+| [[Eggs]] and [[Dairy]]   | [[Fruit]] | [[Vegetables]] | [[Poultry]] | [[Pork]] | [[Seafood]] |
+| [[Bread and Biscuits]]   | [[Cheese]] | [[Chili]] | [[Drinks]] | [[Gravy]] | [[Nuts]] |
 | [[Pickles]] and [[Dips]] | [[Salad]] | [[Salsa]] | [[Sides]] | [[Soup]] | [[Stuffing]] |
-| [[Rum]] | [[Wine]] | [[Desserts]] |
+| [[Rice]] & [[Pasta]]     | [[Rum]] | [[Wine]] | [[Desserts]] |
 
  ### Regional
 
