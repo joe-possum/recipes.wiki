@@ -13,13 +13,14 @@
 * [[Grilled Chicken]]
 
 ## Breast
+* [H-E-B](https://www.heb.com/search/?q=Chicken%20Breast)
 ### Recipes
 * [[Chicken and Long Grain Rice]]
 * [[Chicken Ginger Noodle Soup]]
 * [[Chicken Pot Pie]]
 * [[Grilled Chicken Tikka Kebabs]]
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
-* [[Thai Coconut Curry]]
+* [[Thai Coconut Curry]] (24 oz)
 * [[Thai Green Curry Chicken]]
 * [[Tuscan Chicken]]
 
