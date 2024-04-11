@@ -1,7 +1,7 @@
 # Ingredients
 * 2 tablespoons [olive oil](Olives#oil)
 * 1 teaspoon [[cumin]] seed
-* 1 teaspoon [red pepper flakes](Peppers#flakes)
+* 1 teaspoon [red pepper flakes](Peppers#crushed-red-pepper-flakes)
 * 4 oz [[onion]], finely diced
 * 2 oz [[ginger]], finely diced
 * 1 oz [[garlic]], finely diced
