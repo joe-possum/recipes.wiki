@@ -37,6 +37,7 @@
 ## Crushed Red Pepper Flakes
 ### Recipes
 * [[Pasta Carbonara with Brussels Sprouts]]
+* [[Red Lentil Dal]]
 * [[Thai Coconut Rice]]
 * [[Thai Stir Fried Spinach With Garlic and Peanuts]]
 
