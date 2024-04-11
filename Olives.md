@@ -17,4 +17,5 @@
 * [[Grilled Shrimp with Ancho Pasilla Sauce]]
 * [[Honey Jalapeño Chicken Thighs]]
 * [[Pan Roasted Cauliflower and Olives]]
+* [[Red Lentil Dal]]
 * [[Thai Basil Shrimp]]
