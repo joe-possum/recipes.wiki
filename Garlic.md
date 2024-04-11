@@ -20,6 +20,7 @@
 * [[Pasta Carbonara with Brussels Sprouts]]
 * [[Pumpkin and Red Lentil Soup]]
 * [[Rajas con Queso]]
+* [[Red Lentil Dal]]
 * [[Saag Aloo]]
 * [[Sautéd Mushrooms]]
 * [[Sesame Chicken with Cashews]]
