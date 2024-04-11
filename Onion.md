@@ -8,6 +8,7 @@
 * [[Onion and Cheddar Biscuits]]
 * [[Onion Pie]]
 * [[Pumpkin and Red Lentil Soup]]
+* [[Red Lentil Dal]]
 * [[Thai Coconut Curry]]
 * [[Thai Creamy Chickpea Curry]]
 
