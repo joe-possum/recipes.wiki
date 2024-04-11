@@ -15,4 +15,5 @@
 ## Seed
 ### Recipes
 * [[Ghurma Aloo]]
+* [[Red Lentil Dal]]
 * [[Saag Aloo]]
