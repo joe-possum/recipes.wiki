@@ -8,6 +8,7 @@
 * [[Arroz de Tomates]]
 * [[Corba]] Cauliflower Soup (Serbia)
 * [[Mexican Rice]]
+* [[Red Lentil Dal]]
 * [[Spinach and Garlic Lentils]]
 * [[Stuffed Anaheim Peppers]]
 * [[Thai Creamy Chickpea Curry]]
