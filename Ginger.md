@@ -7,6 +7,7 @@
 * [[Chicken Ginger Noodle Soup]]
 * [[Grilled Chicken Tikka Kebabs]]
 * [[Okra with Ginger Soy Sauce]]
+* [[Red Lentil Dal]]
 * [[Saag Aloo]]
 * [[Sesame Chicken with Cashews]]
 * [[Spinach and Garlic Lentils]]
