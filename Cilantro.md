@@ -3,3 +3,4 @@
 ### Recipes
 * [[Carrot Ginger Soup with Roasted Vegetables]]
 * [[Pumpkin and Red Lentil Soup]]
+* [[Red Lentil Dal]]
