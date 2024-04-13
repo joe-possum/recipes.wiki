@@ -1,6 +1,7 @@
 ## Fresh
 * [H-E-B](https://www.heb.com/product-detail/fresh-garlic-each/325168)
 ### Recipes
+* [[Air-Fryer Roast Potatoes]]
 * [[Artichoke and Sun Dried Tomato Pasta]]
 * [[Blackened Shrimp]]
 * [[Brussels Sprouts with Garlic, Balsamic and Soy]]
