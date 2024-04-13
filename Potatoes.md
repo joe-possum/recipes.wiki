@@ -10,6 +10,7 @@
 * [HEB](https://www.heb.com/product-detail/h-e-b-texas-roots-king-size-russet-potatoes-2-ct/4457029) 2x 16 oz
 * [HEB](https://www.heb.com/product-detail/h-e-b-texas-roots-russet-potatoes-4-ct/4457028) 4x 8 oz
 ### Recipes
+* [[Air-Fryer Roast Potatoes]]
 * [[Baked Potato with Broccoli and Cheddar]]
 * [[Ghurma Aloo]]
 * [[Grilled Baked Potato]]
