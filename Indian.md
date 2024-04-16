@@ -1,4 +1,5 @@
 ### Chicken
+* [[Chicken Pulao]]
 * [[Chicken Vindaloo]]
 * [[Grilled Chicken Tikka Kebabs]]
 * [[Tandoori Chicken Drumsticks]]
