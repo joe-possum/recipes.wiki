@@ -19,7 +19,7 @@ Boil spaghetti
 
 Sauté minced mixture in  &frac12; oz olive oil from tuna until onion softens.
 
-Add red-pepper-flakes and tuna with oil.  Flake tuna.
+Add red-pepper-flakes and tuna with oil.  Flake tuna.  Add peas.
 
 Add spaghetti, mix.
 
