@@ -1,24 +1,5 @@
 # Ingredients
 * 16 oz [chicken thighs](Chicken#thighs)
- 
-## Marinade
-* 1 teaspoon ginger garlic paste
-* ¼ to ½ teaspoon Kashmiri red chili powder (reduce for kids)
-* ⅛ teaspoon turmeric (optional)
-* ¼ to ⅓ teaspoon salt
-* 1 teaspoon garam masala
-* 2 tablespoons lemon juice (or plain yogurt or curd)
-
-* 2 bay leaf (Tej patta)
-* 2 star anise
-* ½ to ¾ teaspoon cumin seeds (or shahi jeera)
-* cloves (laung)
-* 2 pieces Cinnamon (2 inch pieces, cut down if using cassia)
-* 8 green cardamoms (elaichi)
-* ¾ teaspoon fennel powder or coriander powder (saunf or daniya powder)
-* 2 black cardamom (masala elaichi, optional)
-* 1 strand mace (javitri/ japatri – optional)
-
 * 3 to 4 tablespoon ghee (or oil)
 * 1 cup (1 large) onion (thinly sliced)
 * 1 small piece nutmeg (jaiphal -optional)
@@ -28,7 +9,26 @@
 * ½ to ¾ cup mint leaves (pudina, chopped finely)
 * ¼ cup coriander leaves (cilantro, chopped fine)
 * 2 cups aged basmati rice
-* 3½ cups water or stock or diluted coconut milk (3¼ cup for stovetop pressure cooker, 2½ cups for instant pot, read notes)
+* 2½ cups water or stock or diluted coconut milk
+
+## Marinade
+* 1 teaspoon ginger garlic paste
+* ½ teaspoon [Kashmiri red chili powder](Peppers#kashmiri)
+* ⅛ teaspoon [[turmeric]]
+* ¼ to ⅓ teaspoon salt
+* 1 teaspoon [[garam masala]]
+* 1 oz [lemon juice](Lemon#juice) or [plain yogurt](Dairy#yogurt)
+
+## Whole Spices
+* 2 bay leaf (Tej patta)
+* 2 star anise
+* ½ to ¾ teaspoon cumin seeds (or shahi jeera)
+* 6 cloves (laung)
+* 2 pieces Cinnamon (2 inch pieces, cut down if using cassia)
+* 8 green cardamoms (elaichi)
+* ¾ teaspoon fennel powder or coriander powder (saunf or daniya powder)
+* 2 black cardamom (masala elaichi, optional)
+* 1 strand mace (javitri/ japatri – optional)
 
 # Procedure
 
