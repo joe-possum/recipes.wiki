@@ -40,6 +40,9 @@
 ## Spaghetti
 * [Sprout's Spaghetti 16oz](https://shop.sprouts.com/search?search_term=spaghetti%20durum%20wheat&search_is_autocomplete=false) 2x (x10/17/23)
 * [H‑E‑B Organics Spaghetti 16 oz](https://www.heb.com/product-detail/h-e-b-organics-spaghetti-16-oz/1739770) 2x (x 5/1/25,7/1/26)
+### Recipes
+* [[Spaghetti with Tuna, Capers and Lemon]]
+
 ## Vermicelli
 * [H-E-B](https://www.heb.com/search/?q=Vermicelli)
 ### Recipes
