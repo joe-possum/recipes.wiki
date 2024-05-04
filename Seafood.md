@@ -8,7 +8,7 @@
 
 ## Salmon
 ### Recipes
-* [Salmon with Harissa]
+* [[Salmon with Harissa]]
 
 ## Shrimp
 * [H-E-B 16 oz Raw Wild Gulf Peeled & Deveined Shrimp, 50-70ct /lb](https://www.heb.com/product-detail/h-e-b-raw-wild-gulf-peeled-deveined-shrimp-50-70ct-lb/4725053)
