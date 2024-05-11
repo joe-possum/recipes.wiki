@@ -8,6 +8,7 @@
 * [[Pickled Jalapeños]]
 * [[Pumpkin and Red Lentil Soup]]
 * [[Roasted Potatoes, Carrots, Parsnips and Brussels Sprouts]]
+* [[16 Bean Soup Flavoring]]
 * [[Snapper Veracruz]]
 * [[Stuffed Anaheim Peppers]]
 * [[Tomatokeftedes]]
