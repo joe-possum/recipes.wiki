@@ -6,3 +6,7 @@
 * [[Rustic Potato Leek Soup]]
 * [[Tuna Salad]]
 
+## Seed
+* [H-E-B](https://www.heb.com/search/?q=celery%20seed)
+### Recipes
+* [[16 Bean Soup Flavoring]]
