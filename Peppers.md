@@ -32,6 +32,7 @@
 * [[Ghurma Aloo]]
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
 * [[Rustic Potato Leek Soup]]
+* [[16 Bean Soup Flavoring]]
 * [[Stuffed Anaheim Peppers]]
 
 ## Crushed Red Pepper Flakes
