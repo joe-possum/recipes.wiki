@@ -2,6 +2,7 @@
 * [HEB](https://www.heb.com/product-detail/h-e-b-select-ingredients-parsley-flakes-0-3-oz/4384571)
 
 ## Recipes
+* [[16 Bean Soup Flavoring]]
 * [[Swedish Meatballs (Turkey)]]
 
 ## Fresh
@@ -20,7 +21,6 @@
 * [[Marinated Tuna Steak]]
 * [[Onion Pie]]
 * [[Shrimp and Okra Gumbo]]
-* [[16 Bean Soup Flavoring]]
 * [[Spinach and Potatoes Andalucia]]
 * [[Tahini Sauce]]
 * [[Tomatokeftedes]]
