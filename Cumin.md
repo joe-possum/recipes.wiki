@@ -13,7 +13,9 @@
 * [[Swedish Meatballs (Turkey)]]
 
 ## Seed
+* [H-E-B](https://www.heb.com/search/?q=cumin%20seed)
 ### Recipes
 * [[Ghurma Aloo]]
 * [[Red Lentil Dal]]
+* [[16 Bean Soup Flavoring]]
 * [[Saag Aloo]]
