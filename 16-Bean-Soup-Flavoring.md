@@ -12,7 +12,7 @@
 * &frac12; tsp [[tarragon]] (substituted for 1 tsp Dried Chervil)
 * &frac12; tsp [[sage]]
 * &frac12; tsp [[oregano]]
-* &frac12; tsp [rosemary]]
+* &frac12; tsp [[rosemary]]
 * &frac12; tsp lavender (optional)
 * &frac12; tsp [[marjoram]]
 * &frac12; tsp [[celery]] seeds
