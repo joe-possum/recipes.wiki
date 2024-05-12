@@ -4,7 +4,7 @@
 * 1 [carrot](Carrots)
 * 2 Stalks [celery](Celery)
 * 2 [bay leaves](Bay)
-* 48 oz [chicken stock](Chicken%20Stock) (1 oz [[Better Than Bouillon]]
+* 48 oz [chicken stock](Chicken%20Stock) (1 oz [[Better Than Bouillon]])
 * [[16 Bean Soup Flavoring]]
 
 ## Procedure
