@@ -1,3 +1,7 @@
+## Containers
+![image](https://github.com/joe-possum/recipes/assets/46472944/f4f068cf-13e0-4b51-adec-47700515c357)
+
+## Inventory
 * [[Allspice]] 4/'22 0.8 oz ground, 1 tbsp whole
 * [[Basil]]
 * [[Bay Leaf]] 12/'21 .9 oz leaf
