@@ -8,6 +8,7 @@
 * [[Cabbage Rolls in Tomato Broth]]
 * [[Chard and Bacon Linguine]]
 * [[Chicken Saag]]
+* [[Chicken Stroganoff]]
 * [[Chicken Vindaloo]]
 * [[Chile Verde]]
 * [[Creamy Shrimp Pasta]]
