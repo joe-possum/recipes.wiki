@@ -14,10 +14,10 @@
 * &frac14; teaspoon [pepper](Pepper#black), divided
 ### Sauce
 * 8 oz chicken stock
-* &frac12; oz [[Worcestershire sauce]]
-* &frac12; oz Dijon mustard
+* &frac12; oz [Worcestershire sauce](Sauces#worcestershire)
+* &frac12; oz [Dijon mustard](Mustard#dijon)
 ### Finishing cream
-* 1 cup creme fraiche or sour cream
+* 8 oz [sour cream](Dairy#crema-agria)
 * 1 tablespoon minced fresh Italian parsley
 * 1 teaspoons salt
 * &frac12; teaspoon pepper
