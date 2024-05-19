@@ -1,21 +1,21 @@
 <pre>
      / \.    / \                           / \      / \
-    | u |   | u |                         | u |    | X |
+    | A |   | A |                         | B |    | B |
      \ /     \ /                           \ /      \ /
 
  / \     / \      / \                / \       / \      / \
-| d |   | d |    | u |     / \      | d |     | X |    | X |
- \ /     \ /      \ /     | d |      \ /       \ /      \ /
+| A |   | A |    | A |     / \      | B |     | B |    | B |
+ \ /     \ /      \ /     | A |      \ /       \ /      \ /
                            \ /
  / \     / \      / \                / \       / \      / \
-| u |   | u |    | d |              | u |     | X |    | X |
+| C |   | C |    | C |              | C |     | C |    | C |
  \ /     \ /      \ /                \ /       \ /      \ /
 
    / \     / \      / \            / \       / \      / \
-  | d |   | d |    | u |          | d |     | X |    | X |
+  | C |   |   |    |   |          | C |     | C |    | C |
    \ /     \ /      \ /            \ /       \ /      \ /
 
 </pre>
-### Lemon seeds:
-* u: pointed end up
-* d: pointed end down
+* A: Dwarf White Mexican Petunia
+* B: [Ruellia Tuberosa](https://en.wikipedia.org/wiki/Ruellia_tuberosa)
+* C: Peppermint
