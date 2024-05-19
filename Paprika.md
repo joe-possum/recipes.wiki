@@ -1,3 +1,4 @@
+* [[Chicken Stroganoff]]
 * [[Chicken Vindaloo]]
 * [[Creamy Shrimp Pasta]]
 * [[Musaka]]
