@@ -42,3 +42,6 @@ Add sauce.  Bring to boil.  Reduce to &frac12; liquid, 10-12 minutes.
 Stir in chicken.  Simmer 3-5 minutes.
 
 Stir in finishing cream.
+
+# Notes
+[ref: Taste of Home](https://www.tasteofhome.com/recipes/paprika-chicken-stroganoff/)
