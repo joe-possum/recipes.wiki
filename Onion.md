@@ -26,6 +26,7 @@
 ## Red
 * [HEB](https://www.heb.com/product-detail/h-e-b-texas-roots-fresh-red-onions/2051110)
 ### Recipes
+* [[Chicken Stroganoff]]
 * [[Ghurma Aloo]]
 * [[Pickled Red Onions]]
 * [[Vegetable Frittata]]
