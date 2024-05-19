@@ -1,3 +1,9 @@
+## Egg Noodle
+* [H‑E‑B Wide Egg Noodles 16 oz](https://www.heb.com/product-detail/h-e-b-wide-egg-noodles/125521)
+* [H‑E‑B Extra Wide Egg Noodles 16 oz](https://www.heb.com/product-detail/h-e-b-extra-wide-egg-noodles-16-oz/297086)
+### Recipes
+* [[Chicken Stroganoff]]
+
 ## Farfalle
 * [H-E-B Barilla Farfalle Pasta 16 oz](https://www.heb.com/product-detail/barilla-farfalle-pasta-16-oz/199205) 1x (x 12/27/25)
 * [HEB](https://www.heb.com/search/?q=farfalle)
