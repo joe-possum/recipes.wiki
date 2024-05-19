@@ -18,6 +18,7 @@
 * [[Chicken and Long Grain Rice]]
 * [[Chicken Ginger Noodle Soup]]
 * [[Chicken Pot Pie]]
+* [[Chicken Stroganoff]]
 * [[Grilled Chicken Tikka Kebabs]]
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
 * [[Thai Coconut Curry]] (24 oz)
