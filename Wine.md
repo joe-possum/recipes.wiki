@@ -14,6 +14,7 @@
 * [H-E-B: Sutter Pino Grigio](https://www.heb.com/product-detail/sutter-home-family-vineyards-pinot-grigio-187-ml-bottles-4-pk/562786) on order
 * [H-E-B: Sutter Chardonnay](https://www.heb.com/product-detail/sutter-home-family-vineyards-chardonnay-white-wine-4-pk-bottles-187-ml-each/216385)
 ### Recipes
+* [[Chicken Stroganoff]]
 * [[Rustic Potato Leek Soup]]
 * [[White Wine and Rosemary Gravy]]
 
