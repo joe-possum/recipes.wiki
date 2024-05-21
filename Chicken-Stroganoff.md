@@ -1,5 +1,4 @@
 # Ingredients
-* [[Chicken Stroganoff]]
 * 8 oz uncooked wide [egg noodles](Pasta#egg-noodle)
 * 24 oz pounds boneless skinless [chicken breasts](Chicken#breast), cut into 1/2-inch-thick strips
 * &frac12; oz olive oil
