@@ -3,7 +3,7 @@
 * 1 tablespoon [pork lard](Pork#Lard)
 * 2 [yellow onion](Onion#Yellow)
 * 2 teaspoons minced [[garlic]]
-* 2 ripe [tomatoes](Tomato) cored and cut into large one inch chunks (save any juice from cutting)
+* 2 ripe [[tomatoes]] cored and cut into large one inch chunks (save any juice from cutting)
 * 12 oz [vegetable stock](Vegetable%20Stock)
 * 7 oz [long-grain white rice](Rice#Long%20Grain)
 * ¼ teaspoon [[salt]]
