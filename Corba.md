@@ -8,6 +8,8 @@ Cauliflower Soup (Serbia)
 * 1 medium to large head of [[cauliflower]], chopped
 * 32 oz water
 * .84 oz [Better Than Bouillon](Chicken#broth)
+### Roux
+* 1 tbsp [[butter]]
 * 2 tbsp [[flour]]
 ### Spices
 * 1 tsp dried [[thyme]]
