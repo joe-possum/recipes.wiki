@@ -17,7 +17,7 @@ Combine with [[Jasmine Rice]].
 * one 13-ounce can [coconut milk](Coconut)
 * 4 oz fresh [spinach](Spinach) leaves
 * 3 shredded [carrots](Carrots)
-* 1 [onion](Onion)
+* 1 [yellow onion](Onion#yellow)
 * 1 red [bell pepper](Peppers#Bell)
 * 1 green [bell pepper](Peppers#Bell)
 * 1 yellow [bell pepper](Peppers#Bell)
