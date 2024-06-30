@@ -32,6 +32,7 @@
 * [[Chicken Alfredo]]
 * [[Chicken Saag]]
 * [[Chicken Vindaloo]]
+* [[Yucatán Chicken with Achiote]]
 
 ## Drumstick
 ### Recipes
