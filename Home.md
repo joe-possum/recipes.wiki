@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|
 | [[Balkan]] | [[Cajun]] | [[Cuban]] | [[English]] | [[French]] | [[Greek]]  |
 | [[Indian]] | [[Italian]] |  [[Japanese]] | [[North African]] | [[Mexican]] ||
-| [[Middle East]] | [[Portuguese]] | [[Spanish]] | [[Swedish]] | [[Thai]] | ||
+| [[Middle East]] | [[Portuguese]] |  [[Russian]] | [[Spanish]] | [[Swedish]] | [[Thai]] | ||
 
 ### Method 
 |   |   |   |   |   |
