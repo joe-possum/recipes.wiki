@@ -36,6 +36,7 @@
 * [HEB](https://www.heb.com/search/?q=yellow%20onion)
 ### Recipes
 * [[1406 Pork Tenderloin Chili]]
+* [[Braised Red Cabbage]]
 * [[Chicken Vindaloo]]
 * [[Grilled Chicken]]
 * [[Neapolitan Style Onion]]
