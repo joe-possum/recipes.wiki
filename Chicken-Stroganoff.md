@@ -44,3 +44,6 @@ Stir in finishing cream.
 
 # Notes
 [ref: Taste of Home](https://www.tasteofhome.com/recipes/paprika-chicken-stroganoff/)
+
+## Side Dishes
+* [[[Braised Red Cabbage]]
