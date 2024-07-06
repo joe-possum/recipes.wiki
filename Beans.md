@@ -3,6 +3,11 @@
 ### Recipes
 * [[Pumpkin and Red Lentil Soup]]
 
+## Black Eyed
+* [H-E-B](https://www.heb.com/search?q=Black%20Eyed%20Peas)
+### Recipes
+* [[Southern Black Eyed Peas]]
+
 ## Cannellini
 * [H-E-B](https://www.heb.com/search/?q=Cannellini%20Beans)
 ### Recipes
