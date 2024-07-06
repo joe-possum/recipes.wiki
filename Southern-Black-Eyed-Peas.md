@@ -28,3 +28,5 @@ Dissolve bouillon in a little water in Instant Pot.  Transfer from Lodge to Inst
 
 Add beans and slow cook until desired texture.  (1-2 hours)
 
+# Notes
+[ref: Chef Lola's Kitchen](https://cheflolaskitchen.com/how-to-cook-black-eyed-peas/)
