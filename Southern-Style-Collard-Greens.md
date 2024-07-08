@@ -12,17 +12,21 @@
 
 # Procedure
 
+Heat oven and skillet to 375&deg;F.
+
+Add chopped bacon to skillet, stirring occasionally.
+  
 Set chicken broth to boil in 3 Qt pot.
 
-Fry diced bacon to near crispness in skillet.  10 minutes.
-
+Once bacon is crisp, remove from skillet and set aside.
+ 
 Add ham and onion and sauté for 10 minutes.
 
 Add garlic and briefly sauté.
 
 Dump skillet into pot of chicken broth.  Add remaining ingredients.
 
-Simmer for 2 hours.
+Simmer for 2 hours, adding bacon near end.
 
 # Notes
 [ref: Southern Living: Southern Style Collard Greens Recipe](https://www.southernliving.com/recipes/southern-collard-greens)
