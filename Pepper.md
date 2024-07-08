@@ -12,6 +12,7 @@ Pepper grinder delivers approximately &frac14; tsp per rotation.
 * [[Pumpkin and Red Lentil Soup]]
 * [[Rosemary Citrus Cornish Hens]] Marinade
 * [[Sautéd Mushrooms]]
+* [[Southern Style Collard Greens]]
 * [[Spinach Frittata]]
 * [[Swedish Meatballs (Turkey)]]
 * [[Turkey Sausage]]
