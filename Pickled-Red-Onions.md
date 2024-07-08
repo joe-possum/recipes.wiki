@@ -1,10 +1,10 @@
-* 1 cup red wine vinegar 
+* 1 cup [red wine vinegar](Vinegar#red-wine) 
 * 1 cup water 
 * 1&frac12; Tbsp kosher salt 
 * 1 Tbsp sugar 
-* 1 Tbsp black peppercorns 
+* 1 Tbsp [black peppercorns](Pepper#black)
 * 2 bay leaves 
-* 1 small lime, peel only 
+* 1 small [[lime]], peel only 
 * 1 large [red onion](Onion#Red), very thinly sliced (a mandolin works best)
 
 ## Instructions
