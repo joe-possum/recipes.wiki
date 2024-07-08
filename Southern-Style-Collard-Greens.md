@@ -8,7 +8,7 @@
 * 2x 12 oz bunches fresh [[collard greens]], washed and trimmed
 * 1-&frac12; oz [apple cider vinegar](Vinegar#apple-cider)
 * 1 tsp. table salt
-* &frac12; tsp. pepper
+* &frac12; tsp. [pepper](Pepper#black)
 
 # Procedure
 
