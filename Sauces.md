@@ -1,3 +1,8 @@
+## Achiote
+* [H-E-B](https://www.heb.com/product-detail/el-mexicano-achiote-rojo-spiced-seasoning-paste-3-5-oz/2000482) El Mexicano Achiote Rojo
+### Recipes
+* [[Yucatán Chicken with Achiote]]
+
 ## Fish
 * [H-E-B](https://www.heb.com/search/?q=Fish%20Sauce)
 ### Recipes
