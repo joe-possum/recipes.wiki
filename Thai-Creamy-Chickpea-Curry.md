@@ -20,4 +20,7 @@ Add chickpeas, soy sauce and remaining can of Coconut Milk. Bring to a boil and 
 
 Add tomatoes, sugar, and lime juice. Simmer 1-2 minutes. Stir in cilantro and serve over Jasmine Rice.
 
+# Notes
 [ref](https://atasteofthai.com/thai-recipes/creamy-chickpea-curry-recipe/)
+
+* Group: [[Thai]]
