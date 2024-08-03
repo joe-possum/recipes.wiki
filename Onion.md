@@ -9,8 +9,6 @@
 * [[Onion Pie]]
 * [[Pumpkin and Red Lentil Soup]]
 * [[Red Lentil Dal]]
-* [[Thai Coconut Curry]]
-* [[Thai Creamy Chickpea Curry]]
 
 ## Chives
 ### Recipes
@@ -30,6 +28,8 @@
 * [[Ghurma Aloo]]
 * [[Pickled Red Onions]]
 * [[Vegetable Frittata]]
+* [[Thai Coconut Curry]]
+* [[Thai Creamy Chickpea Curry]]
 * [[Tuna Salad]]
 
 ## Yellow
