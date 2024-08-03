@@ -1,6 +1,6 @@
 ## INGREDIENTS
 * 2 tablespoons oil
-* 2 chopped [onions](Onion)
+* 2 chopped [red onions](Onion#red)
 * 3 large cloves [garlic](Garlic), minced
 * &frac12; oz [yellow curry paste](Thai%20Curry%20Paste#yellow)
 * 1-13&frac12; oz can [Coconut Milk](Coconut#milk), divided
