@@ -6,6 +6,11 @@
 ## Red Snapper
 * [[Snapper Veracruz]]
 
+## Cod
+* [H-E-B](https://www.heb.com/product-detail/wild-caught-salted-cod-box-16-oz/5907001)
+### Recipes
+* [[Smoked Cod]]
+
 ## Salmon
 ### Recipes
 * [[Salmon with Harissa]]
