@@ -3,7 +3,7 @@
 * 4 oz [heavy cream](Dairy#Heavy-Cream)
 * [[Salt]]
 * [black pepper](Pepper#Black)
-* 1 cup shredded [Swiss cheese](Cheese#Swiss)
+* 4 oz shredded [Swiss cheese](Cheese#Swiss)
 * 1 cup grape [tomatoes](Tomatoes#Grape), halved lengthwise
 * 1 oz [salted butter](Dairy#Butter)
 * 1 small [[onion]], finely chopped
