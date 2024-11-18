@@ -1,4 +1,4 @@
-* 5-6 [jalapeño peppers](Peppers#jalapeno) sliced
+* 5-6 [jalapeño peppers](Peppers#jalape%C3%B1o) sliced
 * 5 oz [white wine vinegar](Vinegar#white-wine)
 * 5 oz water
 * 1 clove [[garlic]] smashed
