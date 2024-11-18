@@ -20,6 +20,7 @@
 * [[Honey Jalapeño Chicken Thighs]]
 * [[Mexican Rice]]
 * [[Pasta Carbonara with Brussels Sprouts]]
+* [[Pickled Jalapeños]]
 * [[Pumpkin and Red Lentil Soup]]
 * [[Rajas con Queso]]
 * [[Red Lentil Dal]]
