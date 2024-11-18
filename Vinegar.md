@@ -23,3 +23,6 @@
 
 ## White Distilled
 * [[Grilled Chicken Tikka Kebabs]]
+
+## White Wine
+* [[Pickled Jalapeños]]
