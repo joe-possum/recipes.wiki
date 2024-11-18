@@ -1,10 +1,9 @@
-* 5-6 jalapeño peppers sliced
-* 1 cup white vinegar
-* 1 cup water
-* 1 clove garlic smashed
-* 1 tablespoon honey or use sugar
+* 5-6 [jalapeño peppers](Peppers#jalapeno) sliced
+* 5 oz [white wine vinegar](Vinegar#white-wine)
+* 5 oz water
+* 1 clove [[garlic]] smashed
 * 1 bay leaf
-* 1 tablespoon salt
+* &frac23; tablespoon salt
 * 1 teaspoon Mexican oregano
 * 1 teaspoon peppercorns
 
