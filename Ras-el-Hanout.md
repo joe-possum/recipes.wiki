@@ -17,3 +17,6 @@
 * &frac14; tsp ground fenugreek
 * &frac14; tsp ground cloves
 * &frac14; tsp cayenne pepper
+
+# Notes
+ref [Edible Mosaic](https://www.anediblemosaic.com/ras-el-hanout-moroccan-spice-mix/)
