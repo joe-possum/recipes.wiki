@@ -18,3 +18,5 @@ Add the garlic and cook for 1 minute, or until the garlic becomes fragrant.
 Add the tomatoes, piment d’Espelette (or paprika), sugar, dried thyme, bay leaf, and salt and pepper to taste.
 
 Stir, then reduce heat to medium-low. Cover and simmer for 20 minutes, or until the peppers soften up to your preference. Simmer longer for a “saucier” sauce.
+
+[ref: Pepper Madness](https://www.chilipeppermadness.com/recipes/piperade/)
