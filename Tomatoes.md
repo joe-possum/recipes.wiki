@@ -1,6 +1,7 @@
 ## Diced
 * [H-E-B](https://www.heb.com/search/?q=tomatoes%20diced)
 ### Recipes
+* [[Piperade]]
 * [[Shrimp and Okra Gumbo]]
 
 ## Fresh
