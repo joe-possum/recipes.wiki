@@ -4,7 +4,7 @@
 * 1 [green bell pepper](Peppers#bell) sliced into strips
 * 1 medium [yellow onion](Onion#yellow) sliced
 * 6 cloves [[garlic]] minced
-* 15 oz [canned diced tomato](Tomato#canned)
+* 15 oz [canned diced tomato](Tomatoes#canned)
 * 1 tablespoon piment d’Espelette use [[paprika]] as a substitute
 * 1 teaspoon dried [[thyme]]
 * 1 bay leaf
