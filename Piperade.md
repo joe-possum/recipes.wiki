@@ -1,12 +1,12 @@
 ## Ingredients
-* 3 oz olive oil
-* 1 red bell pepper sliced into strips
-* 1 green bell pepper sliced into strips
-* 1 medium yellow onion sliced
-* 6 cloves garlic minced
-* 15 oz canned diced tomato
-* 1 tablespoon piment d’Espelette use paprika as a substitute
-* 1 teaspoon dried thyme
+* 3 oz [olive oil](Olive#oil)
+* 1 [red bell pepper](Pepper#bell) sliced into strips
+* 1 [green bell pepper](Pepper#bell) sliced into strips
+* 1 medium [yellow onion](Onion#yellow) sliced
+* 6 cloves [[garlic]] minced
+* 15 oz [canned diced tomato](Tomato#canned)
+* 1 tablespoon piment d’Espelette use [[paprika]] as a substitute
+* 1 teaspoon dried [[thyme]]
 * 1 bay leaf
 * Salt and black pepper to taste
 
