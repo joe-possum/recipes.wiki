@@ -40,6 +40,7 @@
 * [[Chicken Vindaloo]]
 * [[Grilled Chicken]]
 * [[Neapolitan Style Onion]]
+* [[Piperade]]
 * [[Saag Aloo]]
 * [[Spinach Frittata]]
 * [[Spinach and Potatoes Andalucia]]
