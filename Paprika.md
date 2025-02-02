@@ -2,6 +2,7 @@
 * [[Chicken Vindaloo]]
 * [[Creamy Shrimp Pasta]]
 * [[Musaka]]
+* [[Piperade]]
 
 ## Sweet
 
