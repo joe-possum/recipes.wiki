@@ -4,3 +4,4 @@
 * [[Deaf Monk Soup]]
 * [[Pumpkin and Red Lentil Soup]]
 * [[Tom Kha Gai]]
+* [[Zupa Ogórkowa]]
