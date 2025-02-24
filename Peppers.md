@@ -37,7 +37,9 @@
 * [[Stuffed Anaheim Peppers]]
 
 ## Crushed Red Pepper Flakes
+* [H-E-B](https://www.heb.com/search?q=red%20pepper%20flakes)
 ### Recipes
+* [[Baccalà alla Vesuviana]]
 * [[Pasta Carbonara with Brussels Sprouts]]
 * [[Red Lentil Dal]]
 * [[Thai Coconut Rice]]
