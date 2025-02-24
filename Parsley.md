@@ -10,6 +10,7 @@
 * [HEB](https://www.heb.com/product-detail/fresh-curly-leaf-parsley-each/319481) Curly leaf
 
 ## Recipes
+* [[Baccalà alla Vesuviana]]
 * [[Chicken Ginger Noodle Soup]]
 * [[Chicken Pot Pie]]
 * [[Creamy Shrimp Pasta]]
