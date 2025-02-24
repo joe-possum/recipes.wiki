@@ -5,7 +5,7 @@
 * yellow [onion](Onions#yellow) diced
 * 5 tsp pepper flakes
 * 1 tsp kosher salt
-* &frac14; cup parsley
+* &frac14; cup [parsley](Parsley)
 * &frac14; cup [mint](Mint)
 
 ## Procedure
