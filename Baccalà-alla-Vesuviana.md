@@ -6,7 +6,7 @@
 * 5 tsp pepper flakes
 * 1 tsp kosher salt
 * &frac14; cup parsley
-* &frac14; cup mint
+* &frac14; cup [mint](Mint)
 
 ## Procedure
 
