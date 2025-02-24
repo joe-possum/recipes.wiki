@@ -3,7 +3,7 @@
 * 28 oz can whole San Marzano tomatoes
 * 2 tbsp capers
 * yellow [onion](Onions#yellow) diced
-* 5 tsp pepper flakes
+* 5 tsp [red pepper flakes](Peppers#crushed-red-pepper-flakes)
 * 1 tsp kosher salt
 * &frac14; cup [parsley](Parsley)
 * &frac14; cup [mint](Mint)
