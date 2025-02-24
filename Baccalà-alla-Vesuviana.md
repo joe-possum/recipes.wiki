@@ -1,7 +1,7 @@
 ## Ingredients
 * 32 oz [salt cod](Seafood#cod) cut to 2 oz chunks
 * 28 oz can whole San Marzano tomatoes
-* 2 tbsp capers
+* 2 tbsp [capers](Capers)
 * yellow [onion](Onions#yellow) diced
 * 5 tsp [red pepper flakes](Peppers#crushed-red-pepper-flakes)
 * 1 tsp kosher salt
