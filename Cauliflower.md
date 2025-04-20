@@ -2,4 +2,5 @@
 ### Recipes
 * [[Aloo Gobi]]
 * [[Cavolfiore Colla Balsamella]]
+* [[Gobi 65]]
 * [[Pan Roasted Cauliflower and Olives]]
