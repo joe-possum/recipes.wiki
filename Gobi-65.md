@@ -14,11 +14,11 @@
 * 1 tbsp chopped garlic
 * 1 green chilli
 * 4 curry leaves
-* &frac14 tsp turmeric powder
-* &frac14 tsp chilli powder
-* &frac14 tsp coriander leaf
-* &frac14 tsp cumin powder
-* &frac14 tsp crushed pepper
+* &frac14; tsp turmeric powder
+* &frac14; tsp chilli powder
+* &frac14; tsp coriander leaf
+* &frac14; tsp cumin powder
+* &frac14; tsp crushed pepper
 * 1-&frac12; oz curd
 * 1 tbsp lemon juice
 
