@@ -9,13 +9,11 @@
 * [pepper](Pepper#black)
 
 # Procedure
-Sauté onion in large sealable pot until translucent (5 min)
+Sauté onion in Instant Pot until translucent (5 min)
 
-Add cabbage, apple, vinegar, water and salt.  Cover, stirring periodically.  (20-30 min)
+Add cabbage, apple, vinegar, water and salt.  Steam for 7 minutes.  Quick release pressure.
 
 Season with ground pepper.
-
-
 
 # Notes
 [ref: Budget Bytes](https://www.budgetbytes.com/braised-red-cabbage/)
