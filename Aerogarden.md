@@ -1,9 +1,15 @@
+## Active
+### May 24, 2025
+
+6x Common English Lavender
+
 <pre>
 Genovese.             Curly parsley
         Thai.    Tulsi
 Red Tulsi             Scotch Bonnet
 </pre>
 
+## Storage
 
 <pre>
      / \.    / \                           / \      / \
@@ -23,6 +29,3 @@ Red Tulsi             Scotch Bonnet
    \ /     \ /      \ /            \ /       \ /      \ /
 
 </pre>
-* A: [Dwarf White Mexican Petunia](https://garden.org/plants/view/658613/Dwarf-Mexican-Petunia-Ruellia-simplex-Southern-Star-White/)
-* B: [Ruellia Tuberosa](https://en.wikipedia.org/wiki/Ruellia_tuberosa)
-* C: Peppermint
