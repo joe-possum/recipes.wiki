@@ -3,6 +3,7 @@
 
 6x Common English Lavender
 
+4x Basil varieties
 <pre>
 Genovese.             Curly parsley
         Thai.    Tulsi
