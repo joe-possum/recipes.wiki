@@ -1,4 +1,11 @@
 <pre>
+Genovese.             Curly parsley
+        Thai.    Tulsi
+Red Tulsi             Scotch Bonnet
+</pre>
+
+
+<pre>
      / \.    / \                           / \      / \
     | A |   | A |                         | B |    | B |
      \ /     \ /                           \ /      \ /
