@@ -3,7 +3,7 @@
 * 4 cloves [garlic](Garlic), minced
 * 2 tablespoons good quality [olive oil](Olive#Oil)
 * 1 [red pepper](Peppers#Red), diced
-* 1 cup oil-packed [sun-dried tomatoes](Tomatoes#Sun%20Dried), drained
+* 1 cup oil-packed [sun-dried tomatoes](Tomatoes#sun-dried), drained
 * 1 cup [artichoke hearts](Artichoke#Marinated%20Artichoke%20Hearts), drained well and coarsely chopped
 * 6 oz [black olives](Olives#Black), sliced
 * &frac12; cup [basil](Basil#Fresh), chopped fresh
