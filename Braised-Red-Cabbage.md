@@ -11,6 +11,8 @@
 # Procedure
 Sauté onion in Instant Pot until translucent (5 min)
 
+Combine vinegar and water.  Dissolve in salt.
+
 Add cabbage, apple, vinegar, water and salt.  Steam for 7 minutes.  Quick release pressure.
 
 Season with ground pepper.
