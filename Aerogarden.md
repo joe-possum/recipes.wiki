@@ -1,12 +1,12 @@
 ## Active
-### May 24, 2025
+### June 21, 2025
 
 6x Common English Lavender
 
 4x Basil varieties
 <pre>
-Genovese.             Curly parsley
-        Thai.    Tulsi
+Thai.                 Curly parsley
+        Tulsi    ?Tulsi?
 Red Tulsi             Scotch Bonnet
 </pre>
 
