@@ -15,3 +15,4 @@ Dissolve salting hot water.  Add cold water.  Submerge eggplant slices.
 
 ## Notes
 * [Ref Spruce Eats](https://www.thespruceeats.com/perfect-grilled-eggplant-2217579)
+* [[Grill]]
