@@ -6,7 +6,7 @@
 * 2 [[garlic]] cloves
 * 1/4 cup [lemon juice](Lemon#juice)
 * 1/2 tsp salt
-* 1/4 tsp [black pepper]
+* 1/4 tsp [black pepper](Pepper#black)
 
 ## Procedure
 Blend
