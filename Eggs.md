@@ -1,5 +1,6 @@
 ### Recipes
 * [[Eggnog]]
+* [[Huevos Rancheros]]
 * [[Onion Pie]]
 * [[Pasta Carbonara with Brussels Sprouts]]
 * [[Spinach Frittata]] 4
