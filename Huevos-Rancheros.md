@@ -1,9 +1,9 @@
 # Ingredients
 * 2 Corn Tostadas about 5-6 inch or corn or flour tortillas
-* 3 oz cups Refried Black Beans warmed through
-* 2 oz cup Salsa warmed through
-* 2 Large Eggs
-* 2 teaspoons Oil to fry the eggs (use your favorite oil or butter, we use canola oil)
+* 3 oz cups [[Refried Black Beans]] warmed through
+* 2 oz cup [[salsa]] warmed through
+* 2 Large [[eggs]]
+* 2 teaspoons Oil to fry the eggs
 * 4 tsp Queso Fresco crumbled, for garnish optional
 * &frac13; medium Tomato seeded and diced, for garnish optional
 * 2 tsp tablespoons Chopped Cilantro for garnish optional
