@@ -28,3 +28,7 @@
 ### Recipes
 * [[Risotto]]
 
+# Noodle
+* [Thai Kitchen Gluten Free Stir Fry Rice Noodles](https://www.heb.com/product-detail/thai-kitchen-gluten-free-stir-fry-rice-noodles-14-oz/272821) (14 oz)
+### Recipes
+* [[Shrimp Pad Thai Soup]]
