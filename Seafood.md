@@ -18,7 +18,7 @@
 
 ## Shrimp
 * [H-E-B 16 oz Raw Wild Gulf Peeled & Deveined Shrimp, 50-70ct /lb](https://www.heb.com/product-detail/h-e-b-raw-wild-gulf-peeled-deveined-shrimp-50-70ct-lb/4725053)
-* [H-E-B Great 32 oz Catch Raw Peeled and Deveined Tail-Off Large Shrimp, 41-50ct /lb](https://www.heb.com/product-detail/great-catch-raw-peeled-and-deveined-tail-off-large-shrimp-41-50ct-lb/899288)
+* [H-E-B Great 32 oz Catch Raw Peeled and Deveined Tail-Off Large Shrimp, 41-50ct /lb](https://www.heb.com/product-detail/great-catch-raw-peeled-and-deveined-tail-off-large-shrimp-41-50ct-lb/899288) (large)
 * [H-E-B Great Catch Raw Easy Peel Shell-On Shrimp, 13-15ct /lb](https://www.heb.com/product-detail/great-catch-raw-easy-peel-shell-on-shrimp-13-15ct-lb-32-oz/4099005)
 ### Recipes
 * [[Blackened Shrimp]]
@@ -28,6 +28,7 @@
 * [[Spicy Chipotle Grilled Shrimp]]
 * [[Shrimp and Okra Gumbo]]
 * [[Thai Basil Shrimp]]
+* [[Shrimp Pad Thai Soup]] (large)
 
 ## Swordfish
 * [H-E-B Swordfish loin](https://www.heb.com/product-detail/h-e-b-wild-caught-fresh-swordfish-loin/373358)
