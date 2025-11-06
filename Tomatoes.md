@@ -1,3 +1,8 @@
+## Crushed
+* [H-E-B](https://www.heb.com/search?q=Crushed%20tomatoes)
+### Recipes
+* [[Shrimp Pad Thai Soup]]
+
 ## Diced
 * [H-E-B](https://www.heb.com/search/?q=tomatoes%20diced)
 ### Recipes
