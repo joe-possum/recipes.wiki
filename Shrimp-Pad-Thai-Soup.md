@@ -2,7 +2,7 @@
 * 1 tablespoon sesame oil
 * 2 [[shallots]], thinly sliced
 * 1 Thai chili pepper or [serrano pepper](Peppers#serrano), seeded and finely chopped
-* 1 can (28 ounces) no-salt-added crushed tomatoes
+* 2x 15 oz can [crushed tomatoes](Tomatoes#crushed)
 * 1/4 cup creamy peanut butter
 * 2 tablespoons reduced-sodium soy sauce or fish sauce
 * 6 cups reduced-sodium chicken broth
