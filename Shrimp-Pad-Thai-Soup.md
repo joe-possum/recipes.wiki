@@ -9,7 +9,7 @@
 * 1 pound uncooked [large shrimp](Seafood#shrimp) (31-40 per pound), peeled and deveined
 * 6 ounces uncooked thick [rice noodles](Rice#noodle)
 * 1 cup [Mung bean sprouts](Beans#mung)
-* 4 green onions, sliced
+* 4 [green onions](Onion#green), sliced
 * Optional: Chopped peanuts and additional chopped chili pepper
 * Lime wedges
 
