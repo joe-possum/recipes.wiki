@@ -2,4 +2,5 @@
 
 ### Recipes
 * [[Creamed Spinach and Mushrooms]]
+* [[Shrimp Pad Thai Soup]]
 * [[String Beans with Shallots]]
