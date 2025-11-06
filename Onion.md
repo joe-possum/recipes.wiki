@@ -14,6 +14,11 @@
 ### Recipes
 * [[Grilled Baked Potato]]
 
+## Green
+* [H-E-B](https://www.heb.com/search?q=Green%20onions)
+### Recipes
+* [[Shrimp Pad Thai Soup]]
+
 ## Powder
 * [H-E-B](https://www.heb.com/search/?q=Onion%20Powder)
 ### Recipes
