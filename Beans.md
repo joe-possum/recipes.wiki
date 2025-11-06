@@ -24,6 +24,11 @@
 ### Recipes
 * [[16 Bean Soup]]
 
+## Mung
+* [H-E-B Fresh Mung Bean Sprouts](https://www.heb.com/product-detail/fresh-mung-bean-sprouts-16-oz/454850)
+### Recipes
+* [[Shrimp Pad Thai Soup]]
+
 ## Pinto
 * [H-E-B](https://www.heb.com/search/?q=pinto%20beans)
 ### Recipes
