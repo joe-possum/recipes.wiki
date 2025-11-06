@@ -1,3 +1,4 @@
+* [[Shrimp Pad Thai Soup]]
 * [[Thai Basil Coconut Rice]]
 * [[Thai Basil Shrimp]]
 * [[Thai Coconut Curry]]
