@@ -14,3 +14,6 @@
 ### Bread and Daal
 * [[Naan]]
 * [[Daal]]
+
+## Masala
+* [[Palao Masala]]
