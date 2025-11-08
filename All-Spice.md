@@ -1,2 +1,0 @@
-### Recipes
-* [[Swedish Meatballs (Turkey)]]
