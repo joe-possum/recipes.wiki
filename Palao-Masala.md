@@ -10,3 +10,7 @@
 * 1 small piece [[nutmeg]]
 * 4 nos red chillies
 * 2 nos small [[bay leaf]]
+
+# Notes
+* Group [[Spices]]
+* [Ref](https://www.sharmispassions.com/pulao-masala-powder-recipe/)
