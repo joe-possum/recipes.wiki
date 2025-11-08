@@ -7,7 +7,7 @@
 * &frac14; cup [Panko Bread Crumbs](Wheat#Panko)
 * &frac12; tsp of [[salt]]
 * 1 tsp [black pepper](Pepper#Black)
-* &frac12; tsp [all spice](All%20Spice)
+* &frac12; tsp [allspice](Allspice)
 * 1 tsp [Worcestershire Sauce](Sauces#Worcestershire)
 * 1 small [white onion](Onion#White), finely diced
 * [dried parsley](Parsley#Dried) for Garnish
