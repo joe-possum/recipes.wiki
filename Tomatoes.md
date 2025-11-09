@@ -6,6 +6,7 @@
 ## Diced
 * [H-E-B](https://www.heb.com/search/?q=tomatoes%20diced)
 ### Recipes
+* [[Greek Style Eggplant]]
 * [[Piperade]]
 * [[Shrimp and Okra Gumbo]]
 
