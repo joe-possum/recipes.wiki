@@ -19,6 +19,7 @@
 ### Recipes
 * [[Artichoke and Sun Dried Tomato Pasta]] red
 * [[Chicken Alfredo]] red
+* [[Greek Style Eggplant]] green
 * [[Piperade]] red, green
 * [[Thai Coconut Curry]] red, yellow, green
 * [[Thai Stir Fried Spinach With Garlic and Peanuts]] red
