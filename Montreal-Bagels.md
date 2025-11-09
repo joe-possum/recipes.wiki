@@ -10,13 +10,13 @@
 
 # Procedure
 
-In a large bowl, whisk together water, sugar, oil, yeast, egg and honey. Whisk in salt. Gently stir in some of the flour (approx. 550g), one cup at a time, until a soft dough forms.
+In a large bowl, whisk together water, sugar, oil, yeast, egg and honey. Whisk in salt. Gently stir in some of the flour (approx. 19 oz), one cup at a time, until a soft dough forms.
 
 Turn dough out onto surface and gently knead until it begins to comes together. Continue to knead, adding flour as needed to prevent sticking, until you have a soft, dough that bounces back when you press on it — it should take 10 - 12 minutes.
 
 When dough is properly kneaded, place in an oiled bowl, making sure to get a thin coat of oil on dough. Cover with a towel and let rest 30 minutes. 
 
-Cut dough into 16 pieces (about 75g each). Keep pieces covered with towel while you work. 
+Cut dough into 16 pieces (about 2.6 oz each). Keep pieces covered with towel while you work. 
 
 Shaping:
 
@@ -29,6 +29,8 @@ Let bagels rest 30 minutes.
 Add 350 g of honey to pot of water and bring to a full boil. 
 
 Handle rested bagels gently to keep their shape. Boil bagels 2 minutes per side. Place onto cooling rack and sprinkle heavily with seeds. 
+
+Potentially freeze at this point.
 
 Bake at 450&deg;F until golden brown, 15 - 20 minutes.
 
