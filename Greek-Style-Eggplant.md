@@ -3,7 +3,7 @@
 * 1 large [yellow onion](Onion#yellow) chopped
 * 1 [green bell pepper](Peppers#bell) diced
 * 1 [carrot](carrots) chopped
-* 28 oz [chopped tomato](Tomatoes#chopped)
+* 28 oz [diced tomato](Tomatoes#diced)
 * 28-oz cans [garbonzo beans](Beans#garbonzo)
 * 6 large [[garlic]] cloves minced
 * 2 [[bay leaves]]
