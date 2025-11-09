@@ -40,6 +40,7 @@
 ## Blends
 * [[Garam Masala]] 12/'21 8 oz
 * [[Pulao Masala]]
+* [[Creole Seasoning]]
 * [[Mixed Spice]]
 * [[Lemon Pepper]] 12/'21 9 oz
 * [[Orange Pepper]] 12/'21 9 oz
