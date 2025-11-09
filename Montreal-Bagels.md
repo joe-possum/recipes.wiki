@@ -28,9 +28,9 @@ Let bagels rest 30 minutes.
 
 Add 350 g of honey to pot of water and bring to a full boil. 
 
-Handle rested bagels gently to keep their shape. Boil bagels in batches, 1 ½ - 2 minutes per side. Remove from water using a slotted spoon. Place onto cooling rack and sprinkle heavily with seeds. 
+Handle rested bagels gently to keep their shape. Boil bagels 2 minutes per side. Place onto cooling rack and sprinkle heavily with seeds. 
 
-Place bagels on heated pan in oven and bake until golden brown, 15 - 20 minutes.
+Bake at 450&deg;F until golden brown, 15 - 20 minutes.
 
 # Notes
 [ref: CBC](https://www.cbc.ca/life/greatcanadianbakingshow/recipe-montreal-bagels-1.5051491)
