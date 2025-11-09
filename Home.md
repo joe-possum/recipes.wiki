@@ -32,3 +32,4 @@
 * [[Volumes]]
 * [[Wines]]
 * [[2023]]
+* [[Restaurants]]
