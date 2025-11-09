@@ -7,7 +7,7 @@
 * 28-oz cans [garbonzo beans](Beans#garbonzo)
 * 6 large [[garlic]] cloves minced
 * 2 [[bay leaves]]
-* 1&frac12; tsp [smoked paprika]
+* 1&frac12; tsp [smoked paprika](Paprika#smoked)
 * 1 tsp ground [[coriander]]
 * 1 tsp [[oregano]]
 * &frac34; tsp ground [[cinnamon]]
