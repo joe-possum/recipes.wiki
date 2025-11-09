@@ -15,3 +15,6 @@ Combine ingredients.
 
 # Notes
 * [Ref](https://www.africanbites.com/creole-seasoning/)
+
+### Recipes
+* [[Grilled Okra]]
