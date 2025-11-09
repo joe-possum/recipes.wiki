@@ -4,7 +4,7 @@
 * 1 [green bell pepper](Peppers#bell) diced
 * 1 [carrot](carrots) chopped
 * 28 oz [diced tomato](Tomatoes#diced)
-* 28-oz cans [garbonzo beans](Beans#garbonzo)
+* 28-oz cans [garbanzo beans](Beans#garbanzo)
 * 6 large [[garlic]] cloves minced
 * 2 [[bay leaves]]
 * 1&frac12; tsp [smoked paprika](Paprika#smoked)
