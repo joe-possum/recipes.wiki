@@ -43,6 +43,7 @@
 * [[1406 Pork Tenderloin Chili]]
 * [[Braised Red Cabbage]]
 * [[Chicken Vindaloo]]
+* [[Greek Style Eggplant]]
 * [[Grilled Chicken]]
 * [[Neapolitan Style Onion]]
 * [[Piperade]]
