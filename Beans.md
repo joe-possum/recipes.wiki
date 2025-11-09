@@ -17,6 +17,7 @@
 * [H-E-B](https://www.heb.com/search/?q=Garbanzo)
 ### Recipes
 * [[Falafel]]
+* [[Greek Style Eggplant]]
 * [[Thai Creamy Chickpea Curry]]
 
 ## Mixed
