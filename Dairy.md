@@ -19,7 +19,6 @@
 * 3:1 [milk](#milk) : [crema agria](#crema-agria)
 * 8:1 [milk](#milk) : [lemon juice](Lemon#juice) or [white vinegar](Vinegar#white-distilled)
 ### Recipes
-* [[Blueberry Muffins]]
 * [[Cranberry Bread]]
 
 # [[Cheese]]
@@ -46,6 +45,7 @@
 # Milk
 * [HEB Whole Milk &frac12; gal](https://www.heb.com/product-detail/h-e-b-select-ingredients-whole-milk/314135)
 ### Recipes
+* [[Blueberry Muffins]]
 * [[Eggnog]]
 * [[Mac and Cheddar Cheese with Chicken and Broccoli]]
 
