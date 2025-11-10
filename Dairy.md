@@ -19,6 +19,8 @@
 * 3:1 [milk](#milk) : [crema agria](#crema-agria)
 * 8:1 [milk](#milk) : [lemon juice](Lemon#juice) or [white vinegar](Vinegar#white-distilled)
 ### Recipes
+* [[Blueberry Muffins]]
+* [[Cranberry Bread]]
 
 # [[Cheese]]
 
