@@ -15,9 +15,7 @@
 * [[Grilled Baked Potato]]
 
 ## Green
-* [H-E-B](https://www.heb.com/search?q=Green%20onions)
-### Recipes
-* [[Shrimp Pad Thai Soup]]
+See [scallion](Onion#scallion)
 
 ## Powder
 * [H-E-B](https://www.heb.com/search/?q=Onion%20Powder)
@@ -37,6 +35,16 @@
 * [[Thai Creamy Chickpea Curry]]
 * [[Tuna Salad]]
 
+## Scallion
+* [HEB](https://www.heb.com/search/?q=scallions)
+### Recipes
+* [[Carrot Ginger Soup with Roasted Vegetables]]
+* [[Honey Jalapeño Chicken Thighs]]
+* [[Shrimp and Okra Gumbo]]
+* [[Shrimp Pad Thai Soup]]
+* [[Thai Basil Coconut Rice]]
+* [[Thai Green Curry Chicken]]
+
 ## Yellow
 * [HEB](https://www.heb.com/search/?q=yellow%20onion)
 ### Recipes
@@ -50,15 +58,6 @@
 * [[Saag Aloo]]
 * [[Spinach Frittata]]
 * [[Spinach and Potatoes Andalucia]]
-
-## Scallion
-* [HEB](https://www.heb.com/search/?q=scallions)
-### Recipes
-* [[Carrot Ginger Soup with Roasted Vegetables]]
-* [[Honey Jalapeño Chicken Thighs]]
-* [[Shrimp and Okra Gumbo]]
-* [[Thai Basil Coconut Rice]]
-* [[Thai Green Curry Chicken]]
 
 ## White
 * [HEB](https://www.heb.com/product-detail/h-e-b-texas-roots-fresh-white-onions/1286065)
