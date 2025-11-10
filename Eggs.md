@@ -1,4 +1,5 @@
 ### Recipes
+* [[Blueberry Muffins]]
 * [[Eggnog]]
 * [[Huevos Rancheros]]
 * [[Onion Pie]]
