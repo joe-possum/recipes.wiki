@@ -11,7 +11,7 @@
 * 1 tbsp ground cumin
 * 1 tbsp ground coriander
 * 1 tsp cayenne pepper, optional
-* 1 tsp baking powder
+* 1 tsp [[baking powder]]
 * 2 tbsp toasted sesame seeds
 * Oil for frying
 
