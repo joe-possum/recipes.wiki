@@ -1,12 +1,12 @@
 # Ingredients
-* 1&frac12; cups all-purpose flour
-* &frac34; cup white sugar
-* 2 teaspoons baking powder
+* 1&frac12; cups [all-purpose flour](Flour#all-purpose)
+* &frac34; cup [white sugar](Sugar#white)
+* 2 teaspoons [[baking powder]]
 * &frac12; teaspoon salt
-* &frac13; cup avacado oil
+* &frac13; cup [avocado oil](Avocado#oil)
 * 1 large egg
-* &frac13; cup milk, or more as needed
-* 1 cup fresh blueberries
+* &frac13; cup [milk](Dairy#milk), or more as needed
+* 1 cup fresh [[blueberries]]
 
 # Procedure
 Mix flour, sugar, baking powder and salt.
