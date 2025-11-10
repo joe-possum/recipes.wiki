@@ -5,7 +5,7 @@
 * 1 tbsps fresh spearmint, finely chopped
 * 1 tsp dried [oregano](Oregano)
 * 1/2 cup flour
-* 1 tsp baking powder
+* 1 tsp [[baking powder]]
 * salt and freshly ground paper
 * oil for frying
 
