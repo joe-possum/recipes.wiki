@@ -20,3 +20,6 @@ Fold in blueberries.
 Place in baking mold, divided into 8.
 
 Bake at 400&deg;F 20-25 minutes.
+
+# Notes
+* [ref](https://www.allrecipes.com/recipe/6865/to-die-for-blueberry-muffins/)
