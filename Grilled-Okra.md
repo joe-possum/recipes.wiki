@@ -14,4 +14,4 @@ Grill until charred.  2 minutes each side.
 
 # Notes
 * [Ref](https://www.allrecipes.com/recipe/185564/grilled-okra/)
-* Group [[Okra]]
+* Group [[Okra]] [[Grill]] [[Cajun]]
