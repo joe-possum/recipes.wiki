@@ -4,7 +4,7 @@
 * 2 teaspoons [[baking powder]]
 * &frac12; teaspoon salt
 * &frac13; cup [avocado oil](Avocado#oil)
-* 1 large egg
+* 1 large [egg](Eggs)
 * &frac13; cup [milk](Dairy#milk), or more as needed
 * 1 cup fresh [[blueberries]]
 
