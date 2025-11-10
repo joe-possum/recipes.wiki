@@ -4,7 +4,7 @@
 * 1/4 cup white balsamic vinegar
 * 1 cup all-purpose flour
 * 1 tablespoon sugar
-* 1-1/2 teaspoons baking powder
+* 1-1/2 teaspoons [[baking powder]]
 * 1/4 teaspoon garlic salt
 * 1/4 teaspoon pepper
 * 1/8 teaspoon cayenne pepper
