@@ -16,8 +16,8 @@
 # Buttermilk
 * [H-E-B](https://www.heb.com/search?q=buttermilk)
 ### Substitutes
-* 3:1 [milk](#milk) : [crema agria](#crema%20agria)
-* 8:1 [milk](#milk) : [lemon juice](Lemon#juice) or [white vinegar](Vinegar#white%20distilled)
+* 3:1 [milk](#milk) : [crema agria](#crema-agria)
+* 8:1 [milk](#milk) : [lemon juice](Lemon#juice) or [white vinegar](Vinegar#white-distilled)
 ### Recipes
 
 # [[Cheese]]
