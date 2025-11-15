@@ -21,3 +21,5 @@ Add shrimp and noodles; cook 4-6 minutes longer or until shrimp turn pink and no
 # Notes
 * [ref](https://www.tasteofhome.com/recipes/shrimp-pad-thai-soup/)
 * group [Shrimp](Seafood#shrimp), [[Thai]]
+![IMG_0321](https://github.com/user-attachments/assets/8de5cbaa-9c13-4728-a26e-21a84e39aa62)
+![IMG_0323](https://github.com/user-attachments/assets/1eee757d-235f-4a0d-8596-843aec41084b)
