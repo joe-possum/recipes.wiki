@@ -1,22 +1,35 @@
 # Ingredients
+### Base
 * 1 tablespoon sesame oil
 * 2 [[shallots]], thinly sliced
 * 1 Thai chili pepper or [serrano pepper](Peppers#serrano), seeded and finely chopped
 * 2x 15 oz can [crushed tomatoes](Tomatoes#crushed)
-* 1/4 cup creamy peanut butter
+* 2&frac12; oz (&frac14; cup) creamy peanut butter
 * 2 tablespoons reduced-sodium soy sauce or fish sauce
-* 6 cups reduced-sodium chicken broth
+* 48 oz chicken stock
+### Body
 * 1 pound uncooked [large shrimp](Seafood#shrimp) (31-40 per pound), peeled and deveined
-* 6 ounces uncooked thick [rice noodles](Rice#noodle)
+* 7 ounces uncooked thick [rice noodles](Rice#noodle)
+### Garnish
 * 1 cup [Mung bean sprouts](Beans#mung)
 * 4 [scallions](Onion#scallion), sliced
 * Optional: Chopped peanuts and additional chopped chili pepper
 * Lime wedges
 
 # Procedure
-In a 6-qt. stockpot, heat oil over medium heat. Add shallots and chili pepper; cook and stir 4-6 minutes or until tender. Stir in crushed tomatoes, peanut butter and soy sauce until blended; add broth. Bring to a boil; cook, uncovered, 15 minutes to allow flavors to blend.
+Mix stock and heat.
 
-Add shrimp and noodles; cook 4-6 minutes longer or until shrimp turn pink and noodles are tender. Top each serving with bean sprouts, green onions and, if desired, chopped peanuts and additional chopped chili pepper. Serve with lime wedges.
+In a 6-qt. stockpot, sauté shallots and chili pepper.  4-6 minutes or until tender. 
+
+Add crushed tomatoes, peanut butter and soy sauce.
+
+Add stock. Bring to a boil; cook, 15 minutes to allow flavors to blend.
+
+Add noodles.  Cook for 2 minutes to soften.
+
+Add shrimp.  Cook 5 minutes longer after returning to boil.
+
+Top each serving with bean sprouts, green onions and, if desired, chopped peanuts and additional chopped chili pepper. Serve with lime wedges.
 
 # Notes
 * [ref](https://www.tasteofhome.com/recipes/shrimp-pad-thai-soup/)
