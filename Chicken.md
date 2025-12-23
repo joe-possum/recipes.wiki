@@ -5,6 +5,7 @@
 * [[Southern-Style Collard Greens]]
 
 ## Whole
+* [H-E-B Cornish Hens](https://www.heb.com/search?q=Cornish%20hens)
 ### Recipes
 * [[Rosemary Citrus Cornish Hens]]
 * [[Brine for 6 lb chicken]]
