@@ -14,7 +14,7 @@
 * 1 sprig fresh thyme, or to taste, chopped
 
 == Other ==
-* 2 [Cornish game hens](Chicken#cornish%20hen)
+* 2 [Cornish game hens](Chicken#whole)
 * olive oil
 
 Bring the vegetable broth, water, allspice berries, black peppercorns, and salt to a boil in a large pot, stirring until salt is dissolved. When the brine is cool, place the Cornish hens into the brine and refrigerate for 2 to 3 hours.
